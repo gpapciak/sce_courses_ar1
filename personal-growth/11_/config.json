@@ -1,0 +1,883 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 70%;\n  height: 100%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "ee0ab6fd-52c6-4e66-9677-b53f304558b5",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ee0ab6fd-52c6-4e66-9677-b53f304558b5"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Cover5_cmyrjk.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **التعامل مع التغيير**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "9df3de41-263d-4394-a1a2-93e2d1ac3002",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9df3de41-263d-4394-a1a2-93e2d1ac3002"
+			},
+			"data": {
+				"before": {
+					"label": "## قد يكون من الصعب التعامل مع التغيير، خاصة عندما يكون غير متوقع ويعني أن الحياة تأخذ منعطفًا نحو الأسوأ بالنسبة لك أو لعائلتك.",
+					"content": "fit_content_assets/_UN_Women_Christopher_Herwig_12_-600_bq1rqe.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "<h2>فرت \"بثينة\" من الصراع في سوريا وهي الآن لاجئة في عمان في الأردن. وفي المقطع القصير التالي تصف كيف تغيرت الحياة بالنسبة لها ولغيرها من النساء السوريات في الأردن.</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "اخدشي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "التعامل مع التغيير",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "7fd3819e-c7bb-48ad-8b7b-d3a282712233",
+			"type": "video",
+			"subtype": "default",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "7fd3819e-c7bb-48ad-8b7b-d3a282712233"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod3_VID04_AR_Compressed_nb8p6t.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 19.86,
+				"doneText": "متابعة",
+				"title": "فيديو",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "9de991ac-f847-48bf-986d-9c62bbf6c8c4",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9de991ac-f847-48bf-986d-9c62bbf6c8c4"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>لم تخرج النساء السوريات من المنزل، ويعتبرن ذلك أمراً مخجلاً. لكن الأمر أصبح طبيعياً الآن، لأن الأسرة بدأت تكبر. الحياة تتطلب خروج المرأة. لأنه في ظل هذه الظروف لا يستطيع الرجل تحمل كل هذه الأمور، أي احتياجات الأسرة بنفسه. ولا بد من التعاون لتأمين كافة احتياجات الأسرة والأطفال.</h2>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "7c443b8c-549c-4fb9-818b-60d46ff3825f",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "ما الذي تغير برأي بثينة بالنسبة للمرأة السورية الآن في الأردن؟",
+							"questionId": "e0959d53-0f9b-4346-bd50-429bd651d731",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>ولم تبق في منازلهن كما فعلن من قبل.</p>",
+								"correct": true,
+								"answerId": "11f212ae-1036-41dd-b76b-616ab6824e32",
+								"type": "text"
+							},
+							{
+								"content": "<p>عليهن أن يتعاونن مع أزواجهن أكثر.</p>",
+								"correct": true,
+								"answerId": "2b187aef-0a47-45bb-9211-2cfafe41d60c",
+								"type": "text"
+							},
+							{
+								"content": "أزواجهن يقومون بكل الطبخ.",
+								"correct": false,
+								"answerId": "e418f0e5-237c-42a8-90e3-cc0be643304c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "7c443b8c-549c-4fb9-818b-60d46ff3825f"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "55d776a1-3829-4c9b-9b3d-cd4d27f2fb0e",
+						"content": "<p>ولم تبق في منازلهن كما فعلن من قبل.</p>",
+						"correct": true
+					},
+					{
+						"id": "2e724463-9792-4b68-9f73-511f5351c803",
+						"content": "<p>عليهن أن يتعاونن مع أزواجهن أكثر.</p>",
+						"correct": true
+					},
+					{
+						"id": "5ec47c76-1c2e-4834-9eae-38687bb11e4d",
+						"content": "أزواجهن يقومون بكل الطبخ.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "تقول بثينة إنه أصبح من الطبيعي الآن أن تخرج المرأة السورية من المنزل، وأن تتعاون أكثر مع زوجها. لم تقل أن أزواجهن الآن يقومون بكل الطبخ!",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "ما الذي تغير برأي بثينة بالنسبة للمرأة السورية الآن في الأردن؟",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "952f34cd-8506-4d82-8f43-ea76adc45347",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<br>ما هي عواقب هذه التغييرات بالنسبة لها ولغيرها من اللاجئات السوريات؟",
+							"questionId": "8b1123f5-dcda-437e-856c-d2be94c92365",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>التعرض للانتقاد من قبل الأشخاص ذوي الأفكار التقليدية</p>",
+								"correct": true,
+								"answerId": "1af2530c-0454-4383-8471-bec4a30522e6",
+								"type": "text"
+							},
+							{
+								"content": "يشعر زوجها بالفشل لأنه لا يكسب ما يكفي لعائلته.",
+								"correct": true,
+								"answerId": "27a7ddb3-73ea-4ba0-ac39-7af579f3c121",
+								"type": "text"
+							},
+							{
+								"content": "يتغير موقف زوجها تجاهها.",
+								"correct": true,
+								"answerId": "2b9eb9f4-6d25-4428-9ef5-a79d012d3ae9",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "952f34cd-8506-4d82-8f43-ea76adc45347"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 3,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "e5dfb443-fdaa-48a2-9a5b-409e984ac75e",
+						"content": "<p>التعرض للانتقاد من قبل الأشخاص ذوي الأفكار التقليدية</p>",
+						"correct": true
+					},
+					{
+						"id": "ac71edd2-d103-4749-b410-e48eb90a4df1",
+						"content": "يشعر زوجها بالفشل لأنه لا يكسب ما يكفي لعائلته.",
+						"correct": true
+					},
+					{
+						"id": "f17e2a03-405b-4912-b30c-74a81f6ca0d7",
+						"content": "يتغير موقف زوجها تجاهها.",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "قد يشعر زوجها بالسوء لأنه لا يستطيع كسب المال؛ وقد يتغير موقفه تجاهها؛ وقد يتم انتقادها من قبل الأشخاص ذوي الأفكار التقليدية. وكلها عواقب محتملة لهذه التغييرات.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<br>ما هي عواقب هذه التغييرات بالنسبة لها ولغيرها من اللاجئات السوريات؟",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c4c40f83-60a2-4563-852b-47e46d7e30c0",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c4c40f83-60a2-4563-852b-47e46d7e30c0"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "## استمعي الآن إلى كيف تتحدث اللاجئات الأخريات في الأردن عما يعنيه هذا التغيير بالنسبة لهن في **الفيديو** التالي.",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "36d43b6a-a1a5-40ff-a46f-8b29fd9c8b3c",
+			"type": "video",
+			"subtype": "default",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "36d43b6a-a1a5-40ff-a46f-8b29fd9c8b3c"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod3_VID05_AR_Compressed_zgg8nl.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 149.865351,
+				"doneText": "متابعة",
+				"title": "فيديو",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "b2e37d12-63df-4711-b391-76b73845b109",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b2e37d12-63df-4711-b391-76b73845b109"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>تتحدث النساء عن الدعم الذي يحصلن عليه من أزواجهن وكيف تغيرت مواقف أزواجهن تجاههن بعد أن بدأن العمل، وكيف أصبحن أكثر مساواة.</h2><h2>في البداية كان الزوج يستمع إلى الآخرين ويطلب منها البقاء في المنزل، لكن الزوجة أقنعته بقولها \"من وجد عملاً منا سيعمل، الأهم أن يحصل أطفالنا على ما يحتاجون إليه …</h2>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2ea2afa5-77ae-4e84-b248-b93ebaf369a7",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "الناس يقولون لهن أنه من المعيب أن تخرج النساء للعمل.",
+							"content": "هل العبارة التالية نتيجة جيدة أم سيئة؟",
+							"questionId": "eff6059f-ce68-458e-9a31-69659ccf4b26",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "نتيجة جيدة",
+								"correct": false,
+								"answerId": "b873364d-2232-4326-9709-8e5665347602",
+								"type": "text"
+							},
+							{
+								"content": "نتيجة سيئة",
+								"correct": true,
+								"answerId": "99369a31-314e-49eb-9e02-9faa912139c6",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "2ea2afa5-77ae-4e84-b248-b93ebaf369a7"
+			},
+			"data": {
+				"buttonText": "الناس يقولون لهن أنه من المعيب أن تخرج النساء للعمل.",
+				"categories": [
+					{
+						"text": "نتيجة جيدة",
+						"correct": false
+					},
+					{
+						"text": "نتيجة سيئة",
+						"correct": true
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>إن القول أن الخروج للعمل هو أمر المخزي سيكون نتيجة سيئة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "هل العبارة التالية نتيجة جيدة أم سيئة؟",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "dbf46e4a-65ad-40de-89d3-d11624de9b89",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "موقف الزوج أكثر إيجابية واحتراما.",
+							"content": "هل العبارة التالية نتيجة جيدة أم سيئة؟",
+							"questionId": "5b02e619-a877-4745-bdbe-2019240c064a",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "نتيجة جيدة",
+								"correct": true,
+								"answerId": "ae2691c1-e246-4bfc-969c-be6800df7e45",
+								"type": "text"
+							},
+							{
+								"content": "نتيجة سيئة",
+								"correct": false,
+								"answerId": "63411021-4cae-4809-96d0-3f25df64fb7e",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "dbf46e4a-65ad-40de-89d3-d11624de9b89"
+			},
+			"data": {
+				"buttonText": "موقف الزوج أكثر إيجابية واحتراما.",
+				"categories": [
+					{
+						"text": "نتيجة جيدة",
+						"correct": true
+					},
+					{
+						"text": "نتيجة سيئة",
+						"correct": false
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "إن الموقف الأكثر إيجابية واحترامًا من أزواجهن سيكون نتيجة جيدة.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "هل العبارة التالية نتيجة جيدة أم سيئة؟",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "53bc9f89-2eaa-404d-b6c0-ac49da9a424b",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "دخل أفضل حيث يعمل كلاهما عندما يستطيعان ذلك.",
+							"content": "هل العبارة التالية نتيجة جيدة أم سيئة؟",
+							"questionId": "4ce0facb-a909-4d4e-9568-c8dbd64f533a",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "نتيجة جيدة",
+								"correct": true,
+								"answerId": "ed1c0154-c8fc-4901-bb6f-f31c53be104f",
+								"type": "text"
+							},
+							{
+								"content": "نتيجة سيئة",
+								"correct": false,
+								"answerId": "574a5995-780d-42cf-945c-bac81a8545b0",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "53bc9f89-2eaa-404d-b6c0-ac49da9a424b"
+			},
+			"data": {
+				"buttonText": "دخل أفضل حيث يعمل كلاهما عندما يستطيعان ذلك.",
+				"categories": [
+					{
+						"text": "نتيجة جيدة",
+						"correct": true
+					},
+					{
+						"text": "نتيجة سيئة",
+						"correct": false
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "المزيد من الدخل سيكون نتيجة جيدة.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "هل العبارة التالية نتيجة جيدة أم سيئة؟",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "6f538322-1417-4892-a1c3-c382e635c171",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>يقوم الزوج برعاية الأطفال عندما تكون الزوجة خارج المنزل.</p>",
+							"content": "هل العبارة التالية نتيجة جيدة أم سيئة؟",
+							"questionId": "d9e7b0f8-f47f-42da-bb2f-2ffdb078be2e",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "نتيجة جيدة",
+								"correct": true,
+								"answerId": "6385fd43-51c4-4959-be5a-280b2d96ba11",
+								"type": "text"
+							},
+							{
+								"content": "نتيجة سيئة",
+								"correct": false,
+								"answerId": "905916b6-da04-477b-b3e5-df5345005984",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "6f538322-1417-4892-a1c3-c382e635c171"
+			},
+			"data": {
+				"buttonText": "<p>يقوم الزوج برعاية الأطفال عندما تكون الزوجة خارج المنزل.</p>",
+				"categories": [
+					{
+						"text": "نتيجة جيدة",
+						"correct": true
+					},
+					{
+						"text": "نتيجة سيئة",
+						"correct": false
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>سيكون قيام أزواجهن برعاية الأطفال بمثابة نتيجة جيدة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي إلى الفئة الصحيحة",
+				"title": "هل العبارة التالية نتيجة جيدة أم سيئة؟",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "4ab2258b-fc6e-4950-bfc0-31a3eb536124",
+			"type": "expandable-list",
+			"subtype": "three",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Expandable list",
+			"templateDescription": "Display a list of bullet points",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4ab2258b-fc6e-4950-bfc0-31a3eb536124"
+			},
+			"data": {
+				"content": null,
+				"prompt": "حددي عنصرًا لرؤية المزيد",
+				"focus": true,
+				"doneText": "متابعة",
+				"list": [
+					{
+						"content": "<ul><li><p>سلوك الزوج يكون أكثر إيجابية واحتراماً.</p></li><li><p>دخل أفضل حيث يعمل كلاهما عندما يستطيعان ذلك.</p></li><li><p>يقوم الزوج برعاية الأطفال عندما تكون الزوجة خارج المنزل.</p></li></ul>",
+						"title": "<p>نتيجة جيدة</p>"
+					},
+					{
+						"content": "<p>يقول الناس أنه من المعيب أن تخرج النساء للعمل.</p>",
+						"title": "نتيجة سيئة"
+					}
+				],
+				"title": "دعونا نلخص!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "5f5fc6be-ad3f-4204-88f0-5a806e263254",
+			"type": "exit",
+			"subtype": "default",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "5f5fc6be-ad3f-4204-88f0-5a806e263254"
+			},
+			"data": {
+				"content": "<h2>أخيرًا، سنلقي نظرة على تحديد الأهداف وسبب أهمية ذلك.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "<p>أحسنت - لقد أوشكت على إكمال هذه الوحدة!</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "التعامل مع التغيير",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121e824dadf227d0572f"
+}

@@ -1,0 +1,1182 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 70%;\n  height: 100%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "6de9e73c-02d0-436a-86d1-e09eb524a204",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "6de9e73c-02d0-436a-86d1-e09eb524a204"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Welcome_to_SEC_Program_L2C_qywyot.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **لماذا نتواصل**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "90363fff-e520-4845-8c4e-05da936d1f35",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "90363fff-e520-4845-8c4e-05da936d1f35"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/UNW-L12_ooqzfp_ukwwgx.jpg",
+						"caption": "<h2>في هذه الوحدة، بدأنا بالنظر في سبب تواصلنا وسبب أهميت ذلك في <strong>جميع</strong> جوانب حياتنا.</h2>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L9_snbzq1_xrfipp.jpg",
+						"caption": "<h2>لا يقتصر التواصل على إرسال المعلومات واستقبالها فقط. <strong>فهو يرمي</strong> <strong>للحفاظ على استمرار العلاقات، ومشاركة الأفكار، وطلب المساعدة، وجعل بعضنا البعض نضحك ونقلل من شعورنا بالوحدة.</strong></h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>في النشاط التالي، سترين أسباب التواصل على <strong>اليسار</strong> وأمثلة للتواصل على <strong>اليمين</strong>.</h2><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c8b9f912-a5bc-4355-b392-6f9403a2d73e",
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Connect",
+			"templateDescription": "Draw a line between each pair",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>الآخرين</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>ما رأيك أن نبدأ في بيع هذا الكعك؟</p>",
+							"questionId": "f35d00d7-e7f1-457e-928f-0ca6cd58a2a4",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>إعطاء تعليمات</p>",
+								"correct": false,
+								"answerId": "09b7214e-edc5-4ec4-821f-09b5606fba16",
+								"type": "text"
+							},
+							{
+								"content": "<p>طلب المساعدة</p>",
+								"correct": false,
+								"answerId": "86d38a50-2859-4c2a-9b23-ff4f0cfdea9e",
+								"type": "text"
+							},
+							{
+								"content": "الحصول على معلومات",
+								"correct": false,
+								"answerId": "6975b70b-2037-48d4-8622-18511b8142fa",
+								"type": "text"
+							},
+							{
+								"content": "<p>نقل فكرة</p>",
+								"correct": true,
+								"answerId": "b9516081-dea5-4def-bc07-7d795c944bf5",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>الآخرين</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>قابليني في المسجد عند الساعة السادسة.</p>",
+							"questionId": "7c256a5a-2b8c-4b3e-b6ac-179f0681b1dc",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>نقل فكرة</p>",
+								"correct": false,
+								"answerId": "24570318-6ae8-4f9f-ba31-16299cfe52ec",
+								"type": "text"
+							},
+							{
+								"content": "<p>طلب المساعدة</p>",
+								"correct": false,
+								"answerId": "ebcf15ac-175c-4a2d-8ad7-ea72fe8d28a7",
+								"type": "text"
+							},
+							{
+								"content": "الحصول على معلومات",
+								"correct": false,
+								"answerId": "2df67809-5eb1-4f8d-bfa6-43c1c4d97828",
+								"type": "text"
+							},
+							{
+								"content": "<p>إعطاء تعليمات</p>",
+								"correct": true,
+								"answerId": "8865067c-cc94-4d78-b18a-8547337d1d17",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>الآخرين</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>هل يمكنك المساعدة؟ من فضلك اصطحبي ميليسا إلى المدرسة.</p>",
+							"questionId": "a50f2bc2-4619-4565-8cec-2c65ea8c3330",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>نقل فكرة</p>",
+								"correct": false,
+								"answerId": "30bf759a-7abf-48bc-a6ef-2679d734a0d1",
+								"type": "text"
+							},
+							{
+								"content": "<p>إعطاء تعليمات</p>",
+								"correct": false,
+								"answerId": "18359bd6-0ed3-4846-becf-c22a31e462c5",
+								"type": "text"
+							},
+							{
+								"content": "الحصول على معلومات",
+								"correct": false,
+								"answerId": "1859129c-7751-480a-b8c4-7c4d3fa98d57",
+								"type": "text"
+							},
+							{
+								"content": "<p>طلب المساعدة</p>",
+								"correct": true,
+								"answerId": "9204f46b-63b3-4642-8335-dfc0c53d1519",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>الآخرين</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>كم الساعة؟</p>",
+							"questionId": "b02cac45-eab9-404e-bcf9-727c95767423",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>نقل فكرة</p>",
+								"correct": false,
+								"answerId": "3d1ca09a-e133-4159-8b3c-ada1db9a2da0",
+								"type": "text"
+							},
+							{
+								"content": "<p>إعطاء تعليمات</p>",
+								"correct": false,
+								"answerId": "3804cc04-cb49-4f36-818e-483e90831284",
+								"type": "text"
+							},
+							{
+								"content": "<p>طلب المساعدة</p>",
+								"correct": false,
+								"answerId": "73cc82ea-0eb3-43c8-9a02-5739a0f5252c",
+								"type": "text"
+							},
+							{
+								"content": "الحصول على معلومات",
+								"correct": true,
+								"answerId": "632b5201-136b-42e1-bf58-13514c00a144",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "c8b9f912-a5bc-4355-b392-6f9403a2d73e"
+			},
+			"data": {
+				"pairs": [
+					{
+						"right": "<p>نقل فكرة</p>",
+						"rightType": "text",
+						"left": "<p>ما رأيك أن نبدأ في بيع هذا الكعك؟</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>إعطاء تعليمات</p>",
+						"rightType": "text",
+						"left": "<p>قابليني في المسجد عند الساعة السادسة.</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>طلب المساعدة</p>",
+						"rightType": "text",
+						"left": "<p>هل يمكنك المساعدة؟ من فضلك اصطحبي ميليسا إلى المدرسة.</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "الحصول على معلومات",
+						"rightType": "text",
+						"left": "<p>كم الساعة؟</p>",
+						"leftType": "text"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p><strong>لنقل فكرة:</strong> 'ما رأيك أن نبدأ في بيع هذا الكعك؟' <br><br><strong>لإعطاء تعليمات:</strong> 'قابليني في المسجد عند الساعة السادسة.' <br><br><strong>لطلب المساعدة:</strong> 'هل يمكنك المساعدة؟ من فضلك اصطحبي ميليسا إلى المدرسة. <br><br><strong>للحصول على معلومات:</strong>' كم الساعة؟'</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ارسمي خطًا بين كل زوج",
+				"title": "<h1>التواصل مع<br><strong>الآخرين</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "6fa5d7d8-eec5-40c8-9bce-caf713192ebe",
+			"type": "image-slider",
+			"subtype": "multiple",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "6fa5d7d8-eec5-40c8-9bce-caf713192ebe"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Surveys_L1C_e45jyn.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>عندما نتواصل مع شخص بالغ آخر، يمكن أن يكون ذلك لمجموعة كاملة من الأسباب. وبالطبع، في بعض الأحيان يكون الأمر لمجرد الدردشة والتواصل الاجتماعي وإضحاك بعضنا البعض! 😊</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f0b58f92-a3d5-401c-9aa0-af2412402adf",
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Connect",
+			"templateDescription": "Draw a line between each pair",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>أطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>لا تلمس ذلك!</p>",
+							"questionId": "9fb7e408-b617-4613-887c-f538148f52af",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>الشرح ونقل المعرفة</p>",
+								"correct": false,
+								"answerId": "700ed508-94e3-447c-b234-85dae456a327",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة أحوالهم وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+								"correct": false,
+								"answerId": "9d7422b5-5818-4719-9b24-26e74f267fb5",
+								"type": "text"
+							},
+							{
+								"content": "<p>إعطاء النصيحة</p>",
+								"correct": false,
+								"answerId": "38e80eca-1dc6-424c-b414-76b738825c5a",
+								"type": "text"
+							},
+							{
+								"content": "<p>الحفاظ على سلامتهم</p>",
+								"correct": true,
+								"answerId": "4297f398-7535-4164-beb4-d71be465f5e2",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>أطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>الشجرة تلتقط طاقة الشمس في أوراقها</p>",
+							"questionId": "71292a6c-3fd6-40d6-988a-076f078dcdc8",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>الحفاظ على سلامتهم</p>",
+								"correct": false,
+								"answerId": "0adf1dcf-5a4e-4e18-bc0c-24deca392d15",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة أحوالهم وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+								"correct": false,
+								"answerId": "dd7518f3-a34b-4c5d-9d01-6ab4549532a4",
+								"type": "text"
+							},
+							{
+								"content": "<p>إعطاء النصيحة</p>",
+								"correct": false,
+								"answerId": "e3d78286-838a-49b3-b57a-87da07407cfb",
+								"type": "text"
+							},
+							{
+								"content": "<p>الشرح ونقل المعرفة</p>",
+								"correct": true,
+								"answerId": "3698d557-890b-4105-909d-776ecc60a8ff",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>أطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>كيف تشعر؟</p>",
+							"questionId": "159afe33-b194-42f4-8441-3c3c37ed314a",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>الحفاظ على سلامتهم</p>",
+								"correct": false,
+								"answerId": "5f914efc-8bd7-44e2-9549-b7a5483fe773",
+								"type": "text"
+							},
+							{
+								"content": "<p>الشرح ونقل المعرفة</p>",
+								"correct": false,
+								"answerId": "0796eb9f-31b6-4f8b-9445-a436458b99f2",
+								"type": "text"
+							},
+							{
+								"content": "<p>إعطاء النصيحة</p>",
+								"correct": false,
+								"answerId": "5f8a4a54-9001-4ff0-80d7-d8d88f126182",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة أحوالهم وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+								"correct": true,
+								"answerId": "07c14f61-0ac1-4752-b8ea-b1f94af044ab",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>أطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>أقترح عليك أن تسلك هذا الطريق.</p>",
+							"questionId": "3413a774-cb2b-4f67-ae90-80966d91b229",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>الحفاظ على سلامتهم</p>",
+								"correct": false,
+								"answerId": "e992b739-c1d4-418c-ba3b-df82f5a3e591",
+								"type": "text"
+							},
+							{
+								"content": "<p>الشرح ونقل المعرفة</p>",
+								"correct": false,
+								"answerId": "ba203d8c-2e9c-4183-98eb-89f0b1cfdfad",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة أحوالهم وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+								"correct": false,
+								"answerId": "c8f2e5ea-4503-44ae-a357-4ecb3fa6b310",
+								"type": "text"
+							},
+							{
+								"content": "<p>إعطاء النصيحة</p>",
+								"correct": true,
+								"answerId": "c3a69249-1c33-41ca-a704-a4c9c2415dff",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f0b58f92-a3d5-401c-9aa0-af2412402adf"
+			},
+			"data": {
+				"pairs": [
+					{
+						"right": "<p>الحفاظ على سلامتهم</p>",
+						"rightType": "text",
+						"left": "<p>لا تلمس ذلك!</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>الشرح ونقل المعرفة</p>",
+						"rightType": "text",
+						"left": "<p>الشجرة تلتقط طاقة الشمس في أوراقها</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>معرفة أحوالهم وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+						"rightType": "text",
+						"left": "<p>كيف تشعر؟</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>إعطاء النصيحة</p>",
+						"rightType": "text",
+						"left": "<p>أقترح عليك أن تسلك هذا الطريق.</p>",
+						"leftType": "text"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p><strong>الحفاظ على سلامتهم: </strong>\"لا تلمس ذلك!\" <br><br><strong>الشرح  ونقل المعرفة:</strong> 'الشجرة تلتقط طاقة الشمس في أوراقها' <br><br><strong>معرفة أحوالهم وما إذا كانوا بحاجة إلى مساعدتنا:</strong> \"كيف تشعر؟\" <br><br><strong>تقديم النصيحة:</strong> 'أقترح عليك أن تسلك هذا الطريق.'</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ارسمي خطًا بين كل زوج",
+				"title": "<h1>التواصل مع<br><strong>أطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "954efbd7-f247-4fd3-a688-9046bcbe92f5",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "954efbd7-f247-4fd3-a688-9046bcbe92f5"
+			},
+			"data": {
+				"before": {
+					"label": "## في بعض الأحيان يتعين علينا التواصل مع الأطفال للحفاظ على سلامتهم، وإخبارهم بكيفية التصرف ومساعدتهم على فهم العالم.",
+					"content": "fit_content_assets/UNW-L13_vm0e3b_r0q138.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n\n",
+					"content": "<h2>نريد أن نوضح لأطفالنا أننا <strong>نحبهم</strong>. ويمكن إظهار ذلك بعدة طرق وليس فقط بالكلمات!</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": "#fff",
+				"prompt": "اخدشي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "التواصل مع الأطفال",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "048b32d7-7e65-4906-851f-d703ca20e37c",
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Connect",
+			"templateDescription": "Draw a line between each pair",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p></p><p>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>لقد تشاجرت كثيرًا مع شريكي ولم يعد إلى المنزل.</p>",
+							"questionId": "69063523-508d-4036-889e-db998b69d72f",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>تبادل المشاعر</p>",
+								"correct": false,
+								"answerId": "6f379029-f03e-4b91-b854-ae65b1336ce1",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+								"correct": false,
+								"answerId": "c88a481a-c35f-4193-b1ce-670828f81649",
+								"type": "text"
+							},
+							{
+								"content": "<p>الحفاظ على العلاقة</p>",
+								"correct": false,
+								"answerId": "8ddc5bc1-ecde-4c91-8b72-62d6f07b2701",
+								"type": "text"
+							},
+							{
+								"content": "<p>تبادل المشاكل</p>",
+								"correct": true,
+								"answerId": "0567d6b5-d7df-4a78-96f6-4808dd368080",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p></p><p>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>أشعر بالفخر بما قمت به.</p>",
+							"questionId": "a3d5f6a0-1cf5-43ab-a2f4-ff1f7a7bbbdf",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>تبادل المشاكل</p>",
+								"correct": false,
+								"answerId": "11a4c0c1-b21c-4cc9-b0cf-3cbcbc0adf16",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+								"correct": false,
+								"answerId": "4217557e-54ab-4bca-aa1c-5c3b5a930043",
+								"type": "text"
+							},
+							{
+								"content": "<p>الحفاظ على العلاقة</p>",
+								"correct": false,
+								"answerId": "094ec148-1278-4fd7-9d3d-6ddebd8f63c0",
+								"type": "text"
+							},
+							{
+								"content": "<p>تبادل المشاعر</p>",
+								"correct": true,
+								"answerId": "9dc4125c-1c07-4023-93e6-7ce4fc178d65",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p></p><p>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>كيف حالك؟ ماذا يمكنني أن أفعل للمساعدة؟</p>",
+							"questionId": "e7f48c5e-c241-4ce3-8955-fd4489f4a7ee",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>تبادل المشاكل</p>",
+								"correct": false,
+								"answerId": "96841092-1831-4716-8c01-78d1869e66cb",
+								"type": "text"
+							},
+							{
+								"content": "<p>تبادل المشاعر</p>",
+								"correct": false,
+								"answerId": "623e9806-ef24-49c5-85bb-7d3886976750",
+								"type": "text"
+							},
+							{
+								"content": "<p>الحفاظ على العلاقة</p>",
+								"correct": false,
+								"answerId": "8904faf0-509f-4993-bb29-19b15a72d200",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+								"correct": true,
+								"answerId": "adba6d37-b5cb-4959-a395-5800957cfe77",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p></p><p>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>لم أتحدث معك منذ فترة طويلة. تعالي وتناولي القهوة.</p>",
+							"questionId": "99c37c7f-3018-4347-a701-6a86144c657d",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>تبادل المشاكل</p>",
+								"correct": false,
+								"answerId": "2762a0c2-30b3-42df-8b26-9b8e55f539e9",
+								"type": "text"
+							},
+							{
+								"content": "<p>تبادل المشاعر</p>",
+								"correct": false,
+								"answerId": "74d152b3-81f3-426f-94d3-52d9a76cf2e5",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+								"correct": false,
+								"answerId": "b6c9a919-b920-4a50-bd1e-8c15276f2756",
+								"type": "text"
+							},
+							{
+								"content": "<p>الحفاظ على العلاقة</p>",
+								"correct": true,
+								"answerId": "9e10a38b-0099-4397-a5f2-6c1167beb601",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "048b32d7-7e65-4906-851f-d703ca20e37c"
+			},
+			"data": {
+				"pairs": [
+					{
+						"right": "<p>تبادل المشاكل</p>",
+						"rightType": "text",
+						"left": "<p>لقد تشاجرت كثيرًا مع شريكي ولم يعد إلى المنزل.</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>تبادل المشاعر</p>",
+						"rightType": "text",
+						"left": "<p>أشعر بالفخر بما قمت به.</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>معرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا</p>",
+						"rightType": "text",
+						"left": "<p>كيف حالك؟ ماذا يمكنني أن أفعل للمساعدة؟</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>الحفاظ على العلاقة</p>",
+						"rightType": "text",
+						"left": "<p>لم أتحدث معك منذ فترة طويلة. تعالي وتناولي القهوة.</p>",
+						"leftType": "text"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p><strong>مشاركة المشاكل:</strong> \"لقد تشاجرت كثيرًا مع شريكي ولم يعد إلى المنزل.\" <br><br><strong>مشاركة المشاعر:</strong> \"أشعر بالفخر بما قمت به.\" <br><br><strong>معرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا:</strong> 'كيف حالك؟ ماذا يمكنني أن أفعل للمساعدة؟ <br><br><strong>الحفاظ على العلاقة:</strong> 'لم أتحدث معك منذ فترة طويلة. تعال وتناول القهوة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ارسمي خطًا بين كل زوج",
+				"title": "<p></p><p>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "329af1b9-c3b9-4c40-adb0-3276fafdb146",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "329af1b9-c3b9-4c40-adb0-3276fafdb146"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/UNW-L11_uelx1s_gwdmbd.jpg",
+					"label": "<h2 style=\";\">يعد التواصل مع الأصدقاء أمرًا ضروريًا للحفاظ على العلاقات ولتقديم الدعم وتلقيه.</h2>"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "## يساعدنا على شرح أفعالنا ومشاعرنا. فهو يساعدنا على الراحة والتشجيع والإقناع، والعكس صحيح.",
+					"label": "\n\n"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "اسحبي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "التواصل مع الأصدقاء",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "34da70ae-63cb-45da-b13f-1e75c4931109",
+			"type": "image-slider",
+			"subtype": "multiple",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "34da70ae-63cb-45da-b13f-1e75c4931109"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<p>شاهدي الآن هذا المقطع القصير لميسرة من فرصة ثانية للتعليم، أنجو سالفي، في الهند.</p><h2>وتصف كيف شجعت النساء على الانضمام إلى البرنامج، وذلك باستخدام مهارات الاتصال الخاصة بها لإقناعهن بالانضمام.</h2><h2><em>كالعادة، يمكنك قراءة النص أو الاستماع إليه بعد ذلك.</em></h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e6a0636a-2c44-4370-9c27-c786aa90002a",
+			"type": "video",
+			"subtype": "default",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e6a0636a-2c44-4370-9c27-c786aa90002a"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod2_VID01_AR_xvvch5.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 26.409342,
+				"doneText": "متابعة",
+				"title": "فيديو",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "4752cb93-a43d-4cc9-8142-2a47ed6a42e6",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4752cb93-a43d-4cc9-8142-2a47ed6a42e6"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">في البداية، رفضت النساء فكرة [التعليم]. إذ قلن: \"لا نرغب في الدراسة، لا فائدة منها.\" \"لقد كبرنا وفات الأوان.\" لذا أوضحت لهن أن التعلم ليس له عمر محدد. فلو كنا، نحن النساء، متعلمات، لما اضطررنا إلى إرسال أطفالنا إلى أي مكان لحضور الدروس الخصوصية. على أقل تقدير، كنا سنوفر المال بهذه الطريقة. سنكون قادرات على جني مبالغ صغيرة، سواء بأنفسنا أو بأداء أي مهام خارج المنزل. سنكون قادرات على تحقيق ذلك!3.5</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/PG_Mod2_VID01_AR_rtmtux.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<br>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": ""
+				}
+			}
+		},
+		{
+			"id": "9cd35955-7eb5-4eca-a846-eb70d434c3ff",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## كيف أقنعت أنجو النساء؟",
+							"questionId": "4180426c-a0b6-4659-997a-a211869c8244",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>أخبرتهن أنهن أغبياء ولا يمكن أن يصبحن أمهات جيدات إلا إذا قمن بتعليم أنفسهن.</p>",
+								"correct": false,
+								"answerId": "0b0e41ab-99c8-476b-8454-d5f96a67f0e1",
+								"type": "text"
+							},
+							{
+								"content": "<p>لقد وبّختهن لأنهن تركن المدرسة في وقت مبكر جدًا.</p>",
+								"correct": false,
+								"answerId": "cb86b877-cb0f-417b-8232-fdd66324340e",
+								"type": "text"
+							},
+							{
+								"content": "<p>أوضحت فوائد عودتهن إلى التعليم كبالغين.</p>",
+								"correct": true,
+								"answerId": "c3f78da2-56e1-488b-a727-27047d3b8a85",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "9cd35955-7eb5-4eca-a846-eb70d434c3ff"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "",
+					"content": "## كيف أقنعت أنجو النساء؟"
+				},
+				"answers": {
+					"correct": "<p>أوضحت فوائد عودتهن إلى التعليم كبالغين.</p>",
+					"incorrect": [
+						"<p>أخبرتهن أنهن أغبياء ولا يمكن أن يصبحن أمهات جيدات إلا إذا قمن بتعليم أنفسهن.</p>",
+						"<p>لقد وبّختهن لأنهن تركن المدرسة في وقت مبكر جدًا.</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>تعرف أنجو أنك لا تحفز الناس عن طريق توبيخهم أو جعلهن يشعرون بأنهم لا قيمة لهم. و<strong>شرحت الأشياء الجيدة</strong> التي يمكن أن تأتي من الانضمام إلى فرصة ثانية للتعليم والقدرة على دعم تعليم أطفالهن. وأخبرتهن أن ليس هناك عمر محدد للتعلم!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "af47cbb3-9a1c-4598-85c1-89e4314a9158",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>لماذا تعتقدين أن أنجو جيدة في التواصل مع النساء الأخريات؟</p>",
+							"questionId": "06eee1b4-5d2a-4aa6-bdd4-8184ec3512bf",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لأنها تتحدث بصوت عالٍ وعدواني للغاية.",
+								"correct": false,
+								"answerId": "b8f8aa79-935e-4eb9-a691-d88d996240dd",
+								"type": "text"
+							},
+							{
+								"content": "لأنها ترتدي الساري الجميل والمجوهرات.",
+								"correct": false,
+								"answerId": "42596dcb-89f7-46f1-8ac0-584912bc793b",
+								"type": "text"
+							},
+							{
+								"content": "<p>لأنها تتحدث عن المسألة من وجهة نظرهن وتتعاطف معها.</p>",
+								"correct": true,
+								"answerId": "f2d2fa29-23ec-4174-8e2e-8d21c05ef1d1",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "af47cbb3-9a1c-4598-85c1-89e4314a9158"
+			},
+			"data": {
+				"answers": {
+					"correct": "<p>لأنها تتحدث عن المسألة من وجهة نظرهن وتتعاطف معها.</p>",
+					"incorrect": [
+						"لأنها تتحدث بصوت عالٍ وعدواني للغاية.",
+						"لأنها ترتدي الساري الجميل والمجوهرات."
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>تتحدث كما لو أنها <strong>واحدة منهن</strong>، وتستخدم ضمير المتكلم \"نحن\" بدلاً من ضمير المخاطب \"أنت\"، وتتفهم <strong>أسباب</strong> عدم رغبتهن في الانضمام. <br><br>إن التحدث بصوت عالٍ وبقوة لن يساعد، كما أن ارتداء الساري الجميل لن يساعد.<br><br><strong> التعاطف </strong>– الوقوف في مكان الآخرين هو مفتاح النجاح هنا.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ضع دائرة حول الإجابة الصحيحة",
+				"title": "<p>لماذا تعتقدين أن أنجو جيدة في التواصل مع النساء الأخريات؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d590223e-75d8-4de5-876d-8d8c3e755651",
+			"type": "exit",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "d590223e-75d8-4de5-876d-8d8c3e755651"
+			},
+			"data": {
+				"content": "<h2>في الدرس التالي، نكتشف ما إذا كان بإمكانك تفسير أنواع مختلفة من لغة الجسد.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "أحسنت!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "لماذا نتواصل",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121e824dadf227d05728"
+}

@@ -1,0 +1,938 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "58056c16-9024-409f-bfad-b1f79fd045e3",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "58056c16-9024-409f-bfad-b1f79fd045e3"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اسحبي إلى الأعلى لرؤية المزيد</p>",
+				"items": [
+					{
+						"content": "fit_content_assets/Welcome_to_SEC_Program_L2C_qc4dtv.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>استخدام \"إد-أب\"</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "00c9b10f-4c93-4a35-9a4a-ded2c287cd05",
+			"type": "speech-bubble",
+			"subtype": "default",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Quote",
+			"templateDescription": "Display a quote",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "00c9b10f-4c93-4a35-9a4a-ded2c287cd05"
+			},
+			"data": {
+				"author": "",
+				"avatar": "",
+				"direction": "Left",
+				"bubbleStyle": "Dark",
+				"avatarStyle": "Circle",
+				"doneText": "<p>متابعة</p>",
+				"title": "<h2>تتكون دورة \"إد-أب\"من دروس.</h2><h2>فعلى سبيل المثال، تتكون هذه الدورة من خمسة دروس.</h2><h2>ويستغرق الدرس الواحد عمومًا حوالي 5 إلى 10 دقائق.</h2>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "91fdb30f-0953-4af6-bcc7-603e56c76cfb",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "91fdb30f-0953-4af6-bcc7-603e56c76cfb"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اقرئي المزيد</p>",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "<p>متابعة</p>",
+				"content": [
+					"## في الشريحة، يمكنك ببساطة قراءة بعض النصوص، مثل هذا النص.",
+					"## أو يمكنك مشاهدة مقطع فيديو أو الاستماع إلى مقطع صوتي أو الإجابة على سؤال.\n"
+				],
+				"title": "<p>يتكوّن كل درس من شرائح.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f20cad7a-4d6c-4077-982a-4543c7275819",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f20cad7a-4d6c-4077-982a-4543c7275819"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اسحبي إلى الأعلى لرؤية المزي</p>",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S106_nk7yib.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "<h2>إذا واجهتك مشكلة ولم تعرفي ما يجب عليك فعله، فاقرأي التعليمات الموجودة أسفل الشاشة.👇🏽</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#",
+						"caption": "<h2>يمكنك الخروج في أي وقت. </h2><h2>يحفظ \"إد-أب\" المكان الذي توصّلتي إليه، فلن تضطري أبدًا إلى إعادة الدورة من البداية.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/UNW-S110_l5xahe.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "<h2>تحتاج بعض الشرائح إلى تفاعلك معها. سنلقي نظرة على مثال في الشريحة التالية.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "75e8eea0-2aad-4b67-b423-b638a7f0ea30",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>ما هو الهدف من برنامج فرصة ثانية؟</p>",
+							"questionId": "fc8ae760-81d0-48a1-9c00-124048bd597c",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<ul><li><p>دعم النساء اللواتي فاتتهن فرصة التعليم.</p></li></ul>",
+								"correct": true,
+								"answerId": "11a71ee0-e50f-49fb-bf06-e49125012cdd",
+								"type": "text"
+							},
+							{
+								"content": "- بناء المدارس والمكتبات للأطفال. ",
+								"correct": false,
+								"answerId": "50af1551-6a3c-4e7c-8d82-e9db101aeb0b",
+								"type": "text"
+							},
+							{
+								"content": "إنشاء نوادي اجتماعية للرجال للالتقاء ومشاركة مشاكلهم. ",
+								"correct": false,
+								"answerId": "e8d28e9a-dd06-404d-82a7-b99ea9bb35ec",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "75e8eea0-2aad-4b67-b423-b638a7f0ea30"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "<p>متابعة</p>",
+				"answers": [
+					{
+						"id": "1307b6a5-7c70-4404-92fd-cab8297e2f12",
+						"content": "<ul><li><p>دعم النساء اللواتي فاتتهن فرصة التعليم.</p></li></ul>",
+						"correct": true
+					},
+					{
+						"id": "8d4256a9-809a-4cdb-861c-f06d2d97fb35",
+						"content": "- بناء المدارس والمكتبات للأطفال. ",
+						"correct": false
+					},
+					{
+						"id": "460a9364-fe34-430b-8689-a0910a25f573",
+						"content": "إنشاء نوادي اجتماعية للرجال للالتقاء ومشاركة مشاكلهم. ",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p>يدعم برنامج فرصة ثانية النساء اللواتي فاتتهن فرصة التعليم.</p><p><strong>لا تقلقي إذا لم تحصلي على إجابة صحيحة.</strong> ستخبرك التعليقات بالإجابة الصحيحة ويمكنك متابعة الدرس.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase\">اختاري الإجابة الصحيحة</p>",
+				"title": "<p>ما هو الهدف من برنامج فرصة ثانية؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "cbd6c3b2-9e99-40dd-8855-6eefca0fbee0",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "cbd6c3b2-9e99-40dd-8855-6eefca0fbee0"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase\">اسحبي إلى لأعلى لرؤية المزيد</p>",
+				"items": [
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#",
+						"caption": "<h1>هنا مثال آخر. <br>وهذه المرة هناك أكثر من إجابة صحيحة.</h1>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1163dd81-7958-4108-9550-3d00af4b58d0",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p><br>اختاري كل ما يمكن تطبيقه.</p>",
+							"content": "<p>أي مما يلي من خصائص برنامج فرصة ثانية؟</p>",
+							"questionId": "d152361e-ddd6-4c9e-93b0-4653db269e21",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>تتعرف المشاركات على نساء أخريات.</p>",
+								"correct": true,
+								"answerId": "cf4c5af8-f1c0-44a6-99aa-c133c83d2675",
+								"type": "text"
+							},
+							{
+								"content": "<p>تُمنح المشاركات فرصًا للتدريب والتعليم.</p>",
+								"correct": true,
+								"answerId": "d650ed81-9deb-4e8d-8ce2-55e2f3b5ff15",
+								"type": "text"
+							},
+							{
+								"content": "<p>تقوم المشاركات بتنفيذ جميع التدريبات الخاصة ببرنامج فرصة ثانية بشكل كامل من تلقاء أنفسهن.</p>",
+								"correct": false,
+								"answerId": "e5b51319-8263-44e3-82fd-2cdd9f17c4c9",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "1163dd81-7958-4108-9550-3d00af4b58d0"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "<p>متابعة</p>",
+				"answers": [
+					{
+						"id": "d4032e12-304d-4b9e-b513-b55dabfae39c",
+						"content": "<p>تتعرف المشاركات على نساء أخريات.</p>",
+						"correct": true
+					},
+					{
+						"id": "eed59f47-a32c-47d9-b244-ae36550d7e11",
+						"content": "<p>تُمنح المشاركات فرصًا للتدريب والتعليم.</p>",
+						"correct": true
+					},
+					{
+						"id": "cc2d784e-d5c9-49e3-a577-3838c841d740",
+						"content": "<p>تقوم المشاركات بتنفيذ جميع التدريبات الخاصة ببرنامج فرصة ثانية بشكل كامل من تلقاء أنفسهن.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p>تُمنح المشاركات فرصًا للتدريب والتعرّف على نساء أخريات. وإنهن لا يقمن بأي دورات تدريبية بمفردهن!</p><p>فتخبرنا المشاركات أنه بالإضافة إلى تطوير مهارات جديدة، فإنهن يُقدِّرنَ حقًا الدعم والتشجيع من النساء الأخريات.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اختاري الإجابة الصحيحة</p>",
+				"title": "<p>أي مما يلي من خصائص برنامج فرصة ثانية؟</p>",
+				"titleType": "text",
+				"subtitle": "<p><br>اختاري كل ما يمكن تطبيقه.</p>",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "b1732c25-e56d-42d6-aaf5-527e24c4cad7",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b1732c25-e56d-42d6-aaf5-527e24c4cad7"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي للمتابعة</p>",
+				"background": "#fff",
+				"lightbox": true,
+				"images": [
+					{
+						"image": "fit_content_assets/UNW-L101_bmp0xu.jpg",
+						"caption": "<h2>تتضمن هذه الشرائح التفاعلية عادةً معلومات مفيدة في التعليقات.</h2><h2><strong>اقرئي التعليقات دائمًا! وإلّا قد تفوّتين شيئًا مهمًا.</strong></h2>"
+					},
+					{
+						"image": "",
+						"caption": "<p>وهذا مثال آخر. هذه المرّة عليك أن تضعي دائرة حول الإجابة.</p>"
+					}
+				],
+				"doneText": "<p>متابعة</p>",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "012699b7-4b7a-4b40-aefe-3d90112a1fa3",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "النساء قادرات على أن يصبحن قادة ممتازات، لكن بشكل عام لا يحصلن على نفس الفرص القيادية التي يتمتع بها الرجال.",
+							"questionId": "35e5c338-32e9-4b7d-bc4e-70ea99bc71fb",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<h2>خطأ</h2>",
+								"correct": false,
+								"answerId": "9ed0307c-10b8-4528-b5ad-3fb16943ca8d",
+								"type": "text"
+							},
+							{
+								"content": "<h2>صح</h2>",
+								"correct": true,
+								"answerId": "2b815895-7826-4b71-af9c-f7967a6da82d",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "012699b7-4b7a-4b40-aefe-3d90112a1fa3"
+			},
+			"data": {
+				"answers": {
+					"correct": "<h2>صح</h2>",
+					"incorrect": [
+						"<h2>خطأ</h2>"
+					]
+				},
+				"doneText": "<p>متابعة</p>",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p>غالبًا ما يُعتقد أن النساء غير قادرات على أن يُصبحن قادة ممتازات، لكن هذا ليس صحيحًا. ستتعلمين عن معايير الجنسانية وأدوارها في دورة <strong>الجنسانية</strong>، وكيف تؤثر هذه على المواقف تجاه القيادة في دورة <strong>القيادة</strong>.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">ضعي دائرة حول الإجابة الصحيحة</p>",
+				"title": "النساء قادرات على أن يصبحن قادة ممتازات، لكن بشكل عام لا يحصلن على نفس الفرص القيادية التي يتمتع بها الرجال.",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "246bc7d1-8096-43c7-9854-2a30f1da0e0e",
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Connect",
+			"templateDescription": "Draw a line between each pair",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p><br>في هذا التمرين، أربطي تصريحات المشاركات في فرصة ثانية على اليمين بمسارات برنامج فرصة ثانية الأكثر صلة على اليسار. <br><br></p>",
+							"content": "<p>أريد أن أُنشئ مشروعًا تجاريًا صغيرًا</p>",
+							"questionId": "a985fe5f-4f9c-4b69-b0d3-36937e6cc3a2",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "fit_content_assets/4-Photoroomx400_ydufgs.png",
+								"correct": false,
+								"answerId": "02974fc1-7e8e-421c-a090-0ba0d33eaf81",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/2-Photoroomx400_durd23.png",
+								"correct": false,
+								"answerId": "96720d48-b4e9-4ecc-b657-cdfb94d84b7b",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/6-Photoroomx400_zqg20o.png",
+								"correct": true,
+								"answerId": "86d726a7-d585-4765-9061-44b146b23dcd",
+								"type": "image"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>في هذا التمرين، أربطي تصريحات المشاركات في فرصة ثانية على اليمين بمسارات برنامج فرصة ثانية الأكثر صلة على اليسار. <br><br></p>",
+							"content": "أريد الحصول على وظيفة",
+							"questionId": "3b803aea-fff7-4ac3-970a-d3b5ba588681",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "fit_content_assets/6-Photoroomx400_zqg20o.png",
+								"correct": false,
+								"answerId": "0647aef2-4e7a-4a06-bb56-93af890cd947",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/2-Photoroomx400_durd23.png",
+								"correct": false,
+								"answerId": "0eda0d9d-fe2d-457f-926e-f376ea3d26d2",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/4-Photoroomx400_ydufgs.png",
+								"correct": true,
+								"answerId": "ebb5019b-2d4d-4b3c-b228-8ea07dd3b171",
+								"type": "image"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>في هذا التمرين، أربطي تصريحات المشاركات في فرصة ثانية على اليمين بمسارات برنامج فرصة ثانية الأكثر صلة على اليسار. <br><br></p>",
+							"content": "أريد الحصول على شهادتي الثانوية",
+							"questionId": "92e97281-900d-4cdc-a128-1c1da39f3df1",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "fit_content_assets/6-Photoroomx400_zqg20o.png",
+								"correct": false,
+								"answerId": "f59799d4-d0bf-4f39-bf93-39c182dd427f",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/4-Photoroomx400_ydufgs.png",
+								"correct": false,
+								"answerId": "dcf7dba4-5635-4898-91ee-5532dd1b5c2e",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/2-Photoroomx400_durd23.png",
+								"correct": true,
+								"answerId": "c7aa5bcb-95fd-4668-b9fe-88f80dacf2fd",
+								"type": "image"
+							}
+						]
+					}
+				],
+				"slideId": "246bc7d1-8096-43c7-9854-2a30f1da0e0e"
+			},
+			"data": {
+				"pairs": [
+					{
+						"right": "fit_content_assets/6-Photoroomx400_zqg20o.png",
+						"rightType": "image",
+						"left": "<p>أريد أن أُنشئ مشروعًا تجاريًا صغيرًا</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "fit_content_assets/4-Photoroomx400_ydufgs.png",
+						"rightType": "image",
+						"left": "أريد الحصول على وظيفة",
+						"leftType": "text"
+					},
+					{
+						"right": "fit_content_assets/2-Photoroomx400_durd23.png",
+						"rightType": "image",
+						"left": "أريد الحصول على شهادتي الثانوية",
+						"leftType": "text"
+					}
+				],
+				"doneText": "<p>متابعة</p>",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p>لتعلّم المهارات اللازمة للحصول على وظيفة، انضمّي إلى مسار الوظيفة أو المهارات المهنية;</p><p></p><p>وللتعرّف على كيفيّة بدء مشروع تجاري صغير، انضمّي إلى مسار المهنة الحرة أو ريادة الأعمال؛</p><p></p><p>ولإكمال تعليمك المدرسي، انضمّي إلى مسار العودة إلى التعليم.</p><p></p><p>هذا مبسّط للغاية! سوف تتلقي المزيد من المساعدة في اختيار المسار الخاص بك من ميسرات فرصة ثانية.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">ارسمي خطًا بين كل ثنائي</p>",
+				"title": "<p><br>في هذا التمرين، أربطي تصريحات المشاركات في فرصة ثانية على اليمين بمسارات برنامج فرصة ثانية الأكثر صلة على اليسار. <br><br></p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e8d5caf0-713f-451a-98bf-beba3ae66733",
+			"type": "carousel",
+			"subtype": "true-or-false",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Carousel",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>هنا، اسحبي كل خيار إلى اليمين لعرض كل خيار على حدة. وعندما يظهر الخيار الذي تريدين تحديده، اضغطي على زر \"متابعة\".</h2><p><br></p><p>ما هي الأمازون؟</p>",
+							"questionId": "5eccd878-197d-486c-bebc-ba41118bc1fb",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "غابة مطيرة",
+								"correct": true,
+								"answerId": "11ba4ca7-50b8-4e58-b7c4-4fb41542fed6",
+								"type": "text"
+							},
+							{
+								"content": "<p>درّاجة</p>",
+								"correct": false,
+								"answerId": "0216842c-c910-487e-84c4-6a0e5d7bc823",
+								"type": "text"
+							},
+							{
+								"content": "كوكب",
+								"correct": false,
+								"answerId": "96875d70-c7f9-4305-989c-36ddd9127b33",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "e8d5caf0-713f-451a-98bf-beba3ae66733"
+			},
+			"data": {
+				"answers": [
+					{
+						"id": "e92b75ce-3445-a84a-7b66-ddf2cab04628",
+						"content": "غابة مطيرة",
+						"correct": true
+					},
+					{
+						"id": "d1453b9f-26a8-e4cf-27da-322ec603bac9",
+						"content": "<p>درّاجة</p>",
+						"correct": false
+					},
+					{
+						"id": "75d2adbc-8172-c15a-92c4-c27f9ab6ca8d",
+						"content": "كوكب",
+						"correct": false
+					}
+				],
+				"randomize": true,
+				"carousel": null,
+				"doneText": "<p>متابعة</p>",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p>الأمازون غابة مطيرة!</p><p>الخطوط العامودية الثلاثة III تعني \"السحب أُفقيًّا\".</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اسحبي لاختيار إجابة</p>",
+				"title": "<h2>هنا، اسحبي كل خيار إلى اليمين لعرض كل خيار على حدة. وعندما يظهر الخيار الذي تريدين تحديده، اضغطي على زر \"متابعة\".</h2><p><br></p><p>ما هي الأمازون؟</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c57030a6-17d7-40a8-8c83-9bc0606d56aa",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>الأمازون هي غاباة مطيرة.</p>",
+							"content": "<p>يتضمن هذا السؤال أيضًا السحب، وهذه المرة للأعلى أو للأسفل.</p><p>صحيحة أو خاطئة؟</p>",
+							"questionId": "0770231a-14c4-4217-a26a-cf5533861a11",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>صح</p>",
+								"correct": true,
+								"answerId": "f48419c5-8f0b-4580-98d7-b3d4814cf3f2",
+								"type": "text"
+							},
+							{
+								"content": "<p>خطأ </p>",
+								"correct": false,
+								"answerId": "b731a9ce-117c-4b49-b933-6d33dadf610d",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "c57030a6-17d7-40a8-8c83-9bc0606d56aa"
+			},
+			"data": {
+				"buttonText": "<p>الأمازون هي غاباة مطيرة.</p>",
+				"categories": [
+					{
+						"text": "<p>صح</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>خطأ </p>",
+						"correct": false
+					}
+				],
+				"doneText": "<p>متابعة</p>",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p>الأمازون غابة مطيرة!</p><p>الخطوط الأفقية الثلاثة ≡ تعني \"السحب للأعلى أو للأسفل\".</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اسحبي نحو الفئة الصحيحة</p>",
+				"title": "<p>يتضمن هذا السؤال أيضًا السحب، وهذه المرة للأعلى أو للأسفل.</p><p>صحيحة أو خاطئة؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d13a43c2-e939-419b-9b7c-288575fc57a0",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d13a43c2-e939-419b-9b7c-288575fc57a0"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اسحبي إلى الأعلى لرؤية المزيد</p>",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S111_adce9o_hq0hbv.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "<h2>في دورات برنامج فرصة ثانية، قد تتم دعوتك أحيانًا للانضمام إلى مناقشة عبر الإنترنت.</h2><h2>وسيحدث هذا مع مجموعتك الخاصة من المشارِكات في البرنامج- وهي مساحة آمنة لتبادل الأفكار والخبرات.</h2><h2>لن يرى أي شخص آخر أجوبتك.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "df7bea6f-ed0d-4f60-a65a-1c10f633d10b",
+			"type": "exit",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "df7bea6f-ed0d-4f60-a65a-1c10f633d10b"
+			},
+			"data": {
+				"content": "<h2>بعد ذلك، تعرّفي على كيفية الاستفادة من مقاطع الفيديو إلى أقصى حدّ.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "عمل رائع!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "استخدام إد-أب",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121d824dadf227d0513d"
+}

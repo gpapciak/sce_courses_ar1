@@ -1,0 +1,2015 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 70%;\n  height: 100%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 70,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "804a8cf5-358c-4084-a6e0-33407d911ed9",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "804a8cf5-358c-4084-a6e0-33407d911ed9"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/JOR_E-Learning_UN_Women-AWO_and_Suhaib_Khamaiseh_1_wo5irz.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1 style=\";\"><strong>مسابقة الدورة</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1be7aa7d-6a6d-4c68-8e8a-3a3e91640125",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1be7aa7d-6a6d-4c68-8e8a-3a3e91640125"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "white",
+				"lightbox": true,
+				"images": [
+					{
+						"image": null,
+						"caption": "<h1 style=\";\">حان الوقت لرؤية ما تعلمتينه!</h1><h2 style=\";\">يجب عليك الحصول على درجة لا تقل عن 70% في هذا الاختبار لإكمال الدورة.</h2><h2 style=\";\">يمكنك إجراء الاختبار عدة مرات.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "8ff48d60-61e8-4ec7-b458-6bd35ce004dc",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "ما هو أحد أهم ما تقدمه فرصة ثانية للتعليم للنساء؟",
+							"questionId": "666d1d82-7987-4c7b-9b6f-48c92d6ba63f",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "الثقة بالنفس والشعور بالقدرة",
+								"correct": true,
+								"answerId": "69f0d4b3-3787-4ea6-9ecf-9d6b9b3044a3",
+								"type": "text"
+							},
+							{
+								"content": "<p style=\";\">نصيحة بشأن رعاية الحيوانات الأليفة</p>",
+								"correct": false,
+								"answerId": "da416777-bd35-41ee-a506-0cff962d47db",
+								"type": "text"
+							},
+							{
+								"content": "جهاز كمبيوتر مجاني",
+								"correct": false,
+								"answerId": "15c93c89-c47e-492d-bd97-0b078282ba20",
+								"type": "text"
+							},
+							{
+								"content": "<p style=\";\">الغداء كل يوم أربعاء</p>",
+								"correct": false,
+								"answerId": "a57c39cc-9744-4254-ad8d-d2e7015ed14c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "8ff48d60-61e8-4ec7-b458-6bd35ce004dc"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "3d8ed1be-f0c0-4f82-b6c8-027937bd83b9",
+						"content": "الثقة بالنفس والشعور بالقدرة",
+						"correct": true
+					},
+					{
+						"id": "0fb9e32b-3231-466c-9952-700d19402f55",
+						"content": "<p style=\";\">نصيحة بشأن رعاية الحيوانات الأليفة</p>",
+						"correct": false
+					},
+					{
+						"id": "0b0bafb4-339a-4bef-8bea-dacedf29feb9",
+						"content": "جهاز كمبيوتر مجاني",
+						"correct": false
+					},
+					{
+						"id": "6a5a3249-7af9-4080-b489-5f90dad27ab6",
+						"content": "<p style=\";\">الغداء كل يوم أربعاء</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">وبمساعدة فرصة ثانية للتعليم، <strong>تشعر النساء بمزيد من الثقة والقدرة</strong> ، ويعتقدن أنهن قادرات على تحقيق الأشياء في المستقبل.<br><br> تقدم كلية فرصة ثانية للتعليم العديد من الأشياء الأخرى، ولكن الثقة في نفسك أمر يمكن أن يغير حياتك حقًا.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "ما هو أحد أهم ما تقدمه فرصة ثانية للتعليم للنساء؟",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "0fa1de5f-f217-4428-a13d-8db061fb7330",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p class=\"text-sm\"><br>من المفيد قضاء الوقت في محاولة فهم أنفسنا للأسباب التالية:</p>",
+							"questionId": "ae2f9c1b-33e7-4ccb-9ec1-667e17f1a309",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>يبقينا على اتصال بأنفسنا الحقيقية وما نريده حقًا.</p>",
+								"correct": true,
+								"answerId": "0ef62710-3252-4d5d-930b-004ec588722b",
+								"type": "text"
+							},
+							{
+								"content": "<p> يساعدنا على التعرف على المهارات ونقاط القوة التي لا ندرك أننا نمتلكها.</p>",
+								"correct": true,
+								"answerId": "567266bb-8c54-448a-8dac-93117603cd51",
+								"type": "text"
+							},
+							{
+								"content": "<p>يساعدنا على أن نكون واقعيين.</p>",
+								"correct": true,
+								"answerId": "3129acbb-25c0-4bbe-8a3c-110b8cb22bf3",
+								"type": "text"
+							},
+							{
+								"content": "<p>يتيح لنا رؤية إمكاناتنا.</p>",
+								"correct": true,
+								"answerId": "3ae3d04c-d9dc-46d1-9696-f5a041c4b81e",
+								"type": "text"
+							},
+							{
+								"content": "ليس لدينا أي شيء آخر لنفعله.",
+								"correct": false,
+								"answerId": "60961d80-1593-4175-8467-cf1f23ddaa22",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "0fa1de5f-f217-4428-a13d-8db061fb7330"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 4,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "5ac5b128-4c89-4fbf-ad47-1a7e4c6243ef",
+						"content": "<p>يبقينا على اتصال بأنفسنا الحقيقية وما نريده حقًا.</p>",
+						"correct": true
+					},
+					{
+						"id": "5675fb71-e29d-4364-aab4-d238a3d1365a",
+						"content": "<p> يساعدنا على التعرف على المهارات ونقاط القوة التي لا ندرك أننا نمتلكها.</p>",
+						"correct": true
+					},
+					{
+						"id": "dc13ed8a-4f67-47c4-959b-839543abb08a",
+						"content": "<p>يساعدنا على أن نكون واقعيين.</p>",
+						"correct": true
+					},
+					{
+						"id": "bdf9d98b-9390-4547-b00b-e0323748ddb9",
+						"content": "<p>يتيح لنا رؤية إمكاناتنا.</p>",
+						"correct": true
+					},
+					{
+						"id": "275c05d7-706d-4f07-b21c-35801ad3aa82",
+						"content": "ليس لدينا أي شيء آخر لنفعله.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>ربما لم تكوني معتادةً علٍى التفكير في نفسك وحياتك حتى الآن، ولا بما تجيده ولا بكيف تريدين أن تتغير حياتك.<br><br>ولكنه يستحق الوقت لأنه يساعدك على تحديد ما تريدين القيام به وإدراك مقدار ما يمكنك تقديمه بشكل فريد.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "<p class=\"text-sm\"><br>من المفيد قضاء الوقت في محاولة فهم أنفسنا للأسباب التالية:</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "749a898a-539b-4566-a238-02d05fe4f3d7",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p class=\"text-sm\"><br>يمكننا جميعًا أن نتعلم الكثير من التفكير في أفكارنا وأفعالنا في نهاية كل يوم.<br><br><strong>ما هي الأسئلة الجيدة التي يجب أن نطرحها على أنفسنا؟</strong></p>",
+							"questionId": "4fcea36b-5508-40c9-afde-0e40b43a8026",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "ما الذي سار بشكل جيد اليوم؟",
+								"correct": true,
+								"answerId": "8d59d515-360a-4e37-9ae5-884600b4af6b",
+								"type": "text"
+							},
+							{
+								"content": "ما الذي لم يسير على ما يرام اليوم؟",
+								"correct": true,
+								"answerId": "1870bcdb-9788-4811-9cfe-cd134112b7b4",
+								"type": "text"
+							},
+							{
+								"content": "من الذي يمكن أن ألومه على الأشياء التي لم تسير على ما يرام؟",
+								"correct": false,
+								"answerId": "1a16f295-035a-4bd2-9bb6-0ce9fbb069c4",
+								"type": "text"
+							},
+							{
+								"content": "ماذا يمكنني أن أتعلم من اليوم؟",
+								"correct": true,
+								"answerId": "73e999e1-b8a9-45ec-9537-361a9fae2af3",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "749a898a-539b-4566-a238-02d05fe4f3d7"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 3,
+				"randomize": false,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "c5a8f04f-ce55-47b4-9790-57af8c7c68ac",
+						"content": "ما الذي سار بشكل جيد اليوم؟",
+						"correct": true
+					},
+					{
+						"id": "b615bfed-a6c4-4094-95cc-1b7803ae4dec",
+						"content": "ما الذي لم يسير على ما يرام اليوم؟",
+						"correct": true
+					},
+					{
+						"id": "a6366d4f-6111-40bd-a014-bf005623eec4",
+						"content": "من الذي يمكن أن ألومه على الأشياء التي لم تسير على ما يرام؟",
+						"correct": false
+					},
+					{
+						"id": "8fa4e096-0b9c-4bd9-8d5d-291d0cc04997",
+						"content": "ماذا يمكنني أن أتعلم من اليوم؟",
+						"correct": true
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>قد يكون من المفيد جدًا الاعتياد على عادة التفكير لمعرفة ما يمكن تعلمه منها. <br><br>من المفيد أن تسألي نفسك: \"ما الذي سار بشكل جيد اليوم؟\" وأيضا، \"ما الذي لم يسير على ما يرام اليوم؟\" <br><br>ليس من المفيد بشكل عام البحث عن الأشخاص الذين يجب إلقاء اللوم عليهم إذا لم يسير الأمر على ما يرام.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p class=\"text-sm\"><br>يمكننا جميعًا أن نتعلم الكثير من التفكير في أفكارنا وأفعالنا في نهاية كل يوم.<br><br><strong>ما هي الأسئلة الجيدة التي يجب أن نطرحها على أنفسنا؟</strong></p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "6ec44f8d-596b-48b1-a4f9-0f8b91a558ce",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p><br>كيف يؤثر تدني الثقة بالنفس وعدم احترام الذات علينا؟</p>",
+							"questionId": "a6dc636d-d72f-4042-8754-28a46c69fc34",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "يمكن أن يجعلنا نختبئ بعيدًا عن المواقف الاجتماعية.",
+								"correct": true,
+								"answerId": "a84e8e9d-2469-41d4-87b0-d880a32689d2",
+								"type": "text"
+							},
+							{
+								"content": "يمكن أن يمنعنا من تجربة أشياء جديدة.",
+								"correct": true,
+								"answerId": "20be1207-c60d-49f3-9944-5cf1769cb6ed",
+								"type": "text"
+							},
+							{
+								"content": "<p style=\";\">يمكن أن يجعلنا نتجنب الأشياء التي نجدها صعبة.</p>",
+								"correct": true,
+								"answerId": "f6bcdd3e-6dcf-4be5-ba33-9b1ce252b0ac",
+								"type": "text"
+							},
+							{
+								"content": "يجعلنا نشعر بالسعادة حقا.",
+								"correct": false,
+								"answerId": "932199a5-ccf0-4185-9208-f5eed2303c11",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "6ec44f8d-596b-48b1-a4f9-0f8b91a558ce"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 3,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "be35924d-3ff0-4f49-9db6-d0b7bfc74be2",
+						"content": "يمكن أن يجعلنا نختبئ بعيدًا عن المواقف الاجتماعية.",
+						"correct": true
+					},
+					{
+						"id": "b0bcb812-3d36-4a11-a7b0-063eb9700bf8",
+						"content": "يمكن أن يمنعنا من تجربة أشياء جديدة.",
+						"correct": true
+					},
+					{
+						"id": "c5f05e42-897a-4a67-8bb2-164064c9b297",
+						"content": "<p style=\";\">يمكن أن يجعلنا نتجنب الأشياء التي نجدها صعبة.</p>",
+						"correct": true
+					},
+					{
+						"id": "69c3b001-20c7-41c8-9fb9-cd983307d48b",
+						"content": "يجعلنا نشعر بالسعادة حقا.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">انخفاض الثقة بالنفس يمكن أن يجعلنا نعتقد أننا سوف نفشل، مما يجعلنا مترددين في تجربة أشياء جديدة أو المخاطرة بالقيام بأي شيء صعب.<br><br> يمكن أن يجعلنا خائفين من مقابلة الناس.<br><br> إن انخفاض الثقة بالنفس لا يجعلنا نشعر بالسعادة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "<p><br>كيف يؤثر تدني الثقة بالنفس وعدم احترام الذات علينا؟</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f156394e-4c57-477a-9f43-b60da4b8f26b",
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Connect",
+			"templateDescription": "Draw a line between each pair",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p><br>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>لقد تشاجرت كثيرًا مع شريكي ولم يعد إلى المنزل\"</p>",
+							"questionId": "77ed44ac-747c-4e8c-89ce-4c11bf72608f",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لتبادل المشاعر",
+								"correct": false,
+								"answerId": "ba553db8-0743-40f4-82f6-37d1ecf4451a",
+								"type": "text"
+							},
+							{
+								"content": "لمعرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا",
+								"correct": false,
+								"answerId": "e3b76e72-8d20-47a6-98b4-6ff7929b7529",
+								"type": "text"
+							},
+							{
+								"content": "للحفاظ على العلاقة",
+								"correct": false,
+								"answerId": "070b9f5c-ab45-4266-966a-d90b2c70a9b5",
+								"type": "text"
+							},
+							{
+								"content": "لتبادل المشاكل",
+								"correct": true,
+								"answerId": "c091e294-53db-4ace-930a-847a7b475feb",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>أشعر بالفخر بما قمت به.</p>",
+							"questionId": "460e4d72-c510-4f32-a568-d823acfa4aec",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لتبادل المشاكل",
+								"correct": false,
+								"answerId": "82b29532-dbcf-436b-ad3a-8af7970ac044",
+								"type": "text"
+							},
+							{
+								"content": "لمعرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا",
+								"correct": false,
+								"answerId": "57ef1ae2-916a-49e8-9beb-f5a3519daa87",
+								"type": "text"
+							},
+							{
+								"content": "للحفاظ على العلاقة",
+								"correct": false,
+								"answerId": "f4d61e81-75db-4e3e-abae-4d5c775f0fff",
+								"type": "text"
+							},
+							{
+								"content": "لتبادل المشاعر",
+								"correct": true,
+								"answerId": "f58b2ee3-24d1-478f-890c-bf3675479cec",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>كيف حالك؟ ماذا يمكنني أن أفعل للمساعدة؟</p>",
+							"questionId": "b5268248-1159-4109-a159-b9d6e0258d3c",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لتبادل المشاكل",
+								"correct": false,
+								"answerId": "6dda25e4-cf44-4ffc-b4c7-a3c8b3d06a43",
+								"type": "text"
+							},
+							{
+								"content": "لتبادل المشاعر",
+								"correct": false,
+								"answerId": "02037be5-6822-4d2d-94cb-c62d8907f00c",
+								"type": "text"
+							},
+							{
+								"content": "للحفاظ على العلاقة",
+								"correct": false,
+								"answerId": "5e9ecbd0-0a09-47ca-a2ce-e7415ba613f9",
+								"type": "text"
+							},
+							{
+								"content": "لمعرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا",
+								"correct": true,
+								"answerId": "53a71e64-2394-44f5-8229-703ebf950651",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>لم أتحدث معك منذ فترة طويلة. تعالي واشربي القهوة.</p>",
+							"questionId": "2c579511-27de-4470-9bd3-762354a0fc11",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لتبادل المشاكل",
+								"correct": false,
+								"answerId": "32556a94-3726-4ae7-b406-a2f713937298",
+								"type": "text"
+							},
+							{
+								"content": "لتبادل المشاعر",
+								"correct": false,
+								"answerId": "c3619212-00a5-4c14-8ff0-8b150a17e935",
+								"type": "text"
+							},
+							{
+								"content": "لمعرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا",
+								"correct": false,
+								"answerId": "a6f34652-0581-430b-b3fd-7f4ff479ddc4",
+								"type": "text"
+							},
+							{
+								"content": "للحفاظ على العلاقة",
+								"correct": true,
+								"answerId": "6020b4d4-5ed8-47d0-98ed-2ac0dc3b4e92",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f156394e-4c57-477a-9f43-b60da4b8f26b"
+			},
+			"data": {
+				"pairs": [
+					{
+						"right": "لتبادل المشاكل",
+						"rightType": "text",
+						"left": "<p>لقد تشاجرت كثيرًا مع شريكي ولم يعد إلى المنزل\"</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "لتبادل المشاعر",
+						"rightType": "text",
+						"left": "<p>أشعر بالفخر بما قمت به.</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "لمعرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا",
+						"rightType": "text",
+						"left": "<p>كيف حالك؟ ماذا يمكنني أن أفعل للمساعدة؟</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "للحفاظ على العلاقة",
+						"rightType": "text",
+						"left": "<p>لم أتحدث معك منذ فترة طويلة. تعالي واشربي القهوة.</p>",
+						"leftType": "text"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p><strong>لمشاركة المشاكل:</strong> \"لقد تشاجرت كثيرًا مع شريكي ولم يعد إلى المنزل.\" <br><br><strong>لمشاركة المشاعر:</strong> \"أشعر بالفخر بما قمت به.\" <br><br><strong>لمعرفة ما إذا كانوا بخير وما إذا كانوا بحاجة إلى مساعدتنا:</strong> \"كيف حالك؟ ماذا يمكنني أن أفعل للمساعدة؟\"<br><br><strong>للحفاظ على العلاقة:</strong> \"لم أتحدث معك منذ فترة طويلة. تعالي واشربي القهوة.\"</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ارسمي خطًا بين كل زوج",
+				"title": "<p><br>التواصل مع<br><strong>الأصدقاء</strong></p><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c2ccb420-d7b3-4f27-8cf0-99675434ec6b",
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Connect",
+			"templateDescription": "Draw a line between each pair",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>الأطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>لا تلمس ذلك!</p>",
+							"questionId": "970f0f8e-34f8-4101-9a69-9694a67d609c",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لشرح ونقل المعرفة",
+								"correct": false,
+								"answerId": "f8f3ae91-2461-464c-9612-5e9075b0a4d6",
+								"type": "text"
+							},
+							{
+								"content": "لمعرفة أحوالهن وما إذا كانوا بحاجة إلى مساعدتنا",
+								"correct": false,
+								"answerId": "9b5f4512-f133-4a88-92b3-24a8e7caed1a",
+								"type": "text"
+							},
+							{
+								"content": "لإعطاء النصيحة",
+								"correct": false,
+								"answerId": "6f4c7895-b898-4031-bf27-c676a78cf990",
+								"type": "text"
+							},
+							{
+								"content": "لإخبارهم بأشياء للحفاظ على سلامتهم",
+								"correct": true,
+								"answerId": "23cc3001-a304-4d57-a326-2d5f6b0a5b63",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>الأطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>الشجرة تلتقط طاقة الشمس في أوراقها</p>",
+							"questionId": "f51ca5fd-5667-49e8-ae07-b9155a19ea1f",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لإخبارهم بأشياء للحفاظ على سلامتهم",
+								"correct": false,
+								"answerId": "64b0d3b5-ae02-49f5-96a0-d1d5adfde1c7",
+								"type": "text"
+							},
+							{
+								"content": "لمعرفة أحوالهن وما إذا كانوا بحاجة إلى مساعدتنا",
+								"correct": false,
+								"answerId": "9816a51a-e9ad-410a-893b-3f778daf20d5",
+								"type": "text"
+							},
+							{
+								"content": "لإعطاء النصيحة",
+								"correct": false,
+								"answerId": "15baea10-a597-4f2f-aa04-0286dcbc2e55",
+								"type": "text"
+							},
+							{
+								"content": "لشرح ونقل المعرفة",
+								"correct": true,
+								"answerId": "4e2a5c41-d0e4-4045-bc8d-4ef74e64b4ea",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>الأطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>كيف تشعر؟</p>",
+							"questionId": "8d6b6774-43c1-4b10-b29b-5c58d2569d46",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لإخبارهم بأشياء للحفاظ على سلامتهم",
+								"correct": false,
+								"answerId": "3146d308-d09b-4a98-b189-18c1a9790973",
+								"type": "text"
+							},
+							{
+								"content": "لشرح ونقل المعرفة",
+								"correct": false,
+								"answerId": "54727982-b8fe-4f3b-952a-8ce4ebc443c2",
+								"type": "text"
+							},
+							{
+								"content": "لإعطاء النصيحة",
+								"correct": false,
+								"answerId": "7b7ea2a6-cbca-4546-8979-ab48de107028",
+								"type": "text"
+							},
+							{
+								"content": "لمعرفة أحوالهن وما إذا كانوا بحاجة إلى مساعدتنا",
+								"correct": true,
+								"answerId": "73f153b5-48ab-4402-adad-56d941f21e33",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<h1>التواصل مع<br><strong>الأطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+							"content": "<p>أقترح عليك أن تذهب بهذه الطريقة.</p>",
+							"questionId": "573fcffe-33c9-403f-a2cf-c1c3578a44a4",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لإخبارهم بأشياء للحفاظ على سلامتهم",
+								"correct": false,
+								"answerId": "cd4941f5-1424-4644-87a3-c30b99b1b3a7",
+								"type": "text"
+							},
+							{
+								"content": "لشرح ونقل المعرفة",
+								"correct": false,
+								"answerId": "e15ba23b-f2e8-4b20-bba7-618908100b7b",
+								"type": "text"
+							},
+							{
+								"content": "لمعرفة أحوالهن وما إذا كانوا بحاجة إلى مساعدتنا",
+								"correct": false,
+								"answerId": "85c5ff7b-42f8-4a46-b0d8-2b4dbd7cbae9",
+								"type": "text"
+							},
+							{
+								"content": "لإعطاء النصيحة",
+								"correct": true,
+								"answerId": "4ab3927a-9954-4b85-88a8-3bd4b401ea1c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "c2ccb420-d7b3-4f27-8cf0-99675434ec6b"
+			},
+			"data": {
+				"pairs": [
+					{
+						"right": "لإخبارهم بأشياء للحفاظ على سلامتهم",
+						"rightType": "text",
+						"left": "<p>لا تلمس ذلك!</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "لشرح ونقل المعرفة",
+						"rightType": "text",
+						"left": "<p>الشجرة تلتقط طاقة الشمس في أوراقها</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "لمعرفة أحوالهن وما إذا كانوا بحاجة إلى مساعدتنا",
+						"rightType": "text",
+						"left": "<p>كيف تشعر؟</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "لإعطاء النصيحة",
+						"rightType": "text",
+						"left": "<p>أقترح عليك أن تذهب بهذه الطريقة.</p>",
+						"leftType": "text"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p><strong>لإخبارهم بأشياء للحفاظ على سلامتهم: </strong>\"لا تلمس ذلك!\" <br><br><strong>لشرح المعرفة ونقلها:</strong> \"الشجرة تلتقط طاقة الشمس في أوراقها\"<br><br><strong>لمعرفة أحوالهن وما إذا كانوا بحاجة إلى مساعدتنا:</strong> \"كيف تشعر؟\" <br><br><strong>لتقديم النصيحة:</strong> \"أقترح عليك أن تسلك هذا الطريق.\"</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ارسمي خطًا بين كل زوج",
+				"title": "<h1>التواصل مع<br><strong>الأطفال</strong></h1><h2>قومي بتوصيل كل سبب بالمثال المقابل له عن طريق رسم خط بين الاثنين.</h2>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "92747477-d10b-4539-9cc5-089edeccedf4",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>كيف تعتقدين أن المرأة أدناه تبدو؟</p>",
+							"questionId": "2148bba4-aa31-488c-a903-fc894cc97ceb",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>واثقة من نفسها</p>",
+								"correct": true,
+								"answerId": "a5c1bd73-ba8c-4bed-aed3-6e24599c729e",
+								"type": "text"
+							},
+							{
+								"content": "<p>متوترة</p>",
+								"correct": false,
+								"answerId": "ab0d3c20-23e5-4335-a82a-87cbc81fab39",
+								"type": "text"
+							},
+							{
+								"content": "<p>خائفة</p>",
+								"correct": false,
+								"answerId": "0f7fa2f3-f1ee-4e78-a2c6-e4aa189232da",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "92747477-d10b-4539-9cc5-089edeccedf4"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "15276a69-8df9-4f36-b236-de5757e24291",
+						"content": "<p>واثقة من نفسها</p>",
+						"correct": true
+					},
+					{
+						"id": "ca86268b-7818-42f4-b72a-791e3870a71d",
+						"content": "<p>متوترة</p>",
+						"correct": false
+					},
+					{
+						"id": "021f9b0f-aeae-45a1-a83e-c21e9d1928a6",
+						"content": "<p>خائفة</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>jشير تعابير وجهها ووضعيتها إلى أنها تشعر <strong>بالثقة</strong> و<strong>السيطرة</strong>. لا نعتقد أنها تبدو متوترة أو غاضبة أو خائفة. <br><br>نحن لا نتواصل فقط بالكلمات. قد تكشف وضعياتنا وإيماءاتنا وتعبيرات وجهنا في بعض الأحيان عن أكثر مما نريد!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>كيف تعتقدين أن المرأة أدناه تبدو؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7fc70482-93f3-43e7-b8ed-160b856ad458",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>ما الذي تنقله \"أنجو\" من خلال لغة جسدها؟</h2>",
+							"questionId": "2dda60b5-a228-46f8-86a9-af99dbe23ed3",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "إنها تشعر بالغضب ولا تريد التحدث.",
+								"correct": false,
+								"answerId": "870f5140-e431-4759-8688-fa4436801580",
+								"type": "text"
+							},
+							{
+								"content": "إنها تشعر بالملل وتريد العودة إلى المنزل.",
+								"correct": false,
+								"answerId": "80271069-02b6-48a0-a9e8-8710c6acd8df",
+								"type": "text"
+							},
+							{
+								"content": "إنها مهتمة بالأشخاص الذين تتحدث إليهم وتريد التواصل معهم.",
+								"correct": true,
+								"answerId": "2fc62894-e562-43ec-ae92-f4969f2e252d",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "7fc70482-93f3-43e7-b8ed-160b856ad458"
+			},
+			"data": {
+				"message": {
+					"responder": "",
+					"sender": "",
+					"content": "<h2>ما الذي تنقله \"أنجو\" من خلال لغة جسدها؟</h2>"
+				},
+				"answers": {
+					"correct": "إنها مهتمة بالأشخاص الذين تتحدث إليهم وتريد التواصل معهم.",
+					"incorrect": [
+						"إنها تشعر بالغضب ولا تريد التحدث.",
+						"إنها تشعر بالملل وتريد العودة إلى المنزل."
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p><strong>تعبيرات وجه \"أنجو\" وابتسامتها ويداها المرفوعتان تشير إلى أنها تستمتع بالحديث. يبدو أنها تشرح شيئًا ما.</strong>من المؤكد أنها لا تبدو غاضبة أو تشعر بالملل.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<img src=\"https://media.<q>إد-أب</q>.com/v1695226395/applications/64d3aab8f493ae000c9160e1/documents/UNW-L6_st6av7.jpg\" style=\"width:auto;height:130px\">",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "30395816-4013-45e6-834b-8f35d087f1c2",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "حتى عندما نعتقد أننا نخفي ما نشعر به، يمكن للأشخاص من حولنا تفسير أي مما يلي؟",
+							"questionId": "f85c9994-4be3-4435-ade8-69e950f29348",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "سلوكنا",
+								"correct": true,
+								"answerId": "98c4fb28-5c7f-4bbd-ba22-8e7131a424f2",
+								"type": "text"
+							},
+							{
+								"content": "نبرة صوتنا",
+								"correct": true,
+								"answerId": "74fdfb2a-d207-4c2b-9d15-e95f87088557",
+								"type": "text"
+							},
+							{
+								"content": "صمتنا",
+								"correct": true,
+								"answerId": "b5e85c82-a0fd-4752-b147-51cb2f552f9c",
+								"type": "text"
+							},
+							{
+								"content": "الجو",
+								"correct": false,
+								"answerId": "95e330cd-63af-4a53-b146-11f6a406cdf2",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "30395816-4013-45e6-834b-8f35d087f1c2"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 4,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "d947f764-63a9-4fc7-a0cf-a08c34a4d0a8",
+						"content": "سلوكنا",
+						"correct": true
+					},
+					{
+						"id": "0dc9c96a-5381-43f1-97e7-b0b0d119ebe2",
+						"content": "نبرة صوتنا",
+						"correct": true
+					},
+					{
+						"id": "3816a101-3252-460a-9047-101d629eb37a",
+						"content": "صمتنا",
+						"correct": true
+					},
+					{
+						"id": "883c3c62-7d9a-4564-948a-7f7fab5f1b2a",
+						"content": "الجو",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "حتى عندما نعتقد أننا نخفي ما نشعر به، يمكن للأشخاص من حولنا تفسير **سلوكنا ونبرة صوتنا وصمتنا**.<br><br> إن التعبير عن المشاعر، بأي طريقة نقوم بها، حتى من خلال الصمت، هو عمل من أعمال التواصل.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "حتى عندما نعتقد أننا نخفي ما نشعر به، يمكن للأشخاص من حولنا تفسير أي مما يلي؟",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "1d74faa4-e498-4f52-a677-4c254ed0a2fd",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>إذا تمكنت من معرفة السبب الدقيق وراء مشاعرك..</p>",
+							"questionId": "a3b7929b-1dd0-458c-9b55-bb4d79b30694",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "فمن الأسهل التحكم في كيفية رد فعلك.",
+								"correct": true,
+								"answerId": "3e92a7a2-bb29-4284-8062-640dc8922b32",
+								"type": "text"
+							},
+							{
+								"content": "يمكنك إخراج إحباطك على الشخص المناسب.",
+								"correct": false,
+								"answerId": "e56e8dcb-ec19-4236-8d9f-04ee14d03131",
+								"type": "text"
+							},
+							{
+								"content": "<p>تعرفين على من يقع اللوم لشعورك بطريقة سيئة.</p>",
+								"correct": false,
+								"answerId": "2817a7c7-991b-4c7f-86f9-b4b13c458c9d",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "1d74faa4-e498-4f52-a677-4c254ed0a2fd"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "ea024426-dcb2-461b-9566-de9714621fa9",
+						"content": "فمن الأسهل التحكم في كيفية رد فعلك.",
+						"correct": true
+					},
+					{
+						"id": "0469225e-8b3c-4557-b1b8-0ff13e51973d",
+						"content": "يمكنك إخراج إحباطك على الشخص المناسب.",
+						"correct": false
+					},
+					{
+						"id": "08621a10-5f1e-42d5-ab99-aeb45cb39794",
+						"content": "<p>تعرفين على من يقع اللوم لشعورك بطريقة سيئة.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>إذا تمكنت من معرفة السبب الدقيق وراء مشاعرك، <strong>سيكون من الأسهل التحكم في كيفية رد فعلك</strong>.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>إذا تمكنت من معرفة السبب الدقيق وراء مشاعرك..</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7f4807b6-a5e7-423d-b3b8-df971ee134d5",
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Connect",
+			"templateDescription": "Draw a line between each pair",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+							"content": "<p>لقضاء المزيد من الوقت مع أطفالي.</p>",
+							"questionId": "c3395c9f-0503-4a65-beb5-60a97e53996f",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+								"correct": false,
+								"answerId": "b46e7fb3-52bf-48ea-a2a6-cdcf170169f3",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+								"correct": false,
+								"answerId": "8f9e4c0c-f141-4b27-9119-78265283668f",
+								"type": "text"
+							},
+							{
+								"content": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+								"correct": false,
+								"answerId": "94f691b3-f7a1-4266-8739-5ccbfaae1df9",
+								"type": "text"
+							},
+							{
+								"content": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+								"correct": true,
+								"answerId": "1e96a985-d504-49a4-be9f-9b7003ed16f0",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+							"content": "للتواصل بشكل أفضل مع شريكي.",
+							"questionId": "919444b4-fcbd-4a19-8706-ee4386491eae",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+								"correct": false,
+								"answerId": "f687fa9e-e615-4f4f-83ce-1ca9867f285e",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+								"correct": false,
+								"answerId": "fe01f20e-cf01-4cca-8efd-41936a0ed277",
+								"type": "text"
+							},
+							{
+								"content": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+								"correct": false,
+								"answerId": "47121f02-a142-45c0-b87d-9918805e89ce",
+								"type": "text"
+							},
+							{
+								"content": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+								"correct": true,
+								"answerId": "02afdaa8-52fa-4f10-8b43-121eaea32cbe",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+							"content": "لتعلم لغة أجنبية.",
+							"questionId": "30454c79-d932-4dc6-84e8-f3cc93f1b801",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+								"correct": false,
+								"answerId": "b3c4718a-a0a7-4131-b98d-220f231b60c5",
+								"type": "text"
+							},
+							{
+								"content": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+								"correct": false,
+								"answerId": "cf377e13-ee20-4a64-8526-fe688c7051ea",
+								"type": "text"
+							},
+							{
+								"content": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+								"correct": false,
+								"answerId": "7a8b4b83-8b13-4e4d-9309-709b155a4908",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+								"correct": true,
+								"answerId": "ccf48c16-a92e-49f0-b0a8-eb7bf5b50c06",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+							"content": "لتأسيس عملي الخاص.",
+							"questionId": "6581b755-7a41-499d-b105-b3446d75c5bd",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+								"correct": false,
+								"answerId": "86e8e50a-8211-4b21-9c66-a33428ee3496",
+								"type": "text"
+							},
+							{
+								"content": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+								"correct": false,
+								"answerId": "93b50bbe-f84c-4e9a-b347-4414c7df1db3",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+								"correct": false,
+								"answerId": "e17977b8-fbc0-4eb6-8e81-5967afba29d8",
+								"type": "text"
+							},
+							{
+								"content": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+								"correct": true,
+								"answerId": "3a23923d-2a70-463a-8fbb-5a30660518bb",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "7f4807b6-a5e7-423d-b3b8-df971ee134d5"
+			},
+			"data": {
+				"pairs": [
+					{
+						"right": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+						"rightType": "text",
+						"left": "<p>لقضاء المزيد من الوقت مع أطفالي.</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+						"rightType": "text",
+						"left": "للتواصل بشكل أفضل مع شريكي.",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+						"rightType": "text",
+						"left": "لتعلم لغة أجنبية.",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+						"rightType": "text",
+						"left": "لتأسيس عملي الخاص.",
+						"leftType": "text"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>لقضاء المزيد من الوقت مع أطفالي &gt; <strong>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت'.</strong> <br>للتواصل بشكل أفضل مع شريكي &gt; <strong>إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.</strong> <br>لتعلم لغة أجنبية &gt; <strong>لمعرفة 10 كلمات جديدة بحلول شهر يوليو.</strong> <br>لتأسيس شركتي الخاصة &gt; <strong>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</strong></p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ارسمي خطًا بين كل زوج",
+				"title": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f0dcb178-7990-4cd4-904e-aaff318b2e80",
+			"type": "drag-to-match",
+			"subtype": "classify-three",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Drag to match",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة المسار مع الطريقة التي سيساعدك بها.</p>",
+							"content": "fit_content_assets/5-Photoroom-600_wuc7jr.png",
+							"questionId": "6a1402ac-c05f-49e6-a182-ac82fcd5750d",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "<p>الاستعداد للعمل ومعرفة حقوقك كعاملة.</p>",
+								"correct": false,
+								"answerId": "77db297d-b125-4f60-9f35-82593d2234d4",
+								"type": "text"
+							},
+							{
+								"content": "استكمال شهادتك المدرسية.",
+								"correct": false,
+								"answerId": "85ba6d9b-d6b9-4c40-b17e-5924f46ea8e0",
+								"type": "text"
+							},
+							{
+								"content": "العمل على فكرة عملك.",
+								"correct": true,
+								"answerId": "81aab36c-2cb7-417f-8d6f-3b3a34d85831",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة المسار مع الطريقة التي سيساعدك بها.</p>",
+							"content": "fit_content_assets/3-Photoroom-600_e7l1zh.png",
+							"questionId": "2462d580-c033-4024-bc7b-6eb3328a9706",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "العمل على فكرة عملك.",
+								"correct": false,
+								"answerId": "2cb3beb7-29b5-4dc2-90bb-3865ef1250c2",
+								"type": "text"
+							},
+							{
+								"content": "استكمال شهادتك المدرسية.",
+								"correct": false,
+								"answerId": "67d9d0f8-a034-4b13-b4fe-57c2c91947c6",
+								"type": "text"
+							},
+							{
+								"content": "<p>الاستعداد للعمل ومعرفة حقوقك كعاملة.</p>",
+								"correct": true,
+								"answerId": "44bd0eef-8b1c-4fa3-bd46-2a26a8bfc293",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة المسار مع الطريقة التي سيساعدك بها.</p>",
+							"content": "fit_content_assets/1-Photoroom-600_wpxipq.png",
+							"questionId": "59a28dbc-4a6c-494b-bf58-9c7ca7584432",
+							"type": "image"
+						},
+						"answers": [
+							{
+								"content": "العمل على فكرة عملك.",
+								"correct": false,
+								"answerId": "79579bfc-0e14-4304-b745-69b5f4f55723",
+								"type": "text"
+							},
+							{
+								"content": "<p>الاستعداد للعمل ومعرفة حقوقك كعاملة.</p>",
+								"correct": false,
+								"answerId": "eacb5fb8-3b61-4947-9731-654301c967a6",
+								"type": "text"
+							},
+							{
+								"content": "استكمال شهادتك المدرسية.",
+								"correct": true,
+								"answerId": "ddd3469f-f7a4-4de8-a9a2-3f4b6cef890a",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f0dcb178-7990-4cd4-904e-aaff318b2e80"
+			},
+			"data": {
+				"reject": false,
+				"list": [
+					{
+						"name": "العمل على فكرة عملك.",
+						"nameType": "text",
+						"image": "fit_content_assets/5-Photoroom-600_wuc7jr.png",
+						"imageType": "image"
+					},
+					{
+						"name": "<p>الاستعداد للعمل ومعرفة حقوقك كعاملة.</p>",
+						"nameType": "text",
+						"image": "fit_content_assets/3-Photoroom-600_e7l1zh.png",
+						"imageType": "image"
+					},
+					{
+						"name": "استكمال شهادتك المدرسية.",
+						"nameType": "text",
+						"image": "fit_content_assets/1-Photoroom-600_wpxipq.png",
+						"imageType": "image"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "\n",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<ul><li><p><strong>ريادة الأعمال:</strong> العمل على فكرة عملك.</p><p></p></li><li><p><strong>الوظيفي/المهني:</strong> الاستعداد للعمل ومعرفة حقوقك كعاملة.</p><p></p></li><li><p><strong>التعليم:</strong> إكمال شهادتك المدرسية.</p></li></ul>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اسحبي الصور إلى تسمياتها",
+				"title": "<p><br>قومي بمطابقة المسار مع الطريقة التي سيساعدك بها.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "3fe858a6-08bc-4e09-a2c4-b44079e351a5",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>هل ستساعدني فرصة ثانية للتعليم (فرصة ثانية للتعليم) على إقامة علاقات مع الآخرين الذين يمكنهم مساعدتي في النجاح؟</h2>",
+							"questionId": "329c59fb-13c7-4588-a9bd-ef6eea5e9edb",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<h2>لا، فهي لا تساعدك على إجراء علاقات قيمة.</h2>",
+								"correct": false,
+								"answerId": "dfdcb574-0c4b-4ba8-b448-3856c5e2ddaa",
+								"type": "text"
+							},
+							{
+								"content": "<h2>نعم!</h2>",
+								"correct": true,
+								"answerId": "83e72648-1ff8-46c9-ba3a-9ab6112d62b1",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "3fe858a6-08bc-4e09-a2c4-b44079e351a5"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "",
+					"content": "<h2>هل ستساعدني فرصة ثانية للتعليم (فرصة ثانية للتعليم) على إقامة علاقات مع الآخرين الذين يمكنهم مساعدتي في النجاح؟</h2>"
+				},
+				"answers": {
+					"correct": "<h2>نعم!</h2>",
+					"incorrect": [
+						"<h2>لا، فهي لا تساعدك على إجراء علاقات قيمة.</h2>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">يساعدك برنامج فرصة ثانية للتعليم على بناء علاقات خارج البرنامج مع الشركات ومنظمات الدعم والدوائر الحكومية ومؤسسات التعليم الرسمي.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f3399c40-fc81-474d-b780-4acc9328aa75",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f3399c40-fc81-474d-b780-4acc9328aa75"
+			},
+			"data": {
+				"prompt": "Swipe to continue",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": null,
+						"caption": "<h1 style=\"text-align: center\">لقد أنهيت الاختبار!</h1><h1 style=\"text-align: right\">قبل أن تذهبي، يرجى إعلامنا برأيك في هذه الدورة التدريبية.</h1>"
+					}
+				],
+				"doneText": "Continue",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c822370f-64f2-4111-bce3-8ac56c586cd0",
+			"type": "slider-survey",
+			"subtype": "slider",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Slider",
+			"templateDescription": "Gather numerical feedback",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c822370f-64f2-4111-bce3-8ac56c586cd0"
+			},
+			"data": {
+				"slider": {
+					"min": 1,
+					"max": 5,
+					"prefix": "",
+					"suffix": "",
+					"increment": 1,
+					"decimals": 0,
+					"labels": 5,
+					"minLabel": "<p>غير مفيد على الإطلاق</p>",
+					"maxLabel": "<p>مفيد جداً</p>"
+				},
+				"prompt": "<p class=\"text-transform-uppercase\">اسحبي لتحديد إجابة</p>",
+				"question": {
+					"min": null,
+					"content": "<p>ما مدى فائدة هذه الدورة التدريبية بالنسبة لك؟</p>",
+					"contentType": "html",
+					"id": "d56f7ce4-2be6-8610-0812-9b47b575f51d"
+				},
+				"doneText": "Continue",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		},
+		{
+			"id": "6ddf6f3e-441c-4be9-8adf-9f767a3c3b1d",
+			"type": "multiple-choice-survey",
+			"subtype": "yes-no",
+			"name": 17,
+			"displayIndex": 18,
+			"templateName": "Survey",
+			"templateDescription": "Ask a multiple choice question",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "6ddf6f3e-441c-4be9-8adf-9f767a3c3b1d"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"answers": [
+					{
+						"id": "cc61b7a9-e8fc-2c7b-2b5c-3610d8d08c0e",
+						"content": "<p>نعم</p>"
+					},
+					{
+						"id": "92d5c6a9-2c2c-8e66-8280-099b8b746052",
+						"content": "<p>لا</p>"
+					}
+				],
+				"prompt": "<p class=\"text-transform-uppercase\">اختاري أفضل إجابة</p>",
+				"question": {
+					"min": null,
+					"content": "<p>هل تنصحي بهذه الدورة التدريبية لصديقة؟</p>",
+					"contentType": "text",
+					"id": "1ee2b916-fb5b-a744-d8a1-2f1fff6dd25e"
+				},
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "4b5973d7-6a9c-44f7-a744-6c4030acf840",
+			"type": "free-text-survey",
+			"subtype": "free-text",
+			"name": 18,
+			"displayIndex": 19,
+			"templateName": "Free text",
+			"templateDescription": "Free text input for user feedback",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4b5973d7-6a9c-44f7-a744-6c4030acf840"
+			},
+			"data": {
+				"prompt": "<p class=\"text-transform-uppercase\">اكتبي إجابتك</p>",
+				"question": {
+					"min": 0,
+					"content": "<p>يُرجى مشاركة أي ملاحظات أخرى حول الدورة من خلال النقر والكتابة في المربع أدناه.</p><p></p><p>شكراً لك!</p>",
+					"contentType": "html",
+					"id": "1c00c0b7-0298-f56d-4df0-a79da5727863"
+				},
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		},
+		{
+			"id": "ee6d7697-6acb-4925-8f6c-0644e9fcb958",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 19,
+			"displayIndex": 20,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ee6d7697-6acb-4925-8f6c-0644e9fcb958"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/SCE_logo_transparent_o6gskg.png",
+						"caption": "<p style=\";\"></p>"
+					},
+					{
+						"image": "fit_content_assets/UN_Women_partnership_logo_blue_zhmr27.png",
+						"caption": "<p style=\";\"></p>"
+					},
+					{
+						"image": "fit_content_assets/UNW_3_rq34rn.png",
+						"caption": "<p style=\";\"></p>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c29ba120-d11d-4746-ac67-4c1bf9bf374c",
+			"type": "exit",
+			"subtype": "default",
+			"name": 20,
+			"displayIndex": 21,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "c29ba120-d11d-4746-ac67-4c1bf9bf374c"
+			},
+			"data": {
+				"content": "## لقد أكملت دورة التنمية الذاتية.",
+				"buttonText": "الخروج من الدرس",
+				"title": "<p><strong>تهانينا!</strong></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "اختبار",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121e824dadf227d05733"
+}

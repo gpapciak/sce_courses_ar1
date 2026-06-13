@@ -1,0 +1,1152 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 70%;\n  height: 100%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "cab1964f-927f-4c74-a2d1-331d24354f4f",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "cab1964f-927f-4c74-a2d1-331d24354f4f"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Self-Development_Pathways_Cover_octxju.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>الوكالة</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "5e3c90f8-5b17-4d80-9213-8c40c4771ecb",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "5e3c90f8-5b17-4d80-9213-8c40c4771ecb"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">الوكالة هي شعورك بالسيطرة على مجريات حياتك - قدرتك على التأثير على أفكارك وسلوكك وأفعالك.</h2><h2 style=\";\">إنها الثقة في قدرتك على التعامل مع ما تلقيه عليك الحياة.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">إذا كان لدى شخص ما \"وكالة\"، فهذا يعني أن لديه القدرة على التصرف، أو اتخاذ قرارات خاصة به، أو التأثير على قرارات الآخرين.</h2><h2 style=\";\">هذا لا يعني أنه لا يوجد أي شخص آخر له أي تأثير على حياته، ولكن هو نفسه لديه بعض السيطرة.</h2><h2 style=\";\">يمكنه تحمل مسؤولية أفعاله.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": true,
+					"audio_file": "fit_content_assets/PG_Mod3_AUD01_AR_adykyt.mp3"
+				}
+			}
+		},
+		{
+			"id": "b4807cc5-5623-4cca-8437-64d98b7f3f77",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b4807cc5-5623-4cca-8437-64d98b7f3f77"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/Self-Development_M3_L2.1_ggleiu.jpg",
+						"caption": "<h2>من المهم أن نفهم مفهوم الوكالة لأننا نشأنا جميعًا في عائلات ومجتمعات ذات قواعد وتوقعات تحدّ ما نقوم به.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>قد نشعر أحيانًا أن كل ما نقوم به يتحدد بأشياء خارجة عن سيطرتنا مثل مقدار المال الذي نملكه، وتربيتنا، وواجبات الرعاية لدينا، والأدوار التي يتم تشجيعنا كنساء على لعبها.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": true,
+					"audio_file": "fit_content_assets/PG_Mod3_AUD02_AR_u7zysm.mp3"
+				}
+			}
+		},
+		{
+			"id": "d462caa3-9b5a-4d00-b719-d199b853039f",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d462caa3-9b5a-4d00-b719-d199b853039f"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">ولكن عندما ندرك أننا نسيطر على بعض جوانب حياتنا على الأقل، فإننا نشعر بالتمكين.</h2><h2 style=\";\"> نحن ندرك أنه يمكننا اتخاذ قرارات بأنفسنا وأن حياتنا لا يجب أن تتشكل بالكامل بواسطة قوى خارجية.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "fit_content_assets/Self-Development_M3_L2._zgvr6s.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">أنت تمارسين قوتك كل يوم، حتى لو بطرق صغيرة.</h2><h2 style=\";\">أنت تمارسين سلطتك الذاتية باختيار القيام بهذه الدورة.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": true,
+					"audio_file": "fit_content_assets/PG_Mod3_AUD03_AR_ndpdg5.mp3"
+				}
+			}
+		},
+		{
+			"id": "bc413972-7f7c-4190-a59f-ff85e49e9667",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bc413972-7f7c-4190-a59f-ff85e49e9667"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اقرئي المزيد</p>",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "متابعة",
+				"content": [
+					"## وهنا بعض الأمثلة:",
+					"## البحث عن التدريب أو إيجاد طرق لتعلم أشياء جديدة.",
+					"<h2>الطلب من شريكك الذهاب معك إلى عيادة الطبيب ليكون إلى جانبك.</h2>",
+					"<h2>الطلب من أحد أقاربك مبلغًا صغيرًا من المال لمساعدتك في بدء مشروع تجاري.</h2>",
+					"<h2>إعادة ترتيب كيفية قضاء الوقت خلال اليوم بحيث يكون لديك نصف ساعة كل يوم للمذكّرة.</h2>"
+				],
+				"title": "<p>هناك طريقة أخرى للنظر إلى الوكالة وهي رؤيتها على أنها قادرة على التشكيك في القرارات التي تم اتخاذها لك أو التوقعات التي من المفترض أنك ستتوافقين معها.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": true,
+					"audio_file": "fit_content_assets/PG_Mod3_AUD04_AR1_nsa8um.mp3"
+				}
+			}
+		},
+		{
+			"id": "0c612267-164a-43aa-bf53-d781e82de56f",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "0c612267-164a-43aa-bf53-d781e82de56f"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/IND_Radha_Jaat_UN_Women_Ruhani_Kaur-600_yb6vfc.jpg",
+						"caption": "<h2 style=\";\"><span style=\"mso-ansi-language:EN\">خلال الأيام المقبلة، فكّري في مدى ارتباط ما يحدث لك بالقوى الخارجية، ومدى ارتباطه بقراراتك الخاصة.</span></h2><h2 style=\";\"><span style=\"mso-ansi-language:EN\">إنه سؤال صعب ولكنه مثير للاهتمام!</span></h2><h2 style=\";\"><span style=\"mso-ansi-language:EN\">ومعرفة ما إذا كانت هناك أشياء صغيرة يمكنك تغييرها، مثل قضاء بضع دقائق من وقت الفراغ بطريقة مختلفة.</span></h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": true,
+					"audio_file": "fit_content_assets/PG_Mod3_AUD05_AR_zxefvs.mp3"
+				}
+			}
+		},
+		{
+			"id": "919df47d-15ce-43ed-b6f7-4909d818b02d",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "919df47d-15ce-43ed-b6f7-4909d818b02d"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\"><span style=\"mso-ansi-language:EN\">نرى الآن بعض الأمثلة لنساء يمارسن وكالاتهن في مواقف مختلفة.</span></h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "dcb3225d-10f3-441a-8b36-811d0dec1878",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "dcb3225d-10f3-441a-8b36-811d0dec1878"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/PG_Mod3_IMG01_nr9yxz_bugnfj.png",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<p>\"ميرا\"</p><h2>لاحظت \"ميرا\" ظهور أعراض مرض خطير على طفلها.</h2>",
+						"imagePosition": "Top",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>المعتقدات التقليدية قوية في مجتمعها، وعادةً ما يتعين على المرأة الحصول على إذن من الرجل لطلب المساعدة الطبية. ولكن ميرا قررت أن تأخذ طفلها إلى أقرب عيادة بمفردها على الفور. فإنها تعتقد أن هذا أمر بالغ الأهمية لصحة طفلها.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "69268950-e046-4e47-b0ce-2da9c0994319",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>كيف تصفين تصرفات \"ميرا\" في طلب الرعاية الطبية لطفلها؟</p>",
+							"questionId": "ea589c1a-606b-4cb4-ab9f-f6907cd16f02",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>إنها تتدخل من دون داع.</p>",
+								"correct": false,
+								"answerId": "af7b89e9-993d-4f76-961f-e0edf1874050",
+								"type": "text"
+							},
+							{
+								"content": "إنها غير مطيعة.",
+								"correct": false,
+								"answerId": "796b388a-8c16-4a93-a403-bca0b3ec92a4",
+								"type": "text"
+							},
+							{
+								"content": "إنها تظهر قوتها وشعورها بالمسؤولية.",
+								"correct": true,
+								"answerId": "bc05fcaf-bc3f-4205-9732-bc9f4ab7ecfe",
+								"type": "text"
+							},
+							{
+								"content": "إنها غير حاسمة.",
+								"correct": false,
+								"answerId": "3c856291-b0ad-40c6-9dee-76a50ed96e7a",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "69268950-e046-4e47-b0ce-2da9c0994319"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "118275b0-5be4-492a-aca6-341aeee16dd3",
+						"content": "<p>إنها تتدخل من دون داع.</p>",
+						"correct": false
+					},
+					{
+						"id": "07703ee5-bb5f-4912-a036-d4792e50d551",
+						"content": "إنها غير مطيعة.",
+						"correct": false
+					},
+					{
+						"id": "f393edc4-902e-492c-9959-a39e2156fb3b",
+						"content": "إنها تظهر قوتها وشعورها بالمسؤولية.",
+						"correct": true
+					},
+					{
+						"id": "befaf2c7-df2d-466c-b6c8-82c755e2a443",
+						"content": "إنها غير حاسمة.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>من المؤكد أن \"ميرا\" لا تتدخل من دون داع لأنها تعلم أن طفلها يحتاج إلى مساعدة طبية. ومن خلال الذهاب إلى العيادة بمفردها، من دون انتظار الحصول على إذن، تكون حاسمة وليست مترددة. وهي ليست عاصية. <br><br>ومن خلال اتخاذ مثل هذا القرار بمفردها، <strong>تظهر قوتها وشعورها بالمسؤولية</strong>.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>كيف تصفين تصرفات \"ميرا\" في طلب الرعاية الطبية لطفلها؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "92fdf059-cf7a-4fd1-b9ae-6ad90335aa15",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "92fdf059-cf7a-4fd1-b9ae-6ad90335aa15"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/IND_Spice_Unit_UN_Women_Ruhani_Kaur-600_hcvi99.jpg",
+						"caption": "<h2>هل يمكنك أن تفكري في امرأة تعرفهيا تميل إلى التصرف بحزم بهذه الطريقة، وكأنها هي المسيطرة دائمًا وتتحمل المسؤولية؟</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "3f5b24a4-486d-4348-8ebc-4f4fe8e60d11",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3f5b24a4-486d-4348-8ebc-4f4fe8e60d11"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/PG_Mod3_IMG02_itujr4_btaf37.png",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<p>\"لوز\"</p><h2>تعيش \"لوز\" في قرية ريفية. لا يتم تشجيع النساء على مواصلة التعليم، لكن \"لوز\" قررت الالتحاق ببرنامج تدريبي. وهي تعتقد أن تعلم مهارات جديدة سيساعدها على المساهمة في دخل أسرتها.</h2>",
+						"imagePosition": "Top",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "715d6482-80d9-401d-9876-893c5a1979db",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## ما الذي يوضحه قرار لوز؟",
+							"questionId": "d5206894-c77f-47a2-b5fd-75e528b7721c",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>عدم احترام القيم العائلية</p>",
+								"correct": false,
+								"answerId": "5a83bb6d-4f77-4ace-bc6a-80f1f02bfb82",
+								"type": "text"
+							},
+							{
+								"content": "عدم احترام الرجال",
+								"correct": false,
+								"answerId": "e71dcb21-4416-47d2-bf13-df75ca7cb4d4",
+								"type": "text"
+							},
+							{
+								"content": "<p>وكالة</p>",
+								"correct": true,
+								"answerId": "fae2a843-582b-444b-94ce-ca540fdd9ad8",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "715d6482-80d9-401d-9876-893c5a1979db"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "",
+					"content": "## ما الذي يوضحه قرار لوز؟"
+				},
+				"answers": {
+					"correct": "<p>وكالة</p>",
+					"incorrect": [
+						"<p>عدم احترام القيم العائلية</p>",
+						"عدم احترام الرجال"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "قرار لوز لا يتعلق بالالتزام بالأدوار التقليدية أو إظهار عدم الاحترام للرجال. إنها لا تتمرد على القيم العائلية لأنها تفعل ذلك من أجل عائلتها.\n<br><br> بل ** إنها تظهر المبادرة والقوة **.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "62c81a7c-6be8-423b-ada0-2496cc004a77",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "62c81a7c-6be8-423b-ada0-2496cc004a77"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/PG_Mod3_IMG03_nivcdu.png",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<p>\"سمر\"</p><h2>تعيش \"سمر\" في قرية قريبة من منطقة النزاع. والإمدادات الأساسية نادرة.</h2>",
+						"imagePosition": "Top",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>\"سمر\" عازمة على توفير الاستقرار لأطفالها وإنشاء مساحة تعليمية مؤقتة في المنزل باستخدام المواد التي جمعتها.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>على الرغم من التحديات، إلا أنها تحافظ على موقف إيجابي، مما يضمن استمرار أطفالها في التعلم وانشغالهم.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "a7668f19-e0b1-44ed-836b-80a29257f57a",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>في بيئة مليئة بالتحديات، ما الذي تظهره تصرفات \"سمر\"؟</p>",
+							"questionId": "e7b039ee-0d62-44ac-984d-f91a7b7f79f7",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "إنها تتحمل مخاطر غير ضرورية.",
+								"correct": false,
+								"answerId": "cede3738-4ef4-4457-8943-4915ade8f67a",
+								"type": "text"
+							},
+							{
+								"content": "إنها مفرطة في التفاؤل.",
+								"correct": false,
+								"answerId": "62ab7779-8767-47b6-b7d9-92d5e8b0b176",
+								"type": "text"
+							},
+							{
+								"content": "إنها تظهر المرونة والالتزام.",
+								"correct": true,
+								"answerId": "e0ad46b8-ba1b-4455-b177-700d4795f5e9",
+								"type": "text"
+							},
+							{
+								"content": "إنها تهرب.",
+								"correct": false,
+								"answerId": "a8f24c19-ecda-4e37-a8c3-35a75668e632",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "a7668f19-e0b1-44ed-836b-80a29257f57a"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "edcd371f-63cd-4d69-aa2e-d8ca3d6a3412",
+						"content": "إنها تتحمل مخاطر غير ضرورية.",
+						"correct": false
+					},
+					{
+						"id": "52b6fb20-a427-4da0-83a4-10a444e02f9f",
+						"content": "إنها مفرطة في التفاؤل.",
+						"correct": false
+					},
+					{
+						"id": "dcaaf7d4-51c8-487c-825f-c3fee1dacb74",
+						"content": "إنها تظهر المرونة والالتزام.",
+						"correct": true
+					},
+					{
+						"id": "8f997081-f7fc-4d5f-8126-2d6ee37ad1ed",
+						"content": "إنها تهرب.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>على الرغم من التحديات التي تواجهها، فإن جهود \"سمر\" الابداعية لتوفير مساحة تعليمية لأطفالها <strong>تظهر مرونتها وتفانيها</strong>. وأفعالها ليست مدفوعة بمخاطر غير ضرورية، أو تفاؤل لا أساس له من الصحة، أو هروب من الواقع.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>في بيئة مليئة بالتحديات، ما الذي تظهره تصرفات \"سمر\"؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "bfcb7116-e83f-4c33-a69a-05089f0a7986",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "bfcb7116-e83f-4c33-a69a-05089f0a7986"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/PG_Mod3_IMG03-800_wukf64.png",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>هل تعرفين امرأة مثل \"سمر،\" تبدو إيجابية دائمًا حتى عندما تمر بأوقات عصيبة؟</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "6bb95782-026a-42a2-9a0b-3d5a37231f64",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "6bb95782-026a-42a2-9a0b-3d5a37231f64"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/PG_Mod3_IMG04_towryb_xwwuya.png",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<p>\"غلوريا\"</p><h2>عادت \"غلوريا\" للتو إلى منزلها بعد أن تعرضت قريتها للهجوم. إنها تواجه التحدي المتمثل في إعادة بناء منزلها من الصفر.</h2>",
+						"imagePosition": "Top",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>الموارد شحيحة، لكن \"غلوريا\" تمكنت من خلق بيئة آمنة ومريحة لأطفالها.</h2><h2>إنها تشركهم بشكل إبداعي في صنع الألعاب من مواد معاد تدويرها، مما يحول عملية إعادة البناء إلى تجربة ترابط.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f699c27f-a0b6-4fd2-aca2-ff08d0121f13",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p style=\";\">ماذا تظهر عنها جهود \"غلوريا\" مع أطفالها؟</p>",
+							"questionId": "a878b148-ddda-400d-8e56-2bf7066b921c",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "## تهمل أطفالها",
+								"correct": false,
+								"answerId": "70e3a8e7-6964-402d-8a69-a7b76f252cf3",
+								"type": "text"
+							},
+							{
+								"content": "## إنها لا تحتاج إلى أي مساعدة",
+								"correct": false,
+								"answerId": "5b3a240f-2142-4913-9f4d-edc949c0f0b6",
+								"type": "text"
+							},
+							{
+								"content": "## إنها مرنة",
+								"correct": true,
+								"answerId": "3f69ea2e-a1ef-490a-a94c-d9c13283152c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f699c27f-a0b6-4fd2-aca2-ff08d0121f13"
+			},
+			"data": {
+				"answers": {
+					"correct": "## إنها مرنة",
+					"incorrect": [
+						"## تهمل أطفالها",
+						"## إنها لا تحتاج إلى أي مساعدة"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">إن الجهود التي تبذلها \"غلوريا\" لإشراك أطفالها أثناء إعادة بناء حياتهم تظهر مرونتها.<br><br>إنها لا تهمل أطفالها وتصرفاتها لا تظهر أنها لا تحتاج إلى أي مساعدة. فإنها <strong>تُظهر مرونتها</strong> وقدرتها على التعافي والاستمرار في مواجهة الصعوبات الشديدة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase\">ضعي دائرة حول الإجابة الصحيحة</p>",
+				"title": "<p style=\";\">ماذا تظهر عنها جهود \"غلوريا\" مع أطفالها؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c24dfaa2-4146-4fe3-ad75-d74ece9c1c88",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 17,
+			"displayIndex": 18,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c24dfaa2-4146-4fe3-ad75-d74ece9c1c88"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Self-Development_M3_L2.4_qff9gk.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">تذكر أيضًا أن طلب المساعدة هو مثال رائع على الوكالة.</h2><h2 style=\";\">فإنه يظهر أنك قررت أنك تريدين تغيير الأشياء.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/Self-Development_M3_L2.5_k1n44h.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">أنت تدركين أن أفضل طريقة للقيام بذلك ليست من خلال الصراع بمفردك ولكن بطلب المساعدة من الآخرين.</h2><h2 style=\";\">ويظهر أنك تريدين أن تكوني مسيطرة على ذاتك.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<p>شاهدي الآن \"فيث\"، إحدى المشاركات في فرصة ثانية للتعليم  في أستراليا والتي مرت بأوقات عصيبة، وهي تشجع النساء الأخريات اللواتي لديهن نضالات خاصة بهن.</p>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f7a32ca1-d14c-4891-a924-531d29789d7b",
+			"type": "video",
+			"subtype": "default",
+			"name": 18,
+			"displayIndex": 19,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f7a32ca1-d14c-4891-a924-531d29789d7b"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod3_VID03_AR_gmm0vk.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 51.006667,
+				"doneText": "متابعة",
+				"title": "فيديو",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "16b1d991-4a99-4992-98d7-184730e0e568",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 19,
+			"displayIndex": 20,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "16b1d991-4a99-4992-98d7-184730e0e568"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">قد لا أكون في الوضع الأمثل لإبداء إجابة مثالية، ولكني أفضل أن أخبر أخواتي في الخارج، أو أي امرأة مثلي واجهتها الصراعات والتحديات التي واجهتني، وأصبحت مهاجرة في بلد آخر وتخوض هذا الصراع. أود أن أخبرهن أن الصعاب لا تدوم طويلًا. فالعاصفة لابد يومًا أن تنقشع، ستنقشع، لتري من خلفها شروق الشمس بنهاية المطاف؛ لذا تحلي بالأمل وفكري بإيجابية. حققي ما بإمكانِك تحقيقه، وأنصح نفسي والأخريات: \"افعلن ما تستطعن من المهام، واتركن ما لا يسعكن إنجازه\". دعي الأمور تسري كما قُدر لها وامضي قدمًا. واصلي المسير.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/PG_Mod3_VID03_AR_h8pcmk.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<br>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e33b5fc8-b4c4-4763-bce8-f79f96a810b7",
+			"type": "exit",
+			"subtype": "default",
+			"name": 20,
+			"displayIndex": 21,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "e33b5fc8-b4c4-4763-bce8-f79f96a810b7"
+			},
+			"data": {
+				"content": "## بعد ذلك، سننظر في كيفية التعامل مع التغيير.",
+				"buttonText": "الخروج من الدرس",
+				"title": "عمل عظيم!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "الوكالة",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121e824dadf227d0572e"
+}

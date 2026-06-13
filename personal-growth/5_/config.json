@@ -1,0 +1,915 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 70%;\n  height: 100%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "3146045e-d795-45e0-88d6-4c55340dbd3c",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3146045e-d795-45e0-88d6-4c55340dbd3c"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Welcome_to_SEC_Program_L1C_zj5oyl.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **لغة الجسد**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "66d20510-aa46-4484-b929-d54d6a3ef9a1",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "66d20510-aa46-4484-b929-d54d6a3ef9a1"
+			},
+			"data": {
+				"before": {
+					"label": "\n",
+					"content": "fit_content_assets/UNW-L17_mi4fa7_vrpeon.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n\n",
+					"content": "<h2>نحن لا نتواصل بالكلمات فقط. في بعض الأحيان، يمكن أن تكشف وضعياتنا وإيماءاتنا وتعبيرات وجهنا عن أكثر مما نريد!</h2><h2>في الشرائح التالية، انظري إلى ما إذا كان بإمكانك تفسير لغة الجسد.</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": "#fff",
+				"prompt": "اخدشي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "لغة الجسد",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b15edce3-6a49-4a81-9f57-a75ec95d205e",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p><br>كيف تعتقدين أن هذه المرأة تبدو؟<br><br></p><img style=\"width:auto;height:130px;\" src=\"https://media.edapp.com/v1717524079/applications/64d3aab8f493ae000c9160e1/documents/UNW-L1_zbzrrc_ch66q7.jpg\">",
+							"questionId": "e10f5e74-fa6f-4e3e-969b-805b6447c241",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "غاضبة",
+								"correct": false,
+								"answerId": "20ecaa66-c40b-4a2f-82aa-745a09e2d6fa",
+								"type": "text"
+							},
+							{
+								"content": "حزينة",
+								"correct": false,
+								"answerId": "1ae57df2-196a-4675-94e6-798be9fef371",
+								"type": "text"
+							},
+							{
+								"content": "<p>تشعر بالملل</p>",
+								"correct": false,
+								"answerId": "43ea37cf-5ac0-4bd1-aea4-a8fbef088805",
+								"type": "text"
+							},
+							{
+								"content": "سعيدة",
+								"correct": true,
+								"answerId": "68907e4f-4bc8-4f8d-a900-f59ee394cfa9",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "b15edce3-6a49-4a81-9f57-a75ec95d205e"
+			},
+			"data": {
+				"answers": {
+					"correct": "سعيدة",
+					"incorrect": [
+						"غاضبة",
+						"حزينة",
+						"<p>تشعر بالملل</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>نعتقد أنها تبدو <strong>سعيدة</strong> لأنها تبتسم. ولكن تذكري أننا غالبًا ما نستخدم الابتسامة لإخفاء مشاعرنا <strong>الحقيقية</strong>.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase\">ضعي دائرة حول الإجابة الصحيحة</p>",
+				"title": "<p><br>كيف تعتقدين أن هذه المرأة تبدو؟<br><br></p><img style=\"width:auto;height:130px;\" src=\"https://media.edapp.com/v1717524079/applications/64d3aab8f493ae000c9160e1/documents/UNW-L1_zbzrrc_ch66q7.jpg\">",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "5e280bec-fe99-4a31-a9aa-7f0cda5162d5",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "ماذا عن هذه المرأة؟ هل تبدو... \n<br><br>\n<img src=\"https://media.edapp.com/v1717524351/applications/64d3aab8f493ae000c9160e1/documents/UNW-L2_xixlt2_cdtdv4.jpg\" style=\"width:auto;height:130px;\">",
+							"questionId": "373fdefa-e654-4655-aec7-9e668e6be4b4",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>واثقة من نفسها</p>",
+								"correct": true,
+								"answerId": "e81c385f-bad0-4d5e-a3ea-7bbb4789b44c",
+								"type": "text"
+							},
+							{
+								"content": "<p>متوترة</p>",
+								"correct": false,
+								"answerId": "d1c168bc-c16f-4c16-8ab9-c192d4e6b099",
+								"type": "text"
+							},
+							{
+								"content": "<p>في حالة تفكير</p>",
+								"correct": false,
+								"answerId": "a4555a9f-de26-4007-a118-86921a0b1899",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "5e280bec-fe99-4a31-a9aa-7f0cda5162d5"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "24d3fd77-91c6-4da1-80f6-ab8205ef1095",
+						"content": "<p>واثقة من نفسها</p>",
+						"correct": true
+					},
+					{
+						"id": "d3e20f18-9410-4a0c-aace-3a9f0893e7f7",
+						"content": "<p>متوترة</p>",
+						"correct": false
+					},
+					{
+						"id": "decc7806-b968-4ec6-b937-2190e92f9375",
+						"content": "<p>في حالة تفكير</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">يشير تعبيرها ووضعيتها إلى أنها تشعر <strong>بالثقة</strong> والسيطرة. ولا نعتقد أنها تبدو متوترة أو خائفة.</p><p style=\";\">نحن لا نتواصل فقط بالكلمات. فقد تكشف وضعياتنا وإيماءاتنا وتعبيرات وجهنا في بعض الأحيان عن أكثر مما نريد!</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "ماذا عن هذه المرأة؟ هل تبدو... \n<br><br>\n<img src=\"https://media.edapp.com/v1717524351/applications/64d3aab8f493ae000c9160e1/documents/UNW-L2_xixlt2_cdtdv4.jpg\" style=\"width:auto;height:130px;\">",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "b646d6c5-6e42-4b21-8af8-17d044151744",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>كيف تعتقدين أن هذه المرأة تبدو؟ <br><br></p><p></p>\n<img src=\"https://media.edapp.com/v1717524413/applications/64d3aab8f493ae000c9160e1/documents/UNW-L3_owowvj_t8a9sr.jpg\" style=\"width:auto;height:130px;\">",
+							"questionId": "b112d898-6c4e-493d-8d9a-3e93fff58aaa",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>سعيدة</p>",
+								"correct": false,
+								"answerId": "126c5a1a-3726-439f-82c3-d82a8f3c223a",
+								"type": "text"
+							},
+							{
+								"content": "<p>خائفة</p>",
+								"correct": false,
+								"answerId": "2e451bf5-80a0-46e4-809d-2f41a6da0154",
+								"type": "text"
+							},
+							{
+								"content": "<p>متحمسة</p>",
+								"correct": false,
+								"answerId": "12f1f5a2-09e0-4127-b0f9-a12473f9c879",
+								"type": "text"
+							},
+							{
+								"content": "<p>في حالة تفكير</p>",
+								"correct": true,
+								"answerId": "6c4cbdec-d434-4984-a47f-219abc40c50c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "b646d6c5-6e42-4b21-8af8-17d044151744"
+			},
+			"data": {
+				"answers": {
+					"correct": "<p>في حالة تفكير</p>",
+					"incorrect": [
+						"<p>سعيدة</p>",
+						"<p>خائفة</p>",
+						"<p>متحمسة</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "*ربما* تشعر بالسعادة أو الخوف أو الحماس، لكنها لا تظهر ذلك. إنها تبدو فقط ** مدروسة **. من الصعب معرفة ما تفكر فيه أو تشعر به.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase\">ضعي دائرة حول الإجابة الصحيحة</p>",
+				"title": "<p>كيف تعتقدين أن هذه المرأة تبدو؟ <br><br></p><p></p>\n<img src=\"https://media.edapp.com/v1717524413/applications/64d3aab8f493ae000c9160e1/documents/UNW-L3_owowvj_t8a9sr.jpg\" style=\"width:auto;height:130px;\">",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "bf248648-f1d5-4e0c-b585-41355ac78442",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p><br>كيف تعتقدين أن هذه المرأة تبدو؟ <br><br></p><img style=\"width:auto;height:130px;\" src=\"https://media.edapp.com/v1717524459/applications/64d3aab8f493ae000c9160e1/documents/UNW-L4_ak9nxn_o9l4tg.jpg\">",
+							"questionId": "b0297c1c-eacd-4dbf-bb66-4f7bb9775563",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>سعيدة</p>",
+								"correct": false,
+								"answerId": "b3b9395d-81d5-4b14-80c2-17113b995209",
+								"type": "text"
+							},
+							{
+								"content": "<p>متفاجئة</p>",
+								"correct": false,
+								"answerId": "d7ab54e8-0817-4226-a418-5f8d745ab7bd",
+								"type": "text"
+							},
+							{
+								"content": "<p>في حالة كراهية</p>",
+								"correct": false,
+								"answerId": "10fb5159-6192-45df-868f-1ece6b2129a7",
+								"type": "text"
+							},
+							{
+								"content": "<p>حزينة قليلا</p>",
+								"correct": true,
+								"answerId": "b867aac9-5e3f-4483-a563-03a14dac2f78",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "bf248648-f1d5-4e0c-b585-41355ac78442"
+			},
+			"data": {
+				"answers": {
+					"correct": "<p>حزينة قليلا</p>",
+					"incorrect": [
+						"<p>سعيدة</p>",
+						"<p>متفاجئة</p>",
+						"<p>في حالة كراهية</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>نعتقد أنها تبدو <strong>حزينة بعض الشيء </strong>. من المؤكد أن وجهها لا يبدو سعيدًا أو مندهشًا أو في حالة كراهية. <br><br>ربما تكون مستغرقة في التفكير فحسب، وليست حزينة، و<strong>لا يمكننا وضع افتراضات</strong> حول ما يشعر به الناس من خلال تعبيراتهم فقط، لكنها تبدو حزينة في هذه الصورة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase\">ضعي دائرة حول الإجابة الصحيحة</p>",
+				"title": "<p><br>كيف تعتقدين أن هذه المرأة تبدو؟ <br><br></p><img style=\"width:auto;height:130px;\" src=\"https://media.edapp.com/v1717524459/applications/64d3aab8f493ae000c9160e1/documents/UNW-L4_ak9nxn_o9l4tg.jpg\">",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "5138c1b3-cde3-439b-8482-7e7c0521b04e",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p style=\"text-align: center; ;\">من خلال النظر في عيون هذه الفتاة، هل تعتقدين أنها تبدو… <br><br></p><p></p>\n<img src=\"https://media.edapp.com/v1717524519/applications/64d3aab8f493ae000c9160e1/documents/UNW-L5_a6a6ga_a9free.jpg\" style=\"width:auto;height:130px;\">",
+							"questionId": "9830a3f1-48a9-4895-a94f-697a4d087dd4",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>حزينة</p>",
+								"correct": false,
+								"answerId": "ebcb1103-9751-44ee-9ee4-f659bdcc4d9b",
+								"type": "text"
+							},
+							{
+								"content": "<p>متضايقة</p>",
+								"correct": false,
+								"answerId": "045c0b96-ce3f-490a-838f-a9dba3d284ba",
+								"type": "text"
+							},
+							{
+								"content": "في حيرة",
+								"correct": false,
+								"answerId": "e53898a4-6fb2-45bc-a122-21bcb9f1ff8e",
+								"type": "text"
+							},
+							{
+								"content": "<p>سعيدة</p>",
+								"correct": true,
+								"answerId": "7f889c3a-356d-4e0c-8d6a-d6f5a17e67e9",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "5138c1b3-cde3-439b-8482-7e7c0521b04e"
+			},
+			"data": {
+				"answers": {
+					"correct": "<p>سعيدة</p>",
+					"incorrect": [
+						"<p>حزينة</p>",
+						"<p>متضايقة</p>",
+						"في حيرة"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "يمكننا أن نقول الكثير من عيون الشخص! لا يمكننا رؤية الكثير من وجه هذه الفتاة، ولكن يبدو أنها تبتسم و**سعيدة**.\n<br><br> ستبدو عيناها مختلفتين تمامًا إذا كانت عابسة أو تشعر بالحزن أو الانزعاج أو الحيرة.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">ضعي دائرة حول الإجابة الصحيحة</p>",
+				"title": "<p style=\"text-align: center; ;\">من خلال النظر في عيون هذه الفتاة، هل تعتقدين أنها تبدو… <br><br></p><p></p>\n<img src=\"https://media.edapp.com/v1717524519/applications/64d3aab8f493ae000c9160e1/documents/UNW-L5_a6a6ga_a9free.jpg\" style=\"width:auto;height:130px;\">",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f47b9484-1e5e-4849-9c5d-31977c3d02ac",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p>لغة جسد هذه الفتات تجعلها تبدو…</p>",
+							"questionId": "32c95e94-2256-466b-b2db-9ebd75a7e482",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>أنها تشعر بالملل</p>",
+								"correct": false,
+								"answerId": "14360edc-6950-41e1-89dc-ff44697d6fae",
+								"type": "text"
+							},
+							{
+								"content": "<p>متوترة</p>",
+								"correct": false,
+								"answerId": "bb432b83-7a86-4f88-822b-89cf05e589c7",
+								"type": "text"
+							},
+							{
+								"content": "<p>غاضبة ومحبطة</p>",
+								"correct": true,
+								"answerId": "88c3ab4b-db64-4702-96e9-17599808e2f4",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "f47b9484-1e5e-4849-9c5d-31977c3d02ac"
+			},
+			"data": {
+				"message": {
+					"responder": "",
+					"sender": "",
+					"content": "<p>لغة جسد هذه الفتات تجعلها تبدو…</p>"
+				},
+				"answers": {
+					"correct": "<p>غاضبة ومحبطة</p>",
+					"incorrect": [
+						"<p>أنها تشعر بالملل</p>",
+						"<p>متوترة</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>إنها ترفع ذراعيها أمام جهاز الكمبيوتر الخاص بها وتتجهم، مما يوحي ببعض <strong>الغضب والانزعاج</strong>. <br><br>إذا كانت تشعر بالملل، فمن المحتمل أن تجلس على كرسيها وذراعيها إلى الأسفل، وإذا كانت تشعر بالتوتر، فستجلس ولكن ذراعيها ستكون بجانبها.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": " <center><img src=\"https://media.edapp.com/v1695227112/applications/64d3aab8f493ae000c9160e1/documents/UNW-S1_h4rv9a.jpg\n\" style=\"width:auto;height:130px;\">\n",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "67e6d0f0-674d-4faf-bf23-a02e5b7ddad0",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "ويبدو أن هذه المرأة... \n<center>\n<img src=\"https://media.edapp.com/v1695227114/applications/64d3aab8f493ae000c9160e1/documents/UNW-S2_qwzmdz.jpg\" style=\"width:auto;height:130px;\">\n",
+							"questionId": "f5ed7d03-4a2d-4085-9f2c-6372625caf11",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>قد اكتشفت شيئًا مفاجئًا للغاية</p>",
+								"correct": true,
+								"answerId": "541c979c-0bfe-4f34-b8b7-49396738c2ce",
+								"type": "text"
+							},
+							{
+								"content": "<p>غاضبة جدًا</p>",
+								"correct": false,
+								"answerId": "aa5414c8-1ac4-4e3a-91bc-d18d3ad65607",
+								"type": "text"
+							},
+							{
+								"content": "<p>jشعر بالحزن والبؤس</p>",
+								"correct": false,
+								"answerId": "3e9737b6-e955-478b-99b6-91082a3117d0",
+								"type": "text"
+							},
+							{
+								"content": "<p>تشعر بالامتنان</p>",
+								"correct": false,
+								"answerId": "de579117-9b36-4f8b-afdc-c8b943bc8b78",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "67e6d0f0-674d-4faf-bf23-a02e5b7ddad0"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "6d2ac404-f4d5-4b35-8980-f07f228d9848",
+						"content": "<p>قد اكتشفت شيئًا مفاجئًا للغاية</p>",
+						"correct": true
+					},
+					{
+						"id": "996892d5-7dca-4735-b98f-eecc83aa7f75",
+						"content": "<p>غاضبة جدًا</p>",
+						"correct": false
+					},
+					{
+						"id": "90bd57d0-6e6d-4bde-bbc7-3d072da14480",
+						"content": "<p>jشعر بالحزن والبؤس</p>",
+						"correct": false
+					},
+					{
+						"id": "fc2dc8ee-27a8-4885-8c76-51ff551cf4c1",
+						"content": "<p>تشعر بالامتنان</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>الحواجب المرتفعة والعينان والواسعتان والفم المفتوح تجعلها تبدو <strong>مندهشة للغاية</strong>. وسيكون لديها تعبيرات وجه مختلفة تمامًا إذا كانت غاضبة أو حزينة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "ويبدو أن هذه المرأة... \n<center>\n<img src=\"https://media.edapp.com/v1695227114/applications/64d3aab8f493ae000c9160e1/documents/UNW-S2_qwzmdz.jpg\" style=\"width:auto;height:130px;\">\n",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "6ce6f9b6-71bc-4c6b-9228-f14db8d37b2d",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## ما الذي تنقله أنجو من خلال لغة جسدها؟",
+							"questionId": "8fa9570e-ab3b-4336-b4b8-f74ded354743",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "إنها تشعر بالغضب ولا تريد التحدث.",
+								"correct": false,
+								"answerId": "36dad83d-4e77-4280-a87a-23ea3ecc0d23",
+								"type": "text"
+							},
+							{
+								"content": "إنها تشعر بالملل وتريد العودة إلى المنزل.",
+								"correct": false,
+								"answerId": "0868cafe-030e-493c-b36f-c9278b7ff471",
+								"type": "text"
+							},
+							{
+								"content": "إنها مهتمة بالأشخاص الذين تتحدث إليهم وتريد التواصل معهم.",
+								"correct": true,
+								"answerId": "05fef3b4-2772-405f-b20c-d3e54c1e5212",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "6ce6f9b6-71bc-4c6b-9228-f14db8d37b2d"
+			},
+			"data": {
+				"message": {
+					"responder": "",
+					"sender": "",
+					"content": "## ما الذي تنقله أنجو من خلال لغة جسدها؟"
+				},
+				"answers": {
+					"correct": "إنها مهتمة بالأشخاص الذين تتحدث إليهم وتريد التواصل معهم.",
+					"incorrect": [
+						"إنها تشعر بالغضب ولا تريد التحدث.",
+						"إنها تشعر بالملل وتريد العودة إلى المنزل."
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>تعبيرات وجه أنجو المفتوحة وابتسامتها ويداها المرفوعتان تشير إلى أنها تستمتع بالحديث. يبدو أنها تشرح شيئًا ما. <strong>من المؤكد أنها لا تبدو غاضبة ولا تشعر بالملل.</strong></p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<center>\n<img src=\" https://media.edapp.com/v1717574418/applications/64d3aab8f493ae000c9160e1/documents/UNW-L6_st6av7_zuprs8.jpg\" style=\"width:auto;height:130px;\">",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "d3787051-d827-436e-b804-ed2e20f61593",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d3787051-d827-436e-b804-ed2e20f61593"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">ضعي في اعتبارك أن هذه الأمثلة بسيطة جدًا وربما لم توافقي على بعض الإجابات.</h2><h2 style=\";\">قد يكون من الصعب جدًا تفسير لغة الجسد، فالتجهم لا يعني دائمًا أن الشخص غاضب، تمامًا كما لا تعني الابتسامة دائمًا أن الشخص سعيد.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>الهدف من هذا الدرس بسيط: أننا يجب أن نكون حساسسات لكيفية تحدث الناس بوجوههم وأيديهم ووضعياتهم، وكذلك ما يقولونه بكلماتهم.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "507da6ee-b9ba-429a-8668-ede41ac0839e",
+			"type": "exit",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "507da6ee-b9ba-429a-8668-ede41ac0839e"
+			},
+			"data": {
+				"content": "<h2>في الدرس التالي سنلقي نظرة على بعض الصعوبات التي تواجهنا نحن النساء عند التواصل مع الآخرين.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "<p>تقومين بعمل رائع!</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "لغة الجسد",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121e824dadf227d05729"
+}

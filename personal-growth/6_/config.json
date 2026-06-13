@@ -1,0 +1,992 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 70%;\n  height: 100%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "1bc6cadd-1183-4361-9805-ac960cdd9e93",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1bc6cadd-1183-4361-9805-ac960cdd9e93"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/UN_Women_Christopher_Herwig_9_-hands_ki0rqb.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **صعوبات التواصل**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ec128b17-bc70-4545-9f19-97d7270a75f1",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ec128b17-bc70-4545-9f19-97d7270a75f1"
+			},
+			"data": {
+				"before": {
+					"label": "<h2>قد يكون التواصل صعبًا للغاية في بعض الأحيان. وهذا أمر مفاجئ بعض الشيء، عندما تفكرّي في ذلك.</h2>",
+					"content": "fit_content_assets/UNW-L18_uhuxls_1_x4jxz4.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "### ولكن نفس الكلمات بالضبط يمكن تفسيرها بشكل مختلف من قبل أشخاص مختلفين.",
+					"content": "<h2>في النهاية، نحن نتواصل منذ يوم ولادتنا، ونقوم بذلك كل يوم، في العديد من المواقف المختلفة ومع جميع أنواع الأشخاص المختلفين.</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": "#fff",
+				"prompt": "اخدشي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "<br>**التواصل قد يكون صعبًا**",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "9303d00b-d77e-4d2d-90b0-6aa232dbce1e",
+			"type": "reveal",
+			"subtype": "reveal",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Reveal",
+			"templateDescription": "Flip cards to reveal more details",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9303d00b-d77e-4d2d-90b0-6aa232dbce1e"
+			},
+			"data": {
+				"content": [
+					{
+						"title": "الإعراب عن القلق",
+						"description": "هل أنت بخير؟"
+					},
+					{
+						"title": "إهانة",
+						"description": "<p>تبدو فظيعًا!</p>"
+					},
+					{
+						"title": "توبيخ",
+						"description": "لماذا لا تعتني بنفسك؟"
+					}
+				],
+				"prompt": "حددي كل عنصر لمعرفة المزيد",
+				"focus": true,
+				"doneText": "متابعة",
+				"title": "على سبيل المثال، يمكن فهم تعليق بسيط مثل &quot;تبدو متعبًا&quot; على النحو التالي:",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ce5617cb-2e39-4b68-bde4-bff1970bff40",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ce5617cb-2e39-4b68-bde4-bff1970bff40"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/Lessons_from_SEC_L2.2_zdszvk.jpg",
+						"caption": "<h2>يجد الكثير منّا صعوبة في التحدث مباشرة و<strong>قول ما نعنيه حقًا</strong> لأننا لا نريد الإساءة ونريد تجنب الصراع.</h2>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L21_j95lid_havg2l.jpg",
+						"caption": "## كنساء، قد نفتقر أيضًا إلى الثقة في التحدث مع الآخرين، وخاصة الرجال والنساء الذين لا نعرفهم، ومشاركة أفكارنا وآرائنا. ولكن كما هو الحال مع كل شيء، **الثقة تنمو مع الممارسة**."
+					},
+					{
+						"image": "",
+						"caption": "<h2>بعد ذلك، شاهدي اثنين من ميسرات فرصة ثانية للتعليم يتحدثان عن كيفية اكتسابهما الثقة في أنفسهما أثناء <strong>تطوير فن التواصل</strong>.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "7c56c320-aa53-41ae-9c1b-a2f1af31def3",
+			"type": "video",
+			"subtype": "default",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "7c56c320-aa53-41ae-9c1b-a2f1af31def3"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod2_VID02_AR_y9raje.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 46.121361,
+				"doneText": "متابعة",
+				"title": "فيديو",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "df63af52-7a06-4798-8770-6477499a3276",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "df63af52-7a06-4798-8770-6477499a3276"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">[سومان] عندما بدأت العمل، واجهتني العديد من التحديات. لم يكن من السهل التواصل مع النساء في القرى. لكن مع مرور الوقت، أدركت أنني لم أتعلم الكثير فحسب بل طورت أيضًا من مهارتي في فن التواصل مع رجال القرية ونسائها.</h2><p></p><h2 style=\";\">[أنورادها] عندما بدأت العمل، كنت أفتقر إلى الخبرة ولم أكن أعرف قيمتي أيضًا. لكن بعد ذلك أدركت قيمتي وتمكنت من تعليم الناس. في البداية، لم أُجيد تعليمهم. لكن الآن، أصبحت أُجيد الأمر وأتمنى لو كان بإمكاني فهم نفسي بصورة أفضل في وقت أبكر.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/PG_Mod2_VID02_AR_t5xupi.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "6f3775bb-501c-4a0a-9138-eb9cc65c3e27",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "6f3775bb-501c-4a0a-9138-eb9cc65c3e27"
+			},
+			"data": {
+				"doneText": "متابعة",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/UNW-S6X_pcjstj.png",
+				"prompt": "<p style=\";\" class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">استكشفي كل منطقة من الصورة،</p><p style=\";\" class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">بدءًا بالمرأة</p>",
+				"appearance": {
+					"waypointColor": "Black"
+				},
+				"lightbox": {
+					"background": "#fff",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/UNW-L8_qzvl9r.png",
+						"caption": "<h2 style=\";\">في الكثير من الأحيان، عندما تتحدث النساء عن آرائهن، أو يكون لديهن آراء قوية، أو يتحدثن بثقة، يتم انتقادهن لأنهن يتعارضن مع أعراف المجتمع.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.27591135660807287,
+							"xMax": 0.7270574951171875,
+							"yMin": 0.008608194986979166,
+							"xMin": 0.2894388834635417
+						}
+					},
+					{
+						"image": "fit_content_assets/7_db0ddv.jpg",
+						"caption": "",
+						"narration": "",
+						"region": {
+							"yMax": 0.36331013997395833,
+							"xMax": 0.28065694173177086,
+							"yMin": 0.1833477783203125,
+							"xMin": 0.03125
+						}
+					},
+					{
+						"image": "fit_content_assets/8_ozlvz3.jpg",
+						"caption": "",
+						"narration": "",
+						"region": {
+							"yMax": 0.5641781616210938,
+							"xMax": 0.28386861165364585,
+							"yMin": 0.38342010498046875,
+							"xMin": 0.025448404947916666
+						}
+					},
+					{
+						"image": "fit_content_assets/9_tidbnn.jpg",
+						"caption": "",
+						"narration": "",
+						"region": {
+							"yMax": 0.7636863199869791,
+							"xMax": 0.26973388671875004,
+							"yMin": 0.5917246500651042,
+							"xMin": 0.019560139973958335
+						}
+					},
+					{
+						"image": "fit_content_assets/6_azesng.jpg",
+						"caption": "",
+						"narration": "",
+						"region": {
+							"yMax": 0.31134267171223956,
+							"xMax": 0.9973380533854167,
+							"yMin": 0.14890045166015625,
+							"xMin": 0.7536749267578124
+						}
+					},
+					{
+						"image": "fit_content_assets/4_wfbxni.jpg",
+						"caption": "",
+						"narration": null,
+						"region": {
+							"yMax": 0.520037841796875,
+							"xMax": 0.8896931966145833,
+							"yMin": 0.35559336344401044,
+							"xMin": 0.6372452799479167
+						}
+					},
+					{
+						"image": "fit_content_assets/5_bvhpya.jpg",
+						"caption": "",
+						"narration": "",
+						"region": {
+							"yMax": 0.6871238199869791,
+							"xMax": 0.9799336751302083,
+							"yMin": 0.527879130045573,
+							"xMin": 0.7344907633463542
+						}
+					},
+					{
+						"image": "fit_content_assets/10_eqtyvj.jpg",
+						"caption": "",
+						"narration": null,
+						"region": {
+							"yMax": 0.8905526733398438,
+							"xMax": 0.8924190266927083,
+							"yMin": 0.7247539265950521,
+							"xMin": 0.6578676350911459
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "e86678d8-081d-4cb2-9a07-c1b3607843f2",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e86678d8-081d-4cb2-9a07-c1b3607843f2"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/2_ohilml.jpg",
+						"caption": "<h2 style=\";\"><strong>هل سمعت الأوصاف هذه سابقًأ؟</strong></h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2 style=\";\">الكلمات الأنسب للمرأة التي تتحدث عن رأيها هي:</h2><h2 style=\";\">كلامها واضح</h2><h2 style=\";\">كلامها تأكيدي</h2><h2 style=\";\">مستقلة</h2><h2 style=\";\">تفكيرها واضح</h2><h2 style=\";\">قوية</h2><h2 style=\";\">مقنعة</h2><h2 style=\";\">مباشرة</h2><h2 style=\";\">صريحة</h2><h2 style=\";\">ذكية</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "98edbe00-f0e0-4216-8a70-4a73355c4548",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "98edbe00-f0e0-4216-8a70-4a73355c4548"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/UNW-L23_jjsw7e_hfmeuv.jpg",
+					"label": "<h2>أنه كنساء، نشأنا معظمنا اجتماعيًا، من خلال تربيتنا وسلوك الأشخاص من حولنا، للتواصل بطريقة <strong>مختلفة</strong> عن الرجال.</h2>"
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/PG_Mod2_IMG07x_eyanh0.jpg",
+					"label": "<h2 style=\";\">لقد وجدت الدراسات أن الرجال يميلون إلى التحدث أكثر والمقاطعة أكثر عندما يكون الرجال والنساء معًا، على سبيل المثال في الصفوف الدراسية.</h2><p style=\";\"><br></p><h2 style=\";\">في إحدى الدراسات، تحدث الطلاب الذكور بمعدل 1.6 مرة أكثر من الطالبات الإناث.</h2>"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "اسحبي لمقارنة المحتوى",
+				"doneText": "متابعة",
+				"title": "<br>نحن بحاجة أيضا إلى أن نتذكر",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "092dd86f-e9cc-425b-a1b8-2ada2bc13804",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "092dd86f-e9cc-425b-a1b8-2ada2bc13804"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S19_j24jtb_g4z4dv.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<p>هل تعرفين نساء يوصفن بهذا الشكل؟</p>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "576b18b8-78c1-4f1a-8136-9d12790992f6",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## كيف يمكنك بناء ثقتك بنفسك للتواصل مع الآخرين؟",
+							"questionId": "89f5771a-7e52-4b95-ad14-51e82ee22875",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>الضحك</p>",
+								"correct": false,
+								"answerId": "6c102222-e628-44db-a2cf-814101bd7955",
+								"type": "text"
+							},
+							{
+								"content": "<p>الركض</p>",
+								"correct": false,
+								"answerId": "c22121a5-3b77-4541-a952-30de36901127",
+								"type": "text"
+							},
+							{
+								"content": "<p style=\";\">الممارسة</p>",
+								"correct": true,
+								"answerId": "f9ea0f99-e7ed-42c0-a447-1552f9977816",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "576b18b8-78c1-4f1a-8136-9d12790992f6"
+			},
+			"data": {
+				"message": {
+					"responder": "ما هي اجابتك؟",
+					"sender": "",
+					"content": "## كيف يمكنك بناء ثقتك بنفسك للتواصل مع الآخرين؟"
+				},
+				"answers": {
+					"correct": "<p style=\";\">الممارسة</p>",
+					"incorrect": [
+						"<p>الضحك</p>",
+						"<p>الركض</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "الثقة تنمو مع **الممارسة!**",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "4cf3934c-9027-42f4-a471-9b2676881175",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4cf3934c-9027-42f4-a471-9b2676881175"
+			},
+			"data": {
+				"prompt": "اقرئي أكثر",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "متابعة",
+				"content": [
+					"<h2>فكّري الآن في الأوقات التي تتواصلين فيها مع رجال مثل شريكك أو أفراد الأسرة الذكور أو رجال من خارج الأسرة.</h2>",
+					"## **هل تعجبك أي من الأفكار التالية؟**",
+					"## أنا لا أتفق مع ما يقوله ولكني لا أريد الجدال لذلك سألتزم الصمت.",
+					"<h2>أريد حقًا التعبير عن رأيي، لكني لا أريد الدخول في جدال غاضب لذا ساستمع فقط.</h2>",
+					"<h2>أشعر بالتوتر والتعاسة لأن لدي الكثير لأقوم به وليس لدي الوقت للقيام بالأشياء التي أريد القيام بها، لكن لا أستطيع إيصال ذلك إلى شريكي أو أي شخص لأنه من المفترض أن أكون قادرةً على التعامل معه من دون شكوى.</h2>",
+					"<h2>طلبت من شريكي أن يساعدني أكثر في رعاية الأطفال لكنه قال إنها وظيفتي، ولن أطلب ذلك مرة أخرى لأنني أريد تجنب الجدال، خاصة بوجود الأطفال من حولي.</h2>",
+					"## يقول عمي إنني بحاجة إلى القيام بالمزيد من الأعمال المنزلية ولكن لا يمكنني الرد عليه بأي شيء لأنه سيقول إنني وقحة."
+				],
+				"title": "التواصل مع **الرجال**",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": "fit_content_assets/PG_Mod2_AUD01_AR_rcjrtg.mp3"
+				}
+			}
+		},
+		{
+			"id": "40ba7e6b-2ec1-40ae-96fe-1dade6e85780",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "40ba7e6b-2ec1-40ae-96fe-1dade6e85780"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/IND_School_Girls_UN_Women_Ruhani_Kaurx600_yhzpoj.png",
+						"caption": "<h2>كنساء، نشأ الكثير منا على مبدأ \"الحفاظ على السلام\" وتجنب الصراع وحتى الخلاف مع الآخرين.</h2>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L25_evff7d_mx59ju.jpg",
+						"caption": "<h2>هذا قد يجعل من الصعب التواصل بشكل حازم، أي التحدث باحترام <em>لأنفسنا</em> والتعبير بوضوح عن ما نفكر فيه.</h2><h2>من المفيد أن تكوني على دراية بذلك في تطوير مهارات الاتصال لديك.</h2>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L96_wwgjfd_mfdb3l.jpg",
+						"caption": "<h2>إن امتلاك الثقة لتوصيل ما يعجبك وما لا يعجبك واحتياجاتك لأفراد العائلة يمكن أن يحسن العلاقات ويجعلك تشعرين بالتقدير والاحترام.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d4e71a83-830d-45a1-be0c-3bb8d571b4b5",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d4e71a83-830d-45a1-be0c-3bb8d571b4b5"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "## ما رأيك في الصورتين التاليتين؟",
+						"imagePosition": "Middle",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "428fea12-356e-4eb7-97d8-a54ef4c8fecc",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "428fea12-356e-4eb7-97d8-a54ef4c8fecc"
+			},
+			"data": {
+				"doneText": "متابعة",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/PG_Mod2_ART03_gvvonv.jpg",
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اضغطي على الصورة</p>",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/PG_Mod2_ART03_awaq14.jpg",
+						"caption": "## يميل الرجال إلى مقاطعة النساء والتحدث إليهم، أكثر من مقاطعة النساء للرجال.",
+						"narration": null,
+						"region": {
+							"yMax": 0.9968170166015625,
+							"xMax": 1,
+							"yMin": 0,
+							"xMin": 0.0012279612901475695
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "07af84f9-a37b-40be-9eb1-ad042f461989",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "07af84f9-a37b-40be-9eb1-ad042f461989"
+			},
+			"data": {
+				"doneText": "متابعة",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/PG_Mod2_Art04_cn51ih.jpg",
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اضغطي على الصورة</p>",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "white",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/PG_Mod2_Art04_xsxjkc.jpg",
+						"caption": "<h2 style=\";\">عجرفة ذكورية! عندما يشرح الرجل شيئًا للمرأة على افتراض أنها لا تعرف سوى القليل عنه.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 0.9968170166015625,
+							"xMax": 1,
+							"yMin": 0,
+							"xMin": 0.0012279612901475695
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "a17ab299-8414-4f53-8736-f6963f3c75e9",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "a17ab299-8414-4f53-8736-f6963f3c75e9"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>أخيرًا، سنشاهد مشاركة أخرى في فرصة ثانية للتعليم في الهند، وهي تشجع النساء هنا على التحدث مع أسرهن لإقناعهن بفوائد تعليم النساء.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "012bbb3d-8cb3-4e2d-bd8c-e03a1cf893eb",
+			"type": "video",
+			"subtype": "default",
+			"name": 17,
+			"displayIndex": 18,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "012bbb3d-8cb3-4e2d-bd8c-e03a1cf893eb"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod2_VID03_AR_nfi1vw.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 26.665351,
+				"doneText": "متابعة",
+				"title": "فيديو",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "4b1b8704-a83e-4821-a7c0-b8800ecaaf17",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 18,
+			"displayIndex": 19,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4b1b8704-a83e-4821-a7c0-b8800ecaaf17"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2 style=\";\">قد تصيب المشكلات حياة أي فرد، لكنني أود أن أخبر النساء الأخريات أن بإمكانهن العمل، مثلما تمكنّا نحن من العمل.</h2><h2 style=\";\"><br>إذا كان أحد أفراد الأسرة لا يدعم هذا القرار، فعليهن محاولة إقناعهم وتوعيتهم بالمزايا وكيف ستساعد الأرباح من كلا المصدرين في توفير ظروف معيشة أفضل وكذلك توفير تعليم أفضل لأطفالهن.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/PG_Mod2_VID03_AR_ju3hbz.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<br>إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "28efb657-4478-4313-b959-b28977ca5b17",
+			"type": "exit",
+			"subtype": "default",
+			"name": 19,
+			"displayIndex": 20,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "28efb657-4478-4313-b959-b28977ca5b17"
+			},
+			"data": {
+				"content": "<h2>في الدرس التالي، تعرفي على المزيد حول إدارة عواطفك.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "أحسنت!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "صعوبات التواصل",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121e824dadf227d0572a"
+}

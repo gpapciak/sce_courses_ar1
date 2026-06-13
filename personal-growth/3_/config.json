@@ -1,0 +1,867 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 70%;\n  height: 100%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "446a087d-9943-4c48-81cf-fbd309a31845",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "446a087d-9943-4c48-81cf-fbd309a31845"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/RLP05_Ar_ikxgs1.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>رسم صورة لحياتك حتى الآن</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c8b13c92-9caf-48fd-bd44-9412c987ee72",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c8b13c92-9caf-48fd-bd44-9412c987ee72"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/RLP-01-711w_j84gov.jpg",
+						"caption": "<h2>ستتعلمين في هذا الدرس كيفية رسم صورة لحياتك حتى الآن.<br><br>نحن نسمي هذه \"الصورة الشاملة للحياة\".</h2>"
+					},
+					{
+						"image": "fit_content_assets/RLP-picture-04-600_qy7cei.jpg",
+						"caption": "<h2>تساعدك \"صورة الحياة الغنية\" على تحديد الأحداث والأشخاص الرئيسيين في حياتك، مما يساعدك على فهم ما جعلك ما أنت عليه بشكل أفضل.</h2>"
+					},
+					{
+						"image": "fit_content_assets/persgrowth-l3-AUS_Hub_and_Learning_UN_Women_Sonali_Hedditch_1_ofemrs_1_bkhpjg.jpg",
+						"caption": "<h2 style=\";\">ولا تقلقي، فأنت لا تحتاجي إلى مهارات جيدة في الرسم.<br><br>يمكنك أن تكوني سيئة في الرسم وما زلتي تستمتعين بالقيام بذلك.<br><br>إنها فرصة نادرة للتركيز على نفسك.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "12580202-ed7b-4084-a277-86103b8a4f8c",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "12580202-ed7b-4084-a277-86103b8a4f8c"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/RLP03_Ar-600_ysvzgg.jpg",
+					"label": ""
+				},
+				"after": {
+					"contentType": "image",
+					"content": "fit_content_assets/RLP04_Ar-600_kglhj3.jpg",
+					"label": "## رسم يوضح تجاربك الحياتية الأساسية.\n\n ## يساعدك إنشاء صورة غنية للحياة على فهم الأجزاء المهمة من ماضيك وكيف يمكن أن تؤثر على حياتك المهنية."
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "اسحبي لإظهار الإجابة",
+				"doneText": "متابعة",
+				"title": "<p>ما هي \"الصورة الشاملة للحياة\"؟</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d25bf09d-dae2-4553-973f-645466c582bc",
+			"type": "image-slider",
+			"subtype": "multiple",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d25bf09d-dae2-4553-973f-645466c582bc"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/RLP02_Ar-600_rk3gya.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>ألقي نظرة على كيفية الصورة الشاملة للحياة.</h2><h2><strong><em>لستي بحاجة إلى أن تكوني جيدة في الرسم!</em></strong></h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/oxuqvjuhdojiynngovco.jpg",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#ffffff",
+						"caption": "## ابدئي برسم نفسك في منتصف الورقة.",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/ebnlvgrgzswkvyqlzpzt.jpg",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#ffffff",
+						"caption": "<p>ثم ارسمي حولها الأحداث التي تبدو مهمة بالنسبة لك، خاصة فيما يتعلق بحياتك العملية.</p>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/r3roi1rknr1glvmiee8d.jpg",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#ffffff",
+						"caption": "<p>إذا كنت صغيرةً، فقد تشعرين أنك لا تملكي الكثير من الخبرة الحياتية. ولكن يمكنك التفكير في طفولتك واهتماماتك والموضوعات التي كنت تحبينها في المدرسة.</p>",
+						"imagePosition": "Bottom",
+						"captionStyle": "Light"
+					},
+					{
+						"content": "fit_content_assets/f9jyhalwx7gp9vnmipfz.jpg",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#ffffff",
+						"caption": "<h2>أضيفي أسهماً لإظهار الروابط بين الأحداث.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/anwe550my1a4ywf1e4is.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2>أخيرًا، ألقي نظرة على صورتك.</h2><h2>ما هي التجارب التي أثرت في حياتك أكثر؟</h2><h2>ما هي الأمور المهمة الآن في طريقة تفكيرك في الحياة المهنية؟</h2>",
+						"imagePosition": "Top",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "3781f176-da77-41a5-9328-a6fc28d9b45e",
+			"type": "scrollable",
+			"subtype": "scrolling-content",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Scrolling text",
+			"templateDescription": "Display a long amount of content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3781f176-da77-41a5-9328-a6fc28d9b45e"
+			},
+			"data": {
+				"content": "<h1 style=\";\">في الفيديو التالي، تستمعين إلى ثلاث نساء يتحدثن عن صور حياتهن الغنية. <br><br>بينما تشاهدي، فكّري في الأحداث التي كانت مهمة في حياتك.</h1>",
+				"prompt": "",
+				"doneText": "متابعة",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "657dc289-5691-46af-9f70-3ba56a7d9d10",
+			"type": "video",
+			"subtype": "default",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "657dc289-5691-46af-9f70-3ba56a7d9d10"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod1_RLP01_AR_NEW_-_burnt-in_subtitles-compressed_kizudz.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 108.533333,
+				"doneText": "متابعة",
+				"title": "<p>أمثلة على الصورة الشاملة للحياة: كونستانزا (تشيلي) وأشلي (أستراليا) وكريستيل (كاميرون) يعرضن صور الحياة الغنية الخاصة بهن ويتحدثن عنها</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "30988824-4460-4858-baa6-45d2bfa93d99",
+			"type": "title",
+			"subtype": "default",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "30988824-4460-4858-baa6-45d2bfa93d99"
+			},
+			"data": {
+				"buttonText": "مشاهدة",
+				"exitButton": false,
+				"title": "شاهدي  الآن النساء يتحدثن عن الأحداث المهمة التي أدرجنها في صورهن.",
+				"titleType": "html",
+				"subtitle": "",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ea7cf275-eeb9-4c08-9206-5382ad373bd1",
+			"type": "video",
+			"subtype": "default",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ea7cf275-eeb9-4c08-9206-5382ad373bd1"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod1_RLP02_AR_New-burntin_subtitles-compressed_aiwld6.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 172.5,
+				"doneText": "متابعة",
+				"title": "<p>تتحدث ثلاث سيدات عن الأحداث/الأشخاص المهمين الذين قمنَ بإدراجهم في الصورة الشاملة لحياتهن.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "58af1b2f-4a83-4a86-aed0-736695570838",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "58af1b2f-4a83-4a86-aed0-736695570838"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": null,
+						"caption": "<p>شاهدي الآن كريستيل وأشلي يتحدثان عن كيفية تأثير تلك الأحداث على حياتهما المهنية.</p>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "1385efef-f8af-42e9-97b9-b6dd15dd0166",
+			"type": "video",
+			"subtype": "default",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "1385efef-f8af-42e9-97b9-b6dd15dd0166"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod1_RLP03_AR_New-burntin_subtitles-compressed_i80mmu.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 122.766667,
+				"doneText": "متابعة",
+				"title": "كريستيل وأشلي",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "707408d9-3e96-4084-8908-de940287f74e",
+			"type": "circle-the-answer",
+			"subtype": "circle-the-answer",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Circle the answer",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p><strong>صح أو خطأ؟</strong><br><br>يجب أن تكوني جيدة في الرسم لتتمكني من رسم صورة غنية للحياة.</p>",
+							"questionId": "94f71c70-2f94-4476-bb19-a42cce8de705",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<h2 style=\";\">صح</h2>",
+								"correct": false,
+								"answerId": "8048d086-11c5-4964-9a27-56e5e18b9096",
+								"type": "text"
+							},
+							{
+								"content": "<h2 style=\";\">خطأ</h2>",
+								"correct": true,
+								"answerId": "0a4bad5b-d485-4699-bf28-40b364718118",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "707408d9-3e96-4084-8908-de940287f74e"
+			},
+			"data": {
+				"answers": {
+					"correct": "<h2 style=\";\">خطأ</h2>",
+					"incorrect": [
+						"<h2 style=\";\">صح</h2>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>خطأ ! لا تحتاجي إلى أن تكوني فنانةً أو ماهرةً في الرسم لترسمي الصورة الشاملة للحياة.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase\">ضعي دائرة حول الإجابة الصحيحة</p>",
+				"title": "<p><strong>صح أو خطأ؟</strong><br><br>يجب أن تكوني جيدة في الرسم لتتمكني من رسم صورة غنية للحياة.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "79a6950a-a3b8-4fe6-a3a7-b1608dbf6a71",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>كيف يجب أن تبدئي في الصورة الشاملة للحياة؟</p>",
+							"questionId": "b2dd3006-b8d8-4b61-b9fb-b1657e9c960a",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "ارسمي نفسك في منتصف الورقة.",
+								"correct": true,
+								"answerId": "10e01076-b606-4790-8dc9-3e7a4741ce91",
+								"type": "text"
+							},
+							{
+								"content": "التقطي صورة لنفسك.",
+								"correct": false,
+								"answerId": "4a67e508-4210-4a9e-84fa-70dd92233569",
+								"type": "text"
+							},
+							{
+								"content": "<p>اطلبي من صديقتك أن ترسمك.</p>",
+								"correct": false,
+								"answerId": "9d883b99-f0c5-4213-8b58-f99f9c9aeb42",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "79a6950a-a3b8-4fe6-a3a7-b1608dbf6a71"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "d2c89c29-13eb-4ae6-8424-df8806fd63bd",
+						"content": "ارسمي نفسك في منتصف الورقة.",
+						"correct": true
+					},
+					{
+						"id": "be21d6b8-255a-4424-8678-28f94d8f26bf",
+						"content": "التقطي صورة لنفسك.",
+						"correct": false
+					},
+					{
+						"id": "45fb5c53-c25b-4ce8-a306-4866a8a0a8ae",
+						"content": "<p>اطلبي من صديقتك أن ترسمك.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "ابدئي برسم نفسك في منتصف الورقة.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p>كيف يجب أن تبدئي في الصورة الشاملة للحياة؟</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "0b6c2f46-3376-4de8-b279-3c695657b92d",
+			"type": "image-multiple-choice",
+			"subtype": "multiple-choice",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Select Image",
+			"templateDescription": "Select the correct image(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<p><br>أي من هذه هي الصورة الشاملة للحياة؟</p>",
+							"questionId": "9cda5ab0-06a7-4377-b541-b9103b9a4538",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "fit_content_assets/Persgrowth-AdobeStock_623877737_fijc8o.jpg",
+								"correct": false,
+								"answerId": "515841c1-72ea-4b08-b56f-f0d176020b68",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/PersGrowth-RLP_u81ncj.jpg",
+								"correct": true,
+								"answerId": "611a04a9-be63-4dd9-82b7-96edc4b4bf27",
+								"type": "image"
+							},
+							{
+								"content": "fit_content_assets/persgrowth-AdobeStock_142507729_li8lta.jpg",
+								"correct": false,
+								"answerId": "d8f4faed-f422-47e5-9568-b79bcb3c06a6",
+								"type": "image"
+							}
+						]
+					}
+				],
+				"slideId": "0b6c2f46-3376-4de8-b279-3c695657b92d"
+			},
+			"data": {
+				"answers": [
+					{
+						"id": "835d8316-f1bb-44ec-95e1-239b19003785",
+						"image": "fit_content_assets/Persgrowth-AdobeStock_623877737_fijc8o.jpg",
+						"correct": false
+					},
+					{
+						"id": "18346c9c-11ca-49e9-b2a0-52e3fb1b7942",
+						"image": "fit_content_assets/PersGrowth-RLP_u81ncj.jpg",
+						"correct": true
+					},
+					{
+						"id": "84fc4f62-07a2-491b-86d2-34eea52a0117",
+						"image": "fit_content_assets/persgrowth-AdobeStock_142507729_li8lta.jpg",
+						"correct": false
+					}
+				],
+				"selectable": 1,
+				"reject": false,
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>الصورة الشاملة للحياة تجعلك في المركز والأحداث من حياتك من حولك.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p><br>أي من هذه هي الصورة الشاملة للحياة؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "20a74b02-8131-424a-9de7-4d5607f0db7a",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "20a74b02-8131-424a-9de7-4d5607f0db7a"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "fit_content_assets/persgrowth-l3-AUS_Tracy_Saunders_Real_Futures_vcujqw_lavlaw.jpg",
+						"contentType": "image"
+					},
+					{
+						"content": "<h2 style=\";\">استمتعي بها وكوني مبدعةً واستخدمي الألوان كما شئتي.</h2><p></p><h2 style=\";\">وعند الانتهاء، التقطي صورة لها أو أحضريها إلى الجلسة المباشرة التالية حيث سيكون لديك بضع دقائق للتحدث عنها مع الآخرين في مجموعتك.</h2>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": true,
+				"title": "<p><br>الآن، حاولي أن ترسمي الصورة الشاملة لحياتك!</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "522e79a9-0041-491e-9b68-d794c0b1b82e",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "522e79a9-0041-491e-9b68-d794c0b1b82e"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h1>وهذا كل شيء!</h1><h2>نأمل أن تقضي وقتًا ممتعًا في النظر إلى حياتك الخاصة والتفكير في الأمور التي جعلتك أنت.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>سيكون رسمك مفيد لاحقًا في الدورة، في الوحدة رقم 4، حيث ستفكرين في الأهداف التي تريدين العمل على تحقيقها.</h2><h2>ستوفر الصورة الشاملة لحياتك أساسًا مفيدًا لهذا النشاط.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e08bd79c-a07c-4359-b166-bec8eef34d06",
+			"type": "scrollable",
+			"subtype": "scrolling-content",
+			"name": 15,
+			"displayIndex": 16,
+			"templateName": "Scrolling text",
+			"templateDescription": "Display a long amount of content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e08bd79c-a07c-4359-b166-bec8eef34d06"
+			},
+			"data": {
+				"content": "<p>جميع الأعمال الفنية: هيئة الأمم المتحدة للمرأة/ماريا فرناندا نوفيلو دوارتي وسينتيا داود <br><br>الدرس 1</p><p>هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج </p><p>هيئة الأمم المتحدة للمرأة/CVA </p><p>هيئة الأمم المتحدة للمرأة </p><p></p><p>الدرس 2 </p><p>هيئة الأمم المتحدة للمرأة/ دزيلام منديز هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج هيئة الأمم المتحدة للمرأة/ماريا فرناندا نوفيلو دوارتي</p><p>Real Futures<br>هيئة الأمم المتحدة للمرأة/ دزيلام منديز هيئة الأمم المتحدة للمرأة/ دزيلام منديز هيئة الأمم المتحدة للمرأة/ دزيلام منديز هيئة الأمم المتحدة للمرأة؛ هيئة الأمم المتحدة للمرأة/ دزيلام مينديز؛ </p><p>هيئة الأمم المتحدة للمرأة </p><p>هيئة الأمم المتحدة للمرأة</p><p></p><p>الدرس 3 </p><p>هيئة الأمم المتحدة للمرأة/CVA </p><p>هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج </p><p>هيئة الأمم المتحدة للمرأة / منظمة المرأة العربية، صهيب خميسة</p><p></p><p>الدرس 4 </p><p>هيئة الأمم المتحدة للمرأة/ دزيلام منديز </p><p>هيئة الأمم المتحدة للمرأة </p><p>هيئة الأمم المتحدة للمرأة </p><p>هيئة الأمم المتحدة للمرأة / منظمة المرأة العربية، صهيب خميسة </p><p>هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج </p><p></p><p>الدرس 5 </p><p>هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</p>",
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"title": "<p style=\";\"><br>اعتمادات الصور: الوحدة 1<br></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b1091422-a033-47ba-baf5-76704ff292d7",
+			"type": "exit",
+			"subtype": "default",
+			"name": 16,
+			"displayIndex": 17,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "b1091422-a033-47ba-baf5-76704ff292d7"
+			},
+			"data": {
+				"content": "## في الوحدة التالية، سنلقي نظرة على كيفية تواصلنا وسبب ذلك - وكيف يمكننا تحسين ذلك.",
+				"buttonText": "الخروج من الدرس",
+				"title": "<p>لقد انتهت الوحدة!</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "رسم صورة لحياتك حتى الآن",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121e824dadf227d05727"
+}

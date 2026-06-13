@@ -1,0 +1,995 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 70%;\n  height: 100%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "3b957469-7fa4-47fe-b248-aff6e621077d",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3b957469-7fa4-47fe-b248-aff6e621077d"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Welcome_to_SEC_Program_L3C_oryurs.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **مقدمة**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "f3ad8d9f-f93f-4e27-aedb-22483ab7b718",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f3ad8d9f-f93f-4e27-aedb-22483ab7b718"
+			},
+			"data": {
+				"prompt": "<font color=#FFFFFF>اسحبي إلى الأعلى لرؤية المزيد</font>",
+				"items": [
+					{
+						"content": "fit_content_assets/persgrowth-CHI_Digital_skills_graduation_CLARO_-_CLARO_ijpios_chexrq.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h1 style=\";\">مرحباً!</h1><h2 style=\";\">هذه هي دورة \"إد-أب\" ضمن برنامج فرصة ثانية للتعليم لهيئة الأمم المتحدة للمرأة حول التنمية الذاتية.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/CRIS_VERTICAL_Slider_Image_ONLY_-_2024-05-31T140340.191_zu3o8e.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">إذا كنتي إحدى المشاركات في فرصة ثانية للتعليم، فيجب عليك الاشتراك في دورة \"إد-أب\" هذه بعد مشاركتك في الجلسة المباشرة ذات الصلة، حيث يتم تقديم العديد من الموضوعات التي نغطيها في هذا الدرس.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					},
+					{
+						"content": "fit_content_assets/Self-Development_M1_L1.2_wxhefg.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<h2 style=\";\">تعد الجلسات المباشرة مهمة لأنك تتعرفين على نساء أخريات، وتستمعين لأفكارهن وتجاربهن، وتشاركينها.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "348d2254-475d-488c-9094-b04edc27ba5e",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "348d2254-475d-488c-9094-b04edc27ba5e"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/persgrowth-AUS_Digital_Skills_UN_Women_2_etemm0_bveic4.jpg",
+						"caption": "<h1>ماذا تفعل دورات \"إد-أب\"؟</h1>"
+					},
+					{
+						"image": "fit_content_assets/persgrowth-CAM_E-Learning_UN_Women_z1cbp6_igcs8x.jpg",
+						"caption": "<h2 style=\";\">في هذه الدورات سوف:</h2><p></p><ul><li><p>تتحققين من فهمك للأفكار في الجلسة المباشرة</p></li><li><p>تنظرين إلى أمثلة لكيفية تطبيق هذه الأفكار في مواقف مختلفة</p></li><li><p>تفكرين في كيفية ارتباط تلك الأفكار بحياتك الخاصة</p></li><li><p>تتعرفين على أفكار جديدة تتعلق بالموضوع</p><p></p><p></p></li></ul>"
+					},
+					{
+						"image": "fit_content_assets/Welcome_to_SEC_Program_L3.4_tpbcqp.jpg",
+						"caption": "# هيا بنا نبدأ!"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e46bcf5e-3e52-4e2c-a404-96167a982772",
+			"type": "speech-bubble",
+			"subtype": "default",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Quote",
+			"templateDescription": "Display a quote",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e46bcf5e-3e52-4e2c-a404-96167a982772"
+			},
+			"data": {
+				"author": "",
+				"avatar": "",
+				"direction": "Left",
+				"bubbleStyle": "Dark",
+				"avatarStyle": "Circle",
+				"doneText": "متابعة",
+				"title": "<h1>في الجلسة المباشرة، فكّرتِ في الأدوار المختلفة التي تلعبيها في الحياة، وفي مهاراتك واهتماماتك الخاصة. الآن حان الوقت لتلخيص سريع.</h1>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "52f18fee-8d8d-41a1-95ea-1455daf4a384",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p>أي مما يلي تعتقدين أنه صحيح؟</p>",
+							"questionId": "4f2058b3-ab3e-445e-a7aa-509984167696",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "لدي مهارات مفيدة لي ولعائلتي و/أو مجتمعي.",
+								"correct": true,
+								"answerId": "c2277515-b4b2-4181-a008-bfb8e0b0a51f",
+								"type": "text"
+							},
+							{
+								"content": "<p>إن تحديد أهدافنا أمر مفيد لأنه يمنحنا شيئًا نسعى لتحقيقه.</p>",
+								"correct": true,
+								"answerId": "a3f0d675-861a-41d9-925b-32f5fc5af65f",
+								"type": "text"
+							},
+							{
+								"content": "ليس لدي أي مهارات.",
+								"correct": false,
+								"answerId": "9a7c5089-e207-4eef-9a74-25421cc1f742",
+								"type": "text"
+							},
+							{
+								"content": "لا أستطيع تغيير الطريقة التي أتصرف بها مع الآخرين.",
+								"correct": false,
+								"answerId": "096aba6f-a39b-497a-a996-c425cfc358a0",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "52f18fee-8d8d-41a1-95ea-1455daf4a384"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "a46a1b17-25b5-4436-929d-07095391fefe",
+						"content": "لدي مهارات مفيدة لي ولعائلتي و/أو مجتمعي.",
+						"correct": true
+					},
+					{
+						"id": "6f472ebd-dee8-4fa6-96b2-bda5f81d4db2",
+						"content": "<p>إن تحديد أهدافنا أمر مفيد لأنه يمنحنا شيئًا نسعى لتحقيقه.</p>",
+						"correct": true
+					},
+					{
+						"id": "ec8db45b-f208-4b7a-9bd3-aa18a861f9b7",
+						"content": "ليس لدي أي مهارات.",
+						"correct": false
+					},
+					{
+						"id": "89011758-f1a4-402f-9b1d-bb1315312ebc",
+						"content": "لا أستطيع تغيير الطريقة التي أتصرف بها مع الآخرين.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<ul><li><p>لديك مهارات مفيدة لك ولعائلتك و/أو مجتمعك.</p><p></p></li><li><p>تحديد أهدافنا أمر مفيد لأنه يمنحنا شيئاً نسعى لتحقيقه.</p></li></ul>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "<p>أي مما يلي تعتقدين أنه صحيح؟</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "437e2ce4-4c69-471c-a300-398aca70de92",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "437e2ce4-4c69-471c-a300-398aca70de92"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/persgrowthAUS_Hub_Participant_SisterWorks-_1_isrsgr_cwyuju.jpg",
+						"caption": "<h1 style=\";\">أنت بالتأكيد **لديك** مهارات!"
+					},
+					{
+						"image": null,
+						"caption": "<h2 style=\";\">إذا كنت تعتقدين أن لا مهارات لديك، فذلك لأن المهارات التي تنطوي عليها مهامك اليومية غالباً ما تمر من دون أن يلاحظها أحد.</h2><h2 style=\";\">ومن الممكن لنا جميعًا تطوير مهارات جديدة والتواصل بشكل أفضل والنمو كأشخاص.</h2>"
+					},
+					{
+						"image": null,
+						"caption": "<h2 style=\";\">إن وجود أهداف في حياتنا يساعدنا على التغيير لأنه يمنحنا شيئًا لنهدف إليه.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2fa1e378-3a21-43fd-aa2d-c6c276806efc",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<br>من المفيد قضاء الوقت في محاولة فهم أنفسنا للأسباب التالية:",
+							"questionId": "9dd6f42a-8bd5-45be-b897-5f86b0b4d459",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>يبقينا على اتصال بأنفسنا الحقيقية وما نريده حقًا.</p>",
+								"correct": true,
+								"answerId": "fcc7a1ca-205d-412e-822d-bf24763e0dc8",
+								"type": "text"
+							},
+							{
+								"content": "<p> يساعدنا على التعرف على المهارات ونقاط القوة التي لا ندرك أننا نمتلكها.</p>",
+								"correct": true,
+								"answerId": "0f0f7273-9688-4214-9e13-35bf760c0741",
+								"type": "text"
+							},
+							{
+								"content": "<p>يساعدنا على أن نكون واقعييات.</p>",
+								"correct": true,
+								"answerId": "f7ba4118-4aa4-44e3-8b03-99c7a6302ba2",
+								"type": "text"
+							},
+							{
+								"content": "<p>إنه يتيح لنا رؤية إمكاناتنا.</p>",
+								"correct": true,
+								"answerId": "cd7993f5-738a-4352-b6c1-ba72432d66c0",
+								"type": "text"
+							},
+							{
+								"content": "ليس لدينا أي شيء آخر لنفعله.",
+								"correct": false,
+								"answerId": "fbbc0799-362b-4fe7-938f-e3d01d536f3b",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "2fa1e378-3a21-43fd-aa2d-c6c276806efc"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 4,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "4fcaf3e3-38ae-4ad2-bdc1-08297e488a89",
+						"content": "<p>يبقينا على اتصال بأنفسنا الحقيقية وما نريده حقًا.</p>",
+						"correct": true
+					},
+					{
+						"id": "0c367dcc-7aac-4cee-afcc-6519fc2ce380",
+						"content": "<p> يساعدنا على التعرف على المهارات ونقاط القوة التي لا ندرك أننا نمتلكها.</p>",
+						"correct": true
+					},
+					{
+						"id": "99cc9f95-74d9-4e63-ba44-ed8bcc56b2b2",
+						"content": "<p>يساعدنا على أن نكون واقعييات.</p>",
+						"correct": true
+					},
+					{
+						"id": "6b562d57-74d2-4485-b84e-eb4dd5ec983f",
+						"content": "<p>إنه يتيح لنا رؤية إمكاناتنا.</p>",
+						"correct": true
+					},
+					{
+						"id": "6fe8491b-c0b7-42fb-9cbb-eb16f68c2cba",
+						"content": "ليس لدينا أي شيء آخر لنفعله.",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>إن وجود أهداف في حياتنا يساعدنا في عملية التغيير هذه لأنه يمنحنا شيئًا لنهدف إليه.<br><br>ولكنه يستحق الوقت لأنه يساعدنا على تحديد ما نريد القيام به وإدراك ما يمكننا تقديمه بشكل فريد.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "<br>من المفيد قضاء الوقت في محاولة فهم أنفسنا للأسباب التالية:",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "b3b30c3e-3f9c-46c1-91b0-8fac7ffdef07",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "## ماذا يعني الشعور بالثقة بالنفس؟",
+							"questionId": "10c0f000-99a6-4416-84df-83b876acf3bd",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>التفاخر بشخصك الرائعة</p>",
+								"correct": false,
+								"answerId": "91c6f422-a35d-477d-97bb-2768dd4426a3",
+								"type": "text"
+							},
+							{
+								"content": "<p>التفكير في أنك مثالية وأفضل من أي شخص آخر</p>",
+								"correct": false,
+								"answerId": "9b57ffc1-89cd-42ad-b508-a8a4dd47abab",
+								"type": "text"
+							},
+							{
+								"content": "<p style=\";\">الثقة في حكمك والحصول على نظرة إيجابية لنفسك</p>",
+								"correct": true,
+								"answerId": "494fd3b6-91df-4ce7-9cf0-cb0b9ae98990",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "b3b30c3e-3f9c-46c1-91b0-8fac7ffdef07"
+			},
+			"data": {
+				"message": {
+					"responder": "<p>ما هي إجابتك؟</p>",
+					"sender": "",
+					"content": "## ماذا يعني الشعور بالثقة بالنفس؟"
+				},
+				"answers": {
+					"correct": "<p style=\";\">الثقة في حكمك والحصول على نظرة إيجابية لنفسك</p>",
+					"incorrect": [
+						"<p>التفاخر بشخصك الرائعة</p>",
+						"<p>التفكير في أنك مثالية وأفضل من أي شخص آخر</p>"
+					]
+				},
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "**الثقة في حكمك والنظرة الإيجابية لنفسك** هو ما تعنيه الثقة بالنفس.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "اختاري الإجابة الصحيحة",
+				"title": "<p style=\";\"></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "dc57452c-49bc-4c5c-874f-7dace5d74ced",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "dc57452c-49bc-4c5c-874f-7dace5d74ced"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اضغطي على الصورة للمزيد من التفاصيل</p>",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2 style=\";\">الثقة بالنفس لا تعني أن تكوني متفاخرةً ومتعجرفًةً أو تعتقدي أنك أفضل من أي شخص آخر.<br><br>هي تعني احترام وجهات نظرك وشخصيتك، والثقة في نفسك عند اتخاذ القرارات.</h2>",
+						"image": "fit_content_assets/persgrowthJOR_Training_UN_Women-Christopher_Herwig_qupt3m.jpg",
+						"narration": null
+					},
+					{
+						"content": "",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "<p style=\";\"><br>الثقة بالنفس</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "d9c48ae1-b4e6-48bb-8744-c052edbf672d",
+			"type": "image-collection",
+			"subtype": "image-collection",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Image collection",
+			"templateDescription": "Select an image to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "d9c48ae1-b4e6-48bb-8744-c052edbf672d"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اضغطي على الصورة لمزيد من التفاصيل</p>",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"content": "<h2 style=\";\">وتعني قبول نفسك والحصول على نظرة إيجابية لنفسك، بغض النظر عن عيوبك.</h2>",
+						"image": "fit_content_assets/SEC_Course_for_Facilitators_L1.4_ewcisz.jpg",
+						"narration": null
+					},
+					{
+						"content": "",
+						"image": "",
+						"narration": null
+					}
+				],
+				"doneText": "متابعة",
+				"title": "<p style=\";\"><br>الثقة بالنفس</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "06b7633c-ed17-4ab5-859e-a63a2865b781",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "كيف يؤثر انخفاض الثقة بالنفس علينا؟",
+							"questionId": "38ad4326-d8ff-4989-891c-5a9c28caf891",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "يمكن أن يجعلنا نختبئ بعيدًا عن المواقف الاجتماعية.",
+								"correct": true,
+								"answerId": "8820a770-facb-486f-aec8-2011a01fb8b4",
+								"type": "text"
+							},
+							{
+								"content": "يمكن أن يمنعنا من تجربة أشياء جديدة.",
+								"correct": true,
+								"answerId": "d33c8ac4-7ebb-4e16-9f78-322abdacb68b",
+								"type": "text"
+							},
+							{
+								"content": "يمكن أن يجعلنا نتجنب الأشياء التي نجدها صعبة.",
+								"correct": false,
+								"answerId": "4732b399-0b2c-4d70-b962-e4f714074a1c",
+								"type": "text"
+							},
+							{
+								"content": "<p>يجعلنا نشعر بالسعادة حقًا.</p>",
+								"correct": false,
+								"answerId": "bf8e2261-ca2c-41b5-ab6f-5c34a19f65b5",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "06b7633c-ed17-4ab5-859e-a63a2865b781"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 3,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "683e09cd-3622-4d9d-81b7-28114f7370c3",
+						"content": "يمكن أن يجعلنا نختبئ بعيدًا عن المواقف الاجتماعية.",
+						"correct": true
+					},
+					{
+						"id": "82126809-3225-483c-9d3b-46cdbf7522ef",
+						"content": "يمكن أن يمنعنا من تجربة أشياء جديدة.",
+						"correct": true
+					},
+					{
+						"id": "df2a6110-87ed-4af5-80bd-7b26d9223e79",
+						"content": "يمكن أن يجعلنا نتجنب الأشياء التي نجدها صعبة.",
+						"correct": false
+					},
+					{
+						"id": "28bd5dc2-3eb6-47f8-ac4d-1288cd05bc57",
+						"content": "<p>يجعلنا نشعر بالسعادة حقًا.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "انخفاض الثقة بالنفس يمكن أن يجعلنا نعتقد أننا سوف نفشل، مما يجعلنا مترددين في تجربة أشياء جديدة أو المخاطرة بالقيام بأي شيء صعب.<br><br> يمكن أن يجعلنا خائفين من مقابلة الناس.<br><br> إن انخفاض الثقة بالنفس لا يجعلنا نشعر بالسعادة.",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "كيف يؤثر انخفاض الثقة بالنفس علينا؟",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c13603fc-691a-41b1-bc25-85a3911952f3",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c13603fc-691a-41b1-bc25-85a3911952f3"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/PG_Mod1_ART01_cifs86.jpg",
+						"caption": "<h2>الثقة بالنفس يمكن أن تساعدنا على تجربة أشياء جديدة، وتحقيق أشياء لم نعتقد أننا نستطيع القيام بها وتجاوز المواقف الصعبة.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "7fbac72f-3743-41db-a40a-0efc2e12d03f",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<br>اختاري كل ما يمكن تطبيقه.",
+							"content": "<p>أي مما يلي تعتقدين أنه صحيح؟</p>",
+							"questionId": "4d776ba5-0ee1-4d44-b06f-0c62101b24a8",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>لكلّ منا أمر ما نساهم به للآخرين.</p>",
+								"correct": true,
+								"answerId": "20494502-1f4c-4c7b-8486-e68354a23784",
+								"type": "text"
+							},
+							{
+								"content": "تلعب المرأة عدة أدوار مختلفة في حياتها، سواء داخل أسرتها أو خارجها.",
+								"correct": true,
+								"answerId": "98015499-2169-40b6-9a4a-355bd9cfe78d",
+								"type": "text"
+							},
+							{
+								"content": "<p>المهارات الوحيدة المهمة هي تلك التي نقوم بتطويرها في الدورات التدريبية.</p>",
+								"correct": false,
+								"answerId": "518b99b1-8951-45a9-ab64-f875d38bfafe",
+								"type": "text"
+							},
+							{
+								"content": "<p>الطريقة التي نتحدث بها ونتصرف بها ليست شيئًا يمكننا تغييره.</p>",
+								"correct": false,
+								"answerId": "6b8029ae-cac6-4092-8866-783abc47872d",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "7fbac72f-3743-41db-a40a-0efc2e12d03f"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 2,
+				"randomize": true,
+				"doneText": "متابعة",
+				"answers": [
+					{
+						"id": "975adca3-2c0c-4a4f-b66b-f573ef656ee8",
+						"content": "<p>لكلّ منا أمر ما نساهم به للآخرين.</p>",
+						"correct": true
+					},
+					{
+						"id": "02a644db-d073-46e3-9e45-1adc62658a44",
+						"content": "تلعب المرأة عدة أدوار مختلفة في حياتها، سواء داخل أسرتها أو خارجها.",
+						"correct": true
+					},
+					{
+						"id": "31b436a4-ccb3-45bf-8bdc-078f6e7105bb",
+						"content": "<p>المهارات الوحيدة المهمة هي تلك التي نقوم بتطويرها في الدورات التدريبية.</p>",
+						"correct": false
+					},
+					{
+						"id": "64eaac02-e47c-4dd9-bbf3-f372c3f62903",
+						"content": "<p>الطريقة التي نتحدث بها ونتصرف بها ليست شيئًا يمكننا تغييره.</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<ul><li><p>لكلّ منا أمر ما نساهم به للآخرين.</p><p></p></li><li><p>تلعب المرأة عدة أدوار مختلفة في حياتها، سواء داخل أسرتها أو خارجها.</p></li></ul>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "حددي الإجابات الصحيحة",
+				"title": "<p>أي مما يلي تعتقدين أنه صحيح؟</p>",
+				"titleType": "text",
+				"subtitle": "<br>اختاري كل ما يمكن تطبيقه.",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "c5230310-76c3-4c73-882d-e73cccaba1e4",
+			"type": "image-gallery",
+			"subtype": "text-gallery",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c5230310-76c3-4c73-882d-e73cccaba1e4"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/PG_Mod1_slide12a_Credit_UN_Women_wnu0z0_s69oi8.jpg",
+						"caption": "<h1 style=\";\">لقد قمتِ بالفعل بتطوير مهارات مهمة في لعب أدوار مختلفة طوال حياتك!</h1>"
+					},
+					{
+						"image": "fit_content_assets/persgrowthPG_Mod1_slide12b_Credit_UN_Women_oq6try.jpg",
+						"caption": "<h2 style=\";\">تميل النساء إلى لعب العديد من الأدوار وتطوير مهارات مهمة ضمن تلك الأدوار، مثل التخطيط والتنظيم والتواصل وإعداد الميزانية."
+					},
+					{
+						"image": "fit_content_assets/persgrowth-PG_Mod1_slide12c-Credit_UN_Women-Priya_Naresh_and_Aniket_Kolkar_ziekbo_pnsbd2.jpg",
+						"caption": "<h2 style=\";\">نحن نقوم بتطوير المهارات بعدة طرق مختلفة، وليس فقط من خلال الدورات التدريبية."
+					},
+					{
+						"image": "fit_content_assets/persgrowth-PG_Mod1_slide12d-Credit_UN_Women_fw7m9a_l0gp0u.jpg",
+						"caption": "<h2 style=\";\">لدينا جميعًا ما نساهم به لعائلتنا أو أصدقائنا أو مجتمعنا."
+					},
+					{
+						"image": "fit_content_assets/persgrowth-PG_Mod1_slide12e-Credit_UN_Women_etm9jh.jpg",
+						"caption": "<h2 style=\";\">ونحن جميعا قادرات على تغيير الطريقة التي نتحدث بها ونتصرف بها.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "5707fbd3-3192-4cc2-9b2e-5e36ecf940e8",
+			"type": "exit",
+			"subtype": "default",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "5707fbd3-3192-4cc2-9b2e-5e36ecf940e8"
+			},
+			"data": {
+				"content": "<h2 style=\";\">سنلقي نظرة على قصص بعض المشاركات في فرصة ثانية للتعليم في الدرس التالي.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "<p>لقد كانت بداية رائعة!</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "مقدمة",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121e824dadf227d05725"
+}

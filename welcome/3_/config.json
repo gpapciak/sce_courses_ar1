@@ -1,0 +1,661 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "8741e5b3-c252-4cab-9be0-208489056cef",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8741e5b3-c252-4cab-9be0-208489056cef"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اسحبي إلى لأعلى لرؤية المزيد</p>",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S127_sznudz_e2m4jy.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>فيديوهات</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4e2971ed-55cd-4b1d-aea7-00c7286ca837",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4e2971ed-55cd-4b1d-aea7-00c7286ca837"
+			},
+			"data": {
+				"before": {
+					"label": "<h2>تُعد الفيديوهات جزءًا أساسيًا من كل دورة، حيث يمكنك الاستماع إلى نساء يتحدثن عن تجاربهن الخاصة بكلماتهن الخاصة.</h2>",
+					"content": "fit_content_assets/UNW-L102_m2i1xr_s4tv0z.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "<h2 style=\";\">وعلى الرغم من أنهن يأتين من أماكن وخلفيات متنوعة، إلا أن هذه التجارب غالبًا ما تظهر أن الحواجز التي تواجهها النساء شائعة بين النساء في جميع أنحاء العالم.</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "<p class=\",text-transform-uppercase\">اخدشي   للكشف عن المحتوى</p>",
+				"doneText": "<p>متابعة</p>",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2700c67d-dc6b-4105-b8ec-65074b2eef91",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2700c67d-dc6b-4105-b8ec-65074b2eef91"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي للمتابعة</p>",
+				"background": "#fff",
+				"lightbox": true,
+				"images": [
+					{
+						"image": "fit_content_assets/JOR-Rahma_on_phone_at_home-UN_Women-cropped-600_keyqrj.jpg",
+						"caption": "<h2>هناك بعض الأشياء التي يجب معرفتها لمساعدتك في الاستفادة من مقاطع الفيديو إلى أقصى حدّ.</h2>"
+					},
+					{
+						"image": "fit_content_assets/autorotate_short-gif_poz80w.gif",
+						"caption": "<h2>عند مشاهدتك مقطع فيديو <strong>على هاتفك</strong>، قومي بتدوير هاتفك بحيث يصبح الفيديو بأكبر حجم ممكن ويملأ الشاشة بأكملها. وهذا يُسهّل قراءة الترجمات أيضًا.</h2>"
+					}
+				],
+				"doneText": "<p>متابعة</p>",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "2f46df05-031b-4e37-be93-174ceb956e68",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "2f46df05-031b-4e37-be93-174ceb956e68"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي إلى لأعلى لرؤية المزيد </p>",
+				"items": [
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#",
+						"caption": "<h2>من أجل تحقيق هذا، يجب تشغيل ميزة <strong>\"التدوير التلقائي\"</strong> في الإعدادات.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Light"
+					},
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#",
+						"caption": "<h2 style=\";\">تختلف طريقة القيام بذلك تبعًا لهاتفك</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c723d5e8-5b76-40a6-818d-e0dc671d92bd",
+			"type": "video",
+			"subtype": "default",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c723d5e8-5b76-40a6-818d-e0dc671d92bd"
+			},
+			"data": {
+				"prompt": "<p class=\"text-transform-uppercase\">شاهدي الفيديو للمتابعة</p>",
+				"url": "fit_content_assets/IMG_1869_Cynthia-_compressed-cfr_30_kwz0nw.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 12.98,
+				"doneText": "Continue",
+				"title": "<p>التدوير التلقائي</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "9f1d4465-a9f9-4bc2-9a9c-777a6869a8fb",
+			"type": "image-map",
+			"subtype": "multiple-regions",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Image map",
+			"templateDescription": "Map out details through a series of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "9f1d4465-a9f9-4bc2-9a9c-777a6869a8fb"
+			},
+			"data": {
+				"doneText": "<p>متابعة</p>",
+				"zoom": true,
+				"stickyCaptions": true,
+				"url": "fit_content_assets/video-bar_vj7f1r.png",
+				"prompt": "<p class=\",text-transform-uppercase\">اضغطي على الصورة</p>",
+				"appearance": {
+					"waypointColor": "None"
+				},
+				"lightbox": {
+					"background": "#fff",
+					"textColor": "Black"
+				},
+				"waypoints": [
+					{
+						"image": "fit_content_assets/video-bar_piukxy.png",
+						"caption": "<h2>عند مشاهدة مقطع فيديو، <strong>لإيقافه مؤقتًا</strong> أو <strong>ضبط مستوى الصوت</strong>، اضغطي في أي مكان وسيظهر شريط الفيديو، مع عناصر التحكم في الفيديو ومستوى الصوت.</h2>",
+						"narration": null,
+						"region": {
+							"yMax": 1,
+							"xMax": 1,
+							"yMin": 0,
+							"xMin": 0
+						}
+					}
+				],
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f8650d03-9d41-4a86-844e-72f194fd9b2a",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f8650d03-9d41-4a86-844e-72f194fd9b2a"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/UNW-L105_o32dsx_i5kokn.jpg",
+					"label": "<p><br>مقاطع الفيديو الخاصة ببرنامج فرصة ثانية مخصصة للنساء المشاركات في البرنامج، وبالتالي هي متوفرة بلغات مختلفة.</p>"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "<h2 style=\";\">تحتوي مقاطع الفيديو على ترجمات ولكنها صغيرة الحجم وقد يكون من الصعب قراءتها.</h2><h2 style=\";\">لذلك ستجدين <strong>نسخة صوتية ونصية</strong> عقب معظم الفيديوهات.</h2>",
+					"label": "\n"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي للكشف عن المحتوى</p>",
+				"doneText": "<p>متابعة</p>",
+				"title": "",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "effdd934-a8d0-4043-a560-db06e7c0a523",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "effdd934-a8d0-4043-a560-db06e7c0a523"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي للمتابعة</p>",
+				"background": "#fff",
+				"lightbox": true,
+				"images": [
+					{
+						"image": "fit_content_assets/UNW-L106_belufa_kbbugz.jpg",
+						"caption": "<h2>في <strong>المرة الأولى</strong> التي تشاهدين فيها مقطع فيديو، عليك مشاهدة الفيديو بأكمله قبل أن تتمكني من التقدّم.</h2>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L107_tjgnco_md6gxu.jpg",
+						"caption": "<h2>إذا عدت إليه مرة أخرى، يمكنك <strong>التخطي</strong> إلى الشريحة التالية من دون مشاهدته بأكمله.</h2>"
+					}
+				],
+				"doneText": "<p>متابعة</p>",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "dec99828-e1c2-469d-9a0f-180d48c17978",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "dec99828-e1c2-469d-9a0f-180d48c17978"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase\">اسحبي إلى الأعلى لرؤية المزيد</p>",
+				"items": [
+					{
+						"content": "fit_content_assets/Headphones-1000_xlchnu.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#",
+						"caption": "<h2>عند مشاهدة مقطع فيديو أو الاستماع إلى مقطع صوتي، قد تحتاجين إلى سماعات أذن أو سماعات رأس إذا كان هناك أشخاص آخرون بالقرب منك.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": "fit_content_assets/video-bar-with-arrow_ztl9j5.png",
+						"contentType": "image",
+						"position": "Top",
+						"color": "#",
+						"caption": "<h2><strong>لإعادة مشاهدة</strong> مقطع فيديو، اضعطي غلى زر التشغيل.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "3b5feaa3-b652-48e7-bb75-5f65eb17516d",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3b5feaa3-b652-48e7-bb75-5f65eb17516d"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي للمتابعة</p>",
+				"background": "#fff",
+				"lightbox": true,
+				"images": [
+					{
+						"image": "",
+						"caption": "<h2>جميع مقاطع الفيديو الموجودة في الدورات مقتطفة عن فيديوهات أطول. ويمكنك العثور على روابط الفيديوهات الكاملة في الدورة التدريبية تحت اسم \"<strong>حافظة الملفات\"</strong>.</h2>"
+					}
+				],
+				"doneText": "<p>متابعة</p>",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ffb33c2c-c629-4007-b16f-d18bc90fd797",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>عند مشاهدة مقطع فيديو، كيف يمكنك إيقافه مؤقتًا أو تعديل مستوى الصوت؟</h2>",
+							"questionId": "c97ed1f3-b262-420f-9751-f14c3dd62463",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<h2>اضغظي على شريط الفيديو</h2>",
+								"correct": false,
+								"answerId": "3bd1e21f-9597-4908-8290-3cb688673166",
+								"type": "text"
+							},
+							{
+								"content": "<h2>لا يمكنك إيقافه مؤقتًا أو تعديل مستوى الصوت</h2>",
+								"correct": false,
+								"answerId": "da7f56cf-9fab-42fc-b1fc-884452fe7526",
+								"type": "text"
+							},
+							{
+								"content": "<h2>اضغظي على أي مكان وسيظهر شريط الفيديو</h2>",
+								"correct": true,
+								"answerId": "e5c96b96-87a6-43e6-ac94-07182518208b",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "ffb33c2c-c629-4007-b16f-d18bc90fd797"
+			},
+			"data": {
+				"message": {
+					"responder": "<p style=\";\">ما هي إجابتك؟</p>",
+					"sender": "",
+					"content": "<h2>عند مشاهدة مقطع فيديو، كيف يمكنك إيقافه مؤقتًا أو تعديل مستوى الصوت؟</h2>"
+				},
+				"answers": {
+					"correct": "<h2>اضغظي على أي مكان وسيظهر شريط الفيديو</h2>",
+					"incorrect": [
+						"<h2>اضغظي على شريط الفيديو</h2>",
+						"<h2>لا يمكنك إيقافه مؤقتًا أو تعديل مستوى الصوت</h2>"
+					]
+				},
+				"doneText": "<p>متابعة</p>",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p>عندما تشاهدين مقطع فيديو، لإيقافه مؤقتًا أو ضبط مستوى الصوت، <strong>اضغطي في أي مكان وسيظهر شريط الفيديو</strong>، مع عناصر التحكم في الفيديو ومستوى الصوت.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase\">اختاري الإجابة الصحيحة</p>",
+				"title": null,
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "98af8905-9088-4cf0-a6bd-d293ea3587a2",
+			"type": "multiple-choice-game",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Multiple Choice",
+			"templateDescription": "Select the correct answer(s)",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "",
+							"content": "<p>صح أو خطأ؟ في المرة الأولى التي تشاهدين فيها مقطع فيديو، عليك أن تشاهديه بأكمله قبل أن تتمكني من التقدم.</p>",
+							"questionId": "75d76c24-7da8-4da8-bf7c-59104363b15b",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>صح</p>",
+								"correct": true,
+								"answerId": "ab5fa796-ff1d-44a2-9f42-79a486e97173",
+								"type": "text"
+							},
+							{
+								"content": "<p>خطأ</p>",
+								"correct": false,
+								"answerId": "480aba2c-7565-478f-bab0-5f95ec9a9cc7",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "98af8905-9088-4cf0-a6bd-d293ea3587a2"
+			},
+			"data": {
+				"additionalContent": "",
+				"additionalContentType": "text",
+				"selectable": 1,
+				"randomize": false,
+				"doneText": "<p>متابعة</p>",
+				"answers": [
+					{
+						"id": "9cbd4414-a58f-4999-9557-4a8b217600a2",
+						"content": "<p>صح</p>",
+						"correct": true
+					},
+					{
+						"id": "245f9ccf-cb5c-48d7-aa42-2f9fa5912570",
+						"content": "<p>خطأ</p>",
+						"correct": false
+					}
+				],
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p style=\";\">للتأكد من عدم تخطيك لشيء مهم، عليك مشاهدة الفيديو بالكامل قبل المتابعة.</p><p style=\";\">إذا عدت بعد ذلك، يمكنك تخطيه إذا أردت.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اختاري الإجابة الصحيحة</p>",
+				"title": "<p>صح أو خطأ؟ في المرة الأولى التي تشاهدين فيها مقطع فيديو، عليك أن تشاهديه بأكمله قبل أن تتمكني من التقدم.</p>",
+				"titleType": "text",
+				"subtitle": "",
+				"subtitleType": "text",
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "17aea01f-2c50-4346-9721-0e1cd95781c0",
+			"type": "exit",
+			"subtype": "default",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "17aea01f-2c50-4346-9721-0e1cd95781c0"
+			},
+			"data": {
+				"content": "<h2>في الدرس التالي، سنساعدك على التأقلم أكثر مع \"إد-أب\".</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "أحسنت!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "فيديوهات",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121d824dadf227d0513e"
+}

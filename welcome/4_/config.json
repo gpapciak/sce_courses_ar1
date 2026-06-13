@@ -1,0 +1,668 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 85%;\n  height: 120%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "b322de69-d647-479e-8218-99e77048c770",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b322de69-d647-479e-8218-99e77048c770"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي إلى الأعلى لرؤية المزيد </p>",
+				"items": [
+					{
+						"content": "fit_content_assets/UNW-S114_yna395_d8nqh4.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "<h1><strong>التأقلم مع التطبيق</strong></h1>",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "e46d94f1-8e58-4d5e-be2b-2583a21e034b",
+			"type": "speech-bubble",
+			"subtype": "default",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Quote",
+			"templateDescription": "Display a quote",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "e46d94f1-8e58-4d5e-be2b-2583a21e034b"
+			},
+			"data": {
+				"author": "",
+				"avatar": "",
+				"direction": "Left",
+				"bubbleStyle": "Dark",
+				"avatarStyle": "Circle",
+				"doneText": "<p>متابعة</p>",
+				"title": "<h1>سيساعدك هذا الدرس على عدم الضياع أبدًا على \"إد-أب\"!</h1><h1>وسيساعدك على التنقل داخل الدرس والدورة والخروج منها متى شئت.</h1>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "f3556d44-0139-4f86-8da3-3a16a8b171ed",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "f3556d44-0139-4f86-8da3-3a16a8b171ed"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي للمتابعة</p>",
+				"background": "#fff",
+				"lightbox": true,
+				"images": [
+					{
+						"image": "fit_content_assets/Ar_menu_bq8hla.png",
+						"caption": "<h2>عندما تدخلين إلى دورة ما، ترين القائمة الرئيسية التي تحتوي على لائحة الدروس. على جهاز الكمبيوتر، توجد هذه على أسفل الجانب الأيسر.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Ar_menu_times_ringed_iikrw9.png",
+						"caption": "<h2>يعرض كل درس الوقت المقدر بالدقائق.</h2>"
+					}
+				],
+				"doneText": "<p>متابعة</p>",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "ed55a17a-1c11-4044-9b4e-16d83e59f3c1",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "ed55a17a-1c11-4044-9b4e-16d83e59f3c1"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اقرئي المزيد</p>",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "<p>متابعة</p>",
+				"content": [
+					"<h2 style=\";\">إذا كنت تستخدمين الهاتف، جرّبي ذلك الآن!</h2><h2 style=\";\">وبعد ذلك، للعودة إلى هنا، ما عليك سوى الضغط على علامة X أعلى القائمة.</h2><h2 style=\";\"></h2>",
+					"<h2 style=\";\">لا تحتوي بعض الشرائح على الشريط الأحمر العلوي. في هذه الحالة، تابعي الدرس حتى يظهر.</h2>",
+					"<h2 style=\";\">هل لاحظتِ وجود زر \"الخروج من الدرس\" أسفل قائمة الشرائح؟ اضغطي عليه إذا كنت تريدين الانتقال إلى القائمة الرئيسية.</h2>"
+				],
+				"title": "<p style=\";\"><strong>للعودة إلى</strong> الدرس أو <strong>الخروج منه</strong> على <strong>هاتفك</strong>، اضغطي على النقاط الثلاث الموجودة أعلى الشاشة.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "51c80b1e-b744-40f1-afdb-2f1d38532b94",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "51c80b1e-b744-40f1-afdb-2f1d38532b94"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي إلى الأعلى لرؤية المزيد </p>",
+				"items": [
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#",
+						"caption": "<h2>للخروج من الدرس والانتقال إلى القائمة الرئيسية على <strong>الكمبيوتر</strong>، اضغطي على زر \"الخروج من الدرس\" الموجود في الزاوية السفلية اليسرى من شاشتك.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					},
+					{
+						"content": null,
+						"contentType": "text",
+						"position": "Middle",
+						"color": "#",
+						"caption": "<h2>جربيه الآن! اخرجي من هذا الدرس، وألقي نظرة على القائمة الرئيسية، ثم اضغطي على زر \"استئناف الدرس\" للعودة إلى هنا.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Dark"
+					}
+				],
+				"arrows": true,
+				"doneText": "<p>متابعة</p>",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4962c4ff-5e85-44f7-89e0-7ee994458394",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4962c4ff-5e85-44f7-89e0-7ee994458394"
+			},
+			"data": {
+				"before": {
+					"label": "<h2><strong>على الهاتف</strong>، اسحبي إلى الأعلى بنفس طريقة مغادرة أي تطبيق آخر. عندما تدخلين إلى \"إد-أب\" مرة أخرى، ستبدئين من حيث ما توقفت.</h2>",
+					"content": "fit_content_assets/JOR-Rahma-1000w_no7jdh.png",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "<h2>على سبيل المثال، إذا كنت في منتصف درس ولكنك بحاجة إلى الرد على رسالة نصية، فاسحبي إلى الأعلى لمغادرة \"إد-أب\"، ثم قومي بالرد على الرسالة، ثم عودي إلى \"إد-أب\" واستأنفي من حيث ما توقفت.</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "<p class=\",text-transform-uppercase\">اخدشي للكشف عن المحتوى</p>",
+				"doneText": "<p>متابعة</p>",
+				"title": "<p>إذا أردت مغادرة \"إد-أب\" في أي وقت :</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "3d4014eb-5d2f-4b71-8216-45ef00b3f2a4",
+			"type": "comparison",
+			"subtype": "compare-two",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3d4014eb-5d2f-4b71-8216-45ef00b3f2a4"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/MEX_1000w_rkmwoj_qql3qe.png",
+					"label": "<h2><strong>على جهاز كمبيوتر مشترك،</strong> أي على جهاز كمبيوتر في مركز فرصة ثانية، من المهم <strong>تسجيل الخروج</strong> من حسابك قبل مغادرة الكمبيوتر.</h2>"
+				},
+				"after": {
+					"contentType": "text",
+					"content": "<h2>إذا لم تقومي بتسجيل الخروج، فقد يعمل شخص آخر في دورة من \"إد-أب\" باستخدام الحساب <em>الخاص بك</em>.</h2>",
+					"label": "\n"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي للكشف عن المحتوى</p>",
+				"doneText": "<p>متابعة</p>",
+				"title": "<p>إذا أردت في أي وقت مغادرة \"إد-أب\":</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c496a767-c62e-423d-9edd-6f55986691d1",
+			"type": "title",
+			"subtype": "default",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Title",
+			"templateDescription": "Introduce your lesson",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c496a767-c62e-423d-9edd-6f55986691d1"
+			},
+			"data": {
+				"buttonText": "<p>مشاهدة</p>",
+				"exitButton": false,
+				"title": "كيفية تسجيل الخروج على جهاز الكمبيوتر",
+				"titleType": "html",
+				"subtitle": "<h2 style=\";\">شاهدي هذا الفيديو القصير للتعرف على كيفية تسجيل الخروج على جهاز كمبيوتر (ملاحظة: لا يحتوي الفيديو على صوت)، أو اتّبعي الإرشادات التي تعقبه.</h2>",
+				"subtitleType": "html",
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "97e343f8-2459-47fd-8c22-710b70fdcee5",
+			"type": "video",
+			"subtype": "default",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "97e343f8-2459-47fd-8c22-710b70fdcee5"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">شاهدي الفيديو للمتابعة</p>",
+				"url": "fit_content_assets/MC1-Signing_out_hrhe5j.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 22.833333,
+				"doneText": "<p>متابعة</p>",
+				"title": "تسجيل خروج",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "b7e8baff-1241-4e0e-b78b-77c8f7073500",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b7e8baff-1241-4e0e-b78b-77c8f7073500"
+			},
+			"data": {
+				"before": {
+					"label": "<h2 style=\";\">يقوم \"إد-أب\" بتتبع مدى تقدمك في الدورة التدريبية.</h2>",
+					"content": "fit_content_assets/Welcome_to_SEC_Program_L4.1_ok3eyw.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "",
+					"content": "<h2>إن تركت درس في منتصفه، سيتم نقلك إلى حيث توقفت عند عودتك.</h2><h2>في الجزء العلوي من هذه الشريحة، سترين شريطًا باللونين الأصفر والأزرق. يوضح هذا التقدم الذي أحرزتيه خلال الدرس. وعندما يتحول لون الشريط إلى اللون الأصفر، تكوني قد انتهيتي من الدرس!</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "<p class=\",text-transform-uppercase\">اخدشي للكشف عن المحتوى</p>",
+				"doneText": "<p>متابعة</p>",
+				"title": "<p>تتبّع التقدّم</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "00f24afb-2dc9-4f6b-ab0e-d688358e2bf6",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "00f24afb-2dc9-4f6b-ab0e-d688358e2bf6"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase\">اسحبي للمتابعة</p>",
+				"background": "#fff",
+				"lightbox": true,
+				"images": [
+					{
+						"image": "fit_content_assets/UNW-L111_hsewnj.jpg",
+						"caption": "<h1>استخدام \"إد-أب\" من دون الاتصال بالإنترنت</h1><h2>عند استخدام \"إد-أب\" على هاتفك، يمكنك أداء الدروس من دون الاتصال بالإنترنت. فيتعين عليك أولاً <strong>تنزيل الدروس</strong> على هاتفك المتصل بالإنترنت. ثم يمكنك القيام بهذه الدروس من دون الاتصال بالإنترنت.</h2>"
+					},
+					{
+						"image": "fit_content_assets/Copy_of_Copy_of_CRIS_ALL_Slides_-_2024-05-30T224540.702_zmiuxf.jpg",
+						"caption": "<h2>على سبيل المثال، إذا كان مركز فرصة ثانية الخاص بك مزودًا بالإنترنت، فيمكنك تنزيل الدروس على هاتفك هناك، ثم تأدية الدروس من دون الاتصال بالإنترنت في المنزل.</h2>"
+					},
+					{
+						"image": "fit_content_assets/menu_with_download_arrows_ysmmsk.png",
+						"caption": "<h2>لتنزيل الدروس، انتقلي إلى القائمة الرئيسية واضغطي على السهم المتجه نحو الأسفل الموجود أسفل الدروس التي تريدين تنزيلها.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>سيتم تنزيل الدرس ويمكنك تأديته من دون الاتصال بالإنترنت. وبعد الانتهاء من ذلك، اضغطي فوق السهم مرة أخرى وستتم إزالة الدرس الذي تم تنزيله من هاتفك.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>سيقوم \"إد-أب\" بتحديث حسابك بتقدمك من دون الاتصال بالإنترنت عندما يكون لديك اتصال بالإنترنت في المرة التالية.</h2>"
+					}
+				],
+				"doneText": "<p>متابعة</p>",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "c103d967-5a65-441d-99aa-60680093a160",
+			"type": "chat",
+			"subtype": "one-of-three",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Chat",
+			"templateDescription": "",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"content": "<h2>لاستخدام \"إد-أب\" من دون الاتصال بالإنترنت، يجب عليك أولاً:</h2>",
+							"questionId": "4914760c-4f93-4c88-bc09-293b5174204e",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<h2>أكمل الدروس في مركز فرصة ثانية.</h2>",
+								"correct": false,
+								"answerId": "40a2716e-1f3a-422c-a14c-b5973340d9f9",
+								"type": "text"
+							},
+							{
+								"content": "<h2>تنزيل الدروس على هاتفك من خلال الاتصال بالإنترنت.</h2>",
+								"correct": true,
+								"answerId": "cf56b432-4ded-4b1c-94f5-ba3eb659b43c",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "c103d967-5a65-441d-99aa-60680093a160"
+			},
+			"data": {
+				"message": {
+					"responder": "<p style=\";\">ما هي اجابتك؟</p>",
+					"sender": "",
+					"content": "<h2>لاستخدام \"إد-أب\" من دون الاتصال بالإنترنت، يجب عليك أولاً:</h2>"
+				},
+				"answers": {
+					"correct": "<h2>تنزيل الدروس على هاتفك من خلال الاتصال بالإنترنت.</h2>",
+					"incorrect": [
+						"<h2>أكمل الدروس في مركز فرصة ثانية.</h2>"
+					]
+				},
+				"doneText": "<p>متابعة</p>",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p>يتعين عليك أولاً تنزيل الدروس على هاتفك عبر الاتصال بالإنترنت (على سبيل المثال، في مركز فرصة ثانية الخاص بك إذا كان مزودًا بالإنترنت). وثم يمكنك تأدية هذه الدروس من دون الاتصال بالإنترنت في المنزل.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase\">اختاري الإجابة الصحيحة</p>",
+				"title": "<p></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "7dc8c8fe-e5f2-412b-b650-76bac56f2049",
+			"type": "categorise",
+			"subtype": "true-or-false",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Categorize",
+			"templateDescription": "Drag to the correct category",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p>إذا تركت الدرس في منتصفه، فعند عودتك سيتم نقلك إلى حيث ما توقفت.</p>",
+							"content": "<p>هل الجملة التالية صحيحة أم خاطئة؟</p>",
+							"questionId": "8570f939-6c24-4c1c-839f-c27faf62296e",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>صحيحة</p>",
+								"correct": true,
+								"answerId": "667522d8-7cc4-4331-a7d6-9a6e944bae24",
+								"type": "text"
+							},
+							{
+								"content": "<p>خاطئة</p>",
+								"correct": false,
+								"answerId": "ef438601-c68b-42d8-ad06-035b3ade6170",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "7dc8c8fe-e5f2-412b-b650-76bac56f2049"
+			},
+			"data": {
+				"buttonText": "<p>إذا تركت الدرس في منتصفه، فعند عودتك سيتم نقلك إلى حيث ما توقفت.</p>",
+				"categories": [
+					{
+						"text": "<p>صحيحة</p>",
+						"correct": true
+					},
+					{
+						"text": "<p>خاطئة</p>",
+						"correct": false
+					}
+				],
+				"doneText": "<p>متابعة</p>",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "<p>ليس تمامًا…</p>",
+					"correct": "هذا صحيح!",
+					"text": "<p>لا داعي للقلق بشأن فقدان تقدّمك.</p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase,text-transform-uppercase\">اسحبي نحو الإجابة الصحيحة</p>",
+				"title": "<p>هل الجملة التالية صحيحة أم خاطئة؟</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "65fe9cd9-85a7-481b-a178-14c2a72998d7",
+			"type": "exit",
+			"subtype": "default",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "65fe9cd9-85a7-481b-a178-14c2a72998d7"
+			},
+			"data": {
+				"content": "<h2>في الدرس الأخير، ستكتشفين المزيد عن دورات برنامج فرصة ثانية.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "<p>تقومين بعمل رائع!</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "التأقلم مع التطبيق",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121d824dadf227d0513f"
+}

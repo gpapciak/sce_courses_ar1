@@ -1,0 +1,809 @@
+{
+	"config": {
+		"background": "fit_content_assets/UN_Woman_Background_wvnnci.jpg",
+		"colors": {
+			"background": "#FFFFFF",
+			"experimental": false,
+			"text": "#19486A"
+		},
+		"enableCustomCSS": true,
+		"customCSS": "@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\n/* EDIT THE “MAIN COLORS” BELOW TO APPLY YOUR ORGANISATION’S COLORS */\n/* Add your primary, secondary and tertiary colours by typing colour names such as \"white\" etc. or by replacing the hex color codes below. */\n:root {\n  --primary-palette-colour: #FFFFFF;\n  --secondary-palette-colour: #FFFFFF;\n  --primary-font-colour: #19486A;\n  --secondary-font-colour: #19486A;\n}\n\n/* No need to touch the code below*/\n#slides-view, #slides-view-inner, #lesson-menu {\n  color: var(--secondary-font-colour) !important;\n  background-color: var(--secondary-palette-colour) !important;\n}\n/*/ Buttons /*/\n.btn.btn-muted,\n.btn.btn-solid,\n.btn.btn-primary {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n.btn.btn-muted.__active,\n.btn.btn-muted:hover,\n.btn.btn-solid.__active,\n.btn.btn-solid:hover,\n.btn.btn-primary__active,\n.btn.btn-primary:hover {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n  filter: brightness(90%);\n}\n/* exclude game memory */\n.slide-game-memory .game-tiles .btn.btn-solid {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/ Header & Slides /*/\n/*/ Corner Box /*/\n#lesson-header-nav {\n  background: #00000040;\n  color: #fff;\n}\n/*/ Menu Button /*/\n#lesson-header-nav-menu-btn {\n  border-left: 1px solid var(--secondary-palette-colour);\n}\n/*/ Line at the Top/*/\n#lesson-header-title-content {\n  border-bottom: 1px solid var(--secondary-font-colour);\n  color: var(--secondary-font-colour);\n}\n/*/ Progress Bar /*/\n#indicator {\n  background-color: #00000040;\n  color: var(--primary-palette-colour);\n}\n/*/ Line at the bottom/*/\n#slides {\n  border-bottom: 1px solid var(--secondary-font-colour);\n}\n/*/ Image Background Color When You Zoom in/*/\n.pswp__item {\n  background: var(--primary-palette-colour);\n}\n\n/*/----- Multiple Choice Slides ------/*/\n/*/Multiple Choice Slides Selected Button/*/\n.selectable.active .btn {\n  background-color: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Incorrect/*/\n.slide-multiple-choice-game.state-complete .selectable.incorrect .btn {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n/*/Multiple Choice Correct/*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/-----------------------------------/*/\n\n/*/Chat Bubble on selected/*/\n.slide-chat.show-msg-true .message--answer.active {\n  background: var(--primary-palette-colour);\n  color: var(--primary-font-colour);\n}\n/*/Chat Bubble, the Pointy Part/*/\n.slide-chat.show-msg-true .message--answer.active:after {\n  border-color: var(--primary-palette-colour) transparent transparent;\n}\n/*/Expandable List/*/\n.slide-expandable-list .item.active .item-button,\n.slide-expandable-list .item.active .item-button:after {\n  background: var(--secondary-palette-colour);\n  color: var(--secondary-font-colour);\n}\n\n@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;0,1000;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900;1,1000&display=swap');\n\nh1 {\nfont-family: 'Mulish', sans-serif;\n}\n\n\n/*Line at top of the screen*/\n#lesson-header-title-content {\n  border-bottom: 3px solid  transparent;\n  color: #fff;\n}\n\n#lesson-header-nav-menu-btn {\nborder-left: 1px solid #C5192D;\n}\n\n/*Header block colour*/\n#lesson-header  {\n   background: #C5192D;\n   box-shadow: 0px 12px 10px -10px rgba(0,0,0,0.4);\n}\n\n/*Progress Bar*/\n#indicator {\n  background: #19486A;\n  color: #DDA63A;\n}\n  \n/*Top right rectangle*/\n#lesson-header-nav {\n color: #C5192D; \nbackground: #fff;\n  -webkit-clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\n  clip-path: polygon(15% 5%, 75% 5%, 92% 50%, 75% 95%, 15% 95%, 0% 50%);\nfont-size: 70%;\n  height: 100%;\n  width: auto;\n  font-weight: bold;\n  margin-right: 10px;\n   padding: 10px;\n  padding-left: 0px;\n  margin-top: -5px;\n  margin-left: 10px;\nmargin-bottom: -5px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted {\n color: #fff; \n background: #C5192D;\n border-radius: 0px;\n}\n\n/*Okay im done button /w border*/\n.btn.btn-muted:hover {\n color: #19486A; \n background: #DDA63A;\n border-radius: 0px;\n  opacity: 1;\n}\n\n/*Multiple Choice Front Block*/\n/*Also Controls Exit Lesson Button*/\n/*Also Controls Title Slide Button*/\n.btn.btn-solid {\n  background: #0A97D9;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n.btn.btn-solid:hover {\n  background: #19486A;\n  color: #fff;\n  border-radius: 0px;\n  }\n\n/*Multiple Choice Selected Answer*/\n.selectable.active .btn {\n  background: #628086; \n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Multiple Choice Reveal Correct Answer*/\n.slide-multiple-choice-game.state-complete .selectable.correct .btn {\n  background-color: #0A97D9;\n  border: 3px solid #fff;\n  color: #fff;\n}\n\n/*Image Slider*/\n.slide-image-slider .style-default .caption-content {\n  background: #C5192D;\n\n  color: #fff;\n\n}\n\n.slide-image-slider .style-dark .caption-content {\n  background-color: #19486A; \n  color: #fff;\n  border-radius: 0px;\n \n}\n\n.slide-image-slider .style-light .caption-content {\n  background-color: #DDA63A; \n  color: #fff;\n  border-radius: 0px;\n  \n}\n\n.slide-scratch-to-reveal.state-touched .btn-replay {\n    background: ;\n}\n\n.btn.btn-solid .btn-block {\n  color: #86BC25; \n  background: #ffffff00;\n  border: 5px solid #86BC25;\n  border-radius: 8px;\n}\n\n.slide-expandable-list .item-button:after {\ncolor: #fff;\n}\n\n.slide-expandable-list .item.active .item-button:after {\nbackground: none;\n  color: #fff;\n}\n\n/*Expandable List (Accordion)*/\n.slide-expandable-list .btn.btn-solid {\n   background-color: #DDA63A;\n  \n   color: #fff;\n   border-radius: 0px;\n  margin-bottom: 3px;\n}\n\n/*Expandable List (Accordion)*/\n .slide-expandable-list .item.active .item-button {\n   background: #C5192D;\n  \n   color: #fff;\n   border-radius: 0px;\n}\n\n/* Backside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title, .slide-reveal .btn-reveal-desc {\n  background:#003B5D;\n  \n  color: #fff;\n  border-radius: 0px;\n}\n\n/* Frontside of reveal cards (Flip Boxes)*/\n.slide-reveal .btn-reveal-title {\n  background: #C5192D;\n  color: #fff;\n  border-radius: 0px;\n}\n\n/*Connect Template*/\n.slide-connect .connect-box {\n  font-weight: bold;\n  background:  #fff;\n  border: 3px solid #003B5D;\n  border-radius: 5px;\n  color: #003B5D;\n}\n\n.slide-connect .connect-box.complete {\n  background: #C5192D;\n  border: 3px solid #fff;\n  color: #fff;\n}\n  \n/*Image Gallery Dots (not visited)*/\n.slide-image-gallery .pagination .dot {\n background:#003B5D;\n  border-radius: 2px;\n  color:  #fff;\n}\n\n/*Image Gallery Dots (visited)*/\n.slide-image-gallery .pagination .dot.active {\n  background: #fff;\n  border-radius: 10px;\n  color:  #C5192D;\n    animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*(background is the fill in, color is the outline, opposite for non-active)*/ \n\n\n.slide-image-waypoints .next-wp {\n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n.slide-image-waypoints .prev-wp  { \n    background: #C5192D;\n    color: #fff;\n    border-radius: 0px;\n   \n}\n\n/*Chat Multiple Choice*/\n/*Left Screen*/\n.slide-chat .chat-msg.pull-left {\n  background:#003B5D;\n  color: #fff;\n}\n\n/*Right Screen*/\n.slide-chat .message--answer {\n  background: #C5192D;\n  color: #fff;\n  border: 2px solid #fff;\n}\n\n.slide-chat.show-msg-true .message--answer.active {\nbackground: #fff;\n  border: 2px solid #C5192D;\ncolor: #C5192D;\n}\n\n/*Incorrect Answer*/ \n.slide-chat.state-complete .chat-msg.incorrect {\n   background: #2b2b2b;\n  color: #fff;\n}\n\n/*Correct Answer*/ \n.slide-chat.state-complete .chat-msg.correct {\n  background: #C5192D;\n  color: #fff;\n  border: 3px solid #fff;\n}\n.slide-chat .message--question:after {\nborder-color: rgba(0, 59, 93,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat .message--answer:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nright: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-chat.show-msg-true .message--answer.active:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n.slide-chat.state-complete .chat-msg.correct:after {\nborder-color: rgba(197, 25, 45,1) transparent transparent;\ncontent: \"\";\nposition: absolute;\ntop: 100%;\nborder-style: solid;\nleft: 12px;\nleft: auto;\nborder-width: 9px 9 0px 9px;\n}\n\n.slide-game-true-or-false .game-statement {\n  \tbackground: #C5192D;\n  \n    border-radius: 0px;\n  \tcolor: #fff;\n}\n\n/*External URL*/\n.slide-url .exit-btn {\n  background: #433a6f;\n  color: #fff;\n}\n\n/*Comparison*/\n   /*Bar*/ .slider .slider-knob {\n     background: #C5192D;\n}\n\n/*Knob (top)*/ .slider .slider-knob::before {\n   Background: #fff;\n   Border: 1px solid #C5192D;\nanimation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n/*Knob (bottom)*/ .slider .slider-knob::after {\n   Background: #fff;\n   Border: 1px solid #C5192D;\n  animation: pulse 3s infinite;\nanimation-timing-function: ease;\nanimation-direction: both;\n}\n\n.quote.quote-dk .quote-bg {\nbackground: #003B5D;\n  opacity: 1;\n}\n\n\n.slide-ratio .ratio-bar-container {\nbackground: #C5192D;\n  color: #C5192D;\n}\n\n/*Memory Game*/\n.slide-game-memory .game-tiles .btn.btn-solid {\nbackground: #C5192D;\nborder: 2px solid #fff;\nborder-radius: 0px;\n  color: #fff;\n}\n\n.slide-game-memory .tile.active .tile-back {\nbackground: #fff;\nborder: 2px solid #C5192D;\nborder-radius: 0px;\ncolor: #003b5d;\n}\n/*LIKERT SURVEY TEMPLATE*/\n/*Numbers under bar*/\n.slide-slider-survey .slider-label {\ncolor: #00313c;\nfont-weight: bold;\n}\n\n.slide-slider-survey .slider-bar{\nbackground: #00313c;\n}\n\n/*Instruction over the bar*/\n.slider-knob-value.text-md.text-nowrap {\nbackground: #C5192D;\n  color: #fff;\nfont-size: 18px;\n}\n\n\n/*Circle*/\n.slide-slider-survey .slider-knob-input {\nbackground: #fff;\n  border: 2px solid #C5192D;\n}\n\n/*Left legend*/\n.slider-label-min.pull-left {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n/*Right legend*/\n.slider-label-max.pull-right {\ncolor: #fff;\nfont-weight: bold;\nfont-size: 15px;\nopacity: 100% !important;\n  background: #C5192D;\n}\n\n.slide-slider-survey .slider-notch::before {\nbackground: #00313c;\n}\n\n.slide-slider-survey .slider-notch::after {\nbackground: #00313c;\n}\n\n\n.slide-speech-bubble .quote.pull-left.quote-dk:after {\n    content: \"\";\n    position: absolute;\n    top: 100%;\n    border-style: solid;\n    border-color: rgba(25,72,106,1) transparent transparent;\n    right: auto;\n    left: 22%;\n    border-width: 20px 20px 20px 0;\n}\n\n@keyframes pulse {\n0% {\ntransform: scale(0.95);\n}\n\n90% {\ntransform: scale(1);\nbox-shadow: 0 0 0 4px #DDA63A;\n}\n\n100% {\ntransform: scale(0.95);\n}\n}\n  \n.slide-video .slide-footer .slide-footer-prompt-content {\ncolor: #fff;\n}",
+		"direction": "rtl",
+		"disableInteractionSummary": true,
+		"disableLessonScore": false,
+		"hasAnswerFeedback": true,
+		"hasScormExitButton": false,
+		"preventLogoutOnExit": false,
+		"indicator": true,
+		"logo": "fit_content_assets/SCE_logowhite_auvz0l.png",
+		"minimumScore": 0,
+		"pageNumbers": true,
+		"pagination": false,
+		"soundDisabled": false,
+		"language": "ar"
+	},
+	"slides": [
+		{
+			"id": "c377b0c6-161f-4541-8bc7-add156522ad4",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 0,
+			"displayIndex": 1,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "c377b0c6-161f-4541-8bc7-add156522ad4"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/UN_Women_Joe_Saade_3_-1000_wztlol.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "",
+						"caption": "# **تحديد الأهداف**",
+						"imagePosition": "Cover",
+						"captionStyle": "Default"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "b4779975-a9f8-4c49-b0e4-e34075818244",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 1,
+			"displayIndex": 2,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "b4779975-a9f8-4c49-b0e4-e34075818244"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/Self-Development_M3_L4.1_ce7z0h.jpg",
+						"caption": "<h1>ما أهمية تحديد الأهداف؟</h1><h2>في الدرس التالي، ستفكرين في شيء ترغبين في تغييره أو تحقيقه، وستستخدمين هذه الأفكار لتحديد هدف لنفسك. في الوقت الحالي، سننظر في إفادة وجود هدف.</h2>"
+					},
+					{
+						"image": "",
+						"caption": "<h2>أولاً، شاهدي هذا المقطع القصير لـ\"لوبيتا\"، إحدى المشاركات في برنامج فرصة ثانية للتعليم في المكسيك.</h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "089ce83d-1040-481c-8813-8c5240706d01",
+			"type": "video",
+			"subtype": "default",
+			"name": 2,
+			"displayIndex": 3,
+			"templateName": "Single video",
+			"templateDescription": "Play a video",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "089ce83d-1040-481c-8813-8c5240706d01"
+			},
+			"data": {
+				"prompt": "شاهدي  الفيديو للمتابعة",
+				"url": "fit_content_assets/PG_Mod3_VID06_AR_gatpbm.mp4",
+				"streamUrl": null,
+				"showSkipButton": false,
+				"stream": false,
+				"autoplay": false,
+				"autoprogress": false,
+				"duration": 9.683991,
+				"doneText": "متابعة",
+				"title": "فيديو",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "15317f26-9fe7-44ae-8d6f-7f86457c677e",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 3,
+			"displayIndex": 4,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "15317f26-9fe7-44ae-8d6f-7f86457c677e"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>فأنتِ تستيقظين من النوم، أليس كذلك؟ وتنجزين مهامكِ المنزلية، ولكن لا يشغلكِ ما ستؤول إليه الأمور غدًا. لا تسألين نفسكِ كيف سيمر يومكِ غدًا، ما الذي ترغبين في فعله غدًا.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/PG_Mod3_VID06_AR_y7qwlh.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "4886ec94-544d-4b8c-9c59-e946f9497342",
+			"type": "scratch-to-reveal",
+			"subtype": "scratch-to-reveal",
+			"name": 4,
+			"displayIndex": 5,
+			"templateName": "Scratch to reveal",
+			"templateDescription": "Scratch to reveal the content",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "4886ec94-544d-4b8c-9c59-e946f9497342"
+			},
+			"data": {
+				"before": {
+					"label": "<h2>ما هي برأيك رسالة \"لوبيتا\" الرئيسية هنا؟</h2>",
+					"content": "fit_content_assets/UNW-L39_n3x9um.jpg",
+					"contentType": "image"
+				},
+				"after": {
+					"label": "\n",
+					"content": "<h2>معظمنا مشغول جدًا من يوم لآخر لدرجة أننا لا نتوقف للتفكير فيما نريد القيام به في المستقبل. ولكن من المهم أن نفعل ذلك – أن نفكر فيما نريده للغد. أنت تستحقي حياة تقومي فيها بأكثر من مجرد الأعمال المنزلية.</h2>",
+					"contentType": "text"
+				},
+				"canvasBackground": null,
+				"prompt": "اخدشي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "<p>تحديد الأهداف هو طريقة للتفكير فيما تريدينه للغد.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "508688ca-1d07-4bed-8695-1947f93a58a6",
+			"type": "text-sequence",
+			"subtype": "text-sequence",
+			"name": 5,
+			"displayIndex": 6,
+			"templateName": "Sequence",
+			"templateDescription": "Display a sequence of text",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "508688ca-1d07-4bed-8695-1947f93a58a6"
+			},
+			"data": {
+				"prompt": "<p class=\",text-transform-uppercase,text-transform-uppercase\">اقرئي المزيد</p>",
+				"label": "",
+				"canGoBack": true,
+				"doneText": "متابعة",
+				"content": [
+					"<h2>قضاء المزيد من الوقت مع أطفالي.</h2>",
+					"<h2>التواصل بشكل أفضل مع شريكي.</h2>",
+					"<h2>تعلم لغة أخرى.</h2>",
+					"<h2>تأسيس عملي الخاص.</h2>",
+					"<h2>كسب المال الخاص بي.</h2>"
+				],
+				"title": "<p>ما هو الهدف؟ <br></p><p style=\"font-size: 80%;;\">الهدف هو شيء تريدين تحقيقه. يمكن أن يكون تغييرًا في حياتك أو شيئًا جديدًا تريدين العمل عليه. يمكن أن يكون الهدف عامًا ومجردًا، على سبيل المثال:</p><p></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "3cbdf54c-20af-4620-949b-e2ce9227957e",
+			"type": "comparison",
+			"subtype": "reveal-further-information",
+			"name": 6,
+			"displayIndex": 7,
+			"templateName": "Comparison",
+			"templateDescription": "Juxtapose two items in a slider",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "3cbdf54c-20af-4620-949b-e2ce9227957e"
+			},
+			"data": {
+				"before": {
+					"contentType": "image",
+					"content": "fit_content_assets/UNW-L51_sjdo6y.jpg",
+					"label": null
+				},
+				"after": {
+					"contentType": "text",
+					"content": "<h2> لتحقيق هذا الهدف، من المفيد تعريفه بشكل أكثر تحديدًا، حتى تعرفين بالضبط ما تهدفين إلى تحقيقه.</h2><h2>هذا هو المكان الذي تكون فيه المبادئ الأساسية للأهداف المفيدة، وسننظر إليها في الجلسة المباشرة التالية.</h2>",
+					"label": "<p><br></p><h2><strong>لماذا تحددين لنفسك هدفًا؟</strong></h2><h2>هيا نكتشف…</h2>"
+				},
+				"startPosition": "Before - Start with the first section visible",
+				"prompt": "اسحبي للكشف عن المحتوى",
+				"doneText": "متابعة",
+				"title": "الأهداف الذكية",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "8f6c7062-7dd1-4d1c-96e6-c3af14f9f790",
+			"type": "image-gallery",
+			"subtype": "image-gallery",
+			"name": 7,
+			"displayIndex": 8,
+			"templateName": "Horizontal series",
+			"templateDescription": "Swipe through a gallery of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "8f6c7062-7dd1-4d1c-96e6-c3af14f9f790"
+			},
+			"data": {
+				"prompt": "اسحبي للمتابعة",
+				"background": "",
+				"lightbox": false,
+				"images": [
+					{
+						"image": "fit_content_assets/UNW-L53_jcpsgh.jpg",
+						"caption": "<h2>\"يساعد تحديد الأهداف على تحفيز سلوكيات جديدة، ويساعد في توجيه تركيزك ويساعدك على الحفاظ على زخمك في الحياة. تساعدك الأهداف أيضًا على التركيز وتعزيز الشعور بالانضباط الذاتي. إن تحديد الأهداف لا يحفزنا فحسب، بل يمكنه أيضًا تحسين صحتنا العقلية ومستوى نجاحنا الشخصي والمهني.</h2><p>-- <em>من</em> Vision Boarding <em>بقلم ناكوا بيت، مسؤولة الوصول، Real Futures</em></p>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L52_rmv1pb.jpg",
+						"caption": "<h2><em>\"الجميع يريد تحقيق شيء ما في الحياة. يصبح الإنجاز أسهل عندما يكون لديك أهداف. ويمكن تحديد الأهداف يوميًا أو أسبوعيًا أو شهريًا أو سنويًا. وهذا سيساعدك على إنشاء هيكل للعمل عليه وتحقيق النجاح.\"</em></h2><ul><li><p>الأهداف الذكية، SisterWorks.<br>معرفة المزيد في <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://youtu.be/daB8qzd2unw\">هذا الفيديو</a>.<br>(ستحتاجين إلى التصال بالإنترنت).</p></li></ul>"
+					},
+					{
+						"image": "fit_content_assets/UNW-L54_ttfd50.jpg",
+						"caption": "<h2>على الرغم من أن هدفك قد يكون عامًا، إلا أن الخطوات التي يتعين عليك اتخاذها لتحقيقه يجب أن تكون محددة وملموسة. من الصعب أن تشقي طريقك من خلال خطوات غامضة وغير محددة حقًا.</h2><h2><strong>كيف تعرفين ما يجب عليك فعله ومتى؟</strong></h2>"
+					}
+				],
+				"doneText": "متابعة",
+				"title": null,
+				"titleType": null,
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "650afd29-735d-42d1-8ea0-a0faa24f343a",
+			"type": "connect",
+			"subtype": "connect-three",
+			"name": 8,
+			"displayIndex": 9,
+			"templateName": "Connect",
+			"templateDescription": "Draw a line between each pair",
+			"permanent": false,
+			"metadata": {
+				"questions": [
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+							"content": "<p>لقضاء المزيد من الوقت مع أطفالي.</p>",
+							"questionId": "d29c3358-5043-458f-846c-786fe13c1b63",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+								"correct": false,
+								"answerId": "607644d8-b17c-4143-85f5-3e07d61a2096",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+								"correct": false,
+								"answerId": "5d9e47df-17e5-45fc-8981-0fd3ebc6230c",
+								"type": "text"
+							},
+							{
+								"content": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+								"correct": false,
+								"answerId": "1712b364-90f2-4b9d-9d4d-38bb0e4498db",
+								"type": "text"
+							},
+							{
+								"content": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+								"correct": true,
+								"answerId": "a0ac18b0-9055-4389-967c-424b78cd2f94",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+							"content": "<p>للتواصل بشكل أفضل مع شريكي.</p>",
+							"questionId": "e9fb1c39-2c18-4037-aa5d-729ecf2ee84a",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+								"correct": false,
+								"answerId": "2e9c617c-030c-4f24-8bde-d647077a5cd0",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+								"correct": false,
+								"answerId": "1d16dee8-29e0-4fc1-9b0e-6fdeca3bf2c4",
+								"type": "text"
+							},
+							{
+								"content": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+								"correct": false,
+								"answerId": "7e4265fc-fe76-4acc-8b8e-807d87f33edf",
+								"type": "text"
+							},
+							{
+								"content": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+								"correct": true,
+								"answerId": "92b44be3-6d28-42da-8e39-3b50f2f56c92",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+							"content": "<p>لتعلم لغة أجنبية.</p>",
+							"questionId": "0029cd38-9239-4320-822a-0651310cbc25",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+								"correct": false,
+								"answerId": "7d581b2f-3ed0-4282-873a-40fb6e221852",
+								"type": "text"
+							},
+							{
+								"content": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+								"correct": false,
+								"answerId": "c74828c7-3afa-426d-b3a6-c3ecaca3017d",
+								"type": "text"
+							},
+							{
+								"content": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+								"correct": false,
+								"answerId": "5007805e-0c95-4027-87e2-ebc87d9ccc8f",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+								"correct": true,
+								"answerId": "9450ebe3-9f6c-4b48-a247-938b75ad3b44",
+								"type": "text"
+							}
+						]
+					},
+					{
+						"question": {
+							"category": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+							"content": "<p>لتأسيس عملي الخاص.</p>",
+							"questionId": "3b723eff-f725-4d6b-aa49-3290df49bbac",
+							"type": "text"
+						},
+						"answers": [
+							{
+								"content": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+								"correct": false,
+								"answerId": "8cb59ce0-79c0-4bd9-87db-430dc869804d",
+								"type": "text"
+							},
+							{
+								"content": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+								"correct": false,
+								"answerId": "0b9c8d5e-8291-4c69-be50-21df4a077d6b",
+								"type": "text"
+							},
+							{
+								"content": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+								"correct": false,
+								"answerId": "7f382f13-5ee8-498f-ab5b-41820f4670a2",
+								"type": "text"
+							},
+							{
+								"content": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+								"correct": true,
+								"answerId": "61e83174-8ac0-4ded-970a-c782a3756711",
+								"type": "text"
+							}
+						]
+					}
+				],
+				"slideId": "650afd29-735d-42d1-8ea0-a0faa24f343a"
+			},
+			"data": {
+				"pairs": [
+					{
+						"right": "<p>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت.</p>",
+						"rightType": "text",
+						"left": "<p>لقضاء المزيد من الوقت مع أطفالي.</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.",
+						"rightType": "text",
+						"left": "<p>للتواصل بشكل أفضل مع شريكي.</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>معرفة 10 كلمات جديدة بحلول شهر يوليو.</p>",
+						"rightType": "text",
+						"left": "<p>لتعلم لغة أجنبية.</p>",
+						"leftType": "text"
+					},
+					{
+						"right": "<p>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</p>",
+						"rightType": "text",
+						"left": "<p>لتأسيس عملي الخاص.</p>",
+						"leftType": "text"
+					}
+				],
+				"doneText": "متابعة",
+				"answer": {
+					"takeaway": "",
+					"incorrect": "ليس تمامًا...",
+					"correct": "هذا صحيح!",
+					"text": "<p>لقضاء المزيد من الوقت مع أطفالي &gt; <strong>قضاء ساعة واحدة في اللعب مع أطفالي كل يوم سبت'.</strong> <br>للتواصل بشكل أفضل مع شريكي &gt; <strong>إجراء محادثة واحدة مع شريكي بمفردي في الأسبوع.</strong> <br>لتعلم لغة أجنبية &gt; <strong>معرفة 10 كلمات جديدة بحلول شهر يوليو.</strong> <br>لتأسيس شركتي الخاصة &gt; <strong>بيع أربعة من منتجاتي بحلول نهاية شهر مايو.</strong></p>",
+					"value": null
+				},
+				"game": {
+					"timer": {
+						"limit": -1,
+						"isDisabled": false,
+						"out-of-time-prompt": null
+					},
+					"stars": null
+				},
+				"prompt": "ارسمي خطًا بين كل زوج",
+				"title": "<p><br>قومي بمطابقة كل هدف على اليسار بهدف أكثر تحديدًا على اليمين.</p>",
+				"titleType": "text",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": {
+					"nb_stars": null,
+					"weighting": 1
+				},
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "67531f38-04a6-47c3-977b-39f3a4399af1",
+			"type": "media-collection",
+			"subtype": "media-collection",
+			"name": 9,
+			"displayIndex": 10,
+			"templateName": "Media collection",
+			"templateDescription": "Select a media element to see more detail",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "67531f38-04a6-47c3-977b-39f3a4399af1"
+			},
+			"data": {
+				"content": [
+					{
+						"contentType": "video",
+						"content": "fit_content_assets/PG_Mod3_VID07_AR_jly3mu.mp4",
+						"caption": "\n"
+					}
+				],
+				"prompt": "شاهدي  الفيديو",
+				"doneText": "متابعة",
+				"title": "<p>استمعي الآن إلى \"ماريا\"، إحدى المشاركات في برنامج فرصة ثانية للتعليم في المكسيك، وهي تتحدث عن أهدافها الخاصة.</p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "445255c9-88c4-4073-bc44-e6d1f03d2d7f",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 10,
+			"displayIndex": 11,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "445255c9-88c4-4073-bc44-e6d1f03d2d7f"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<h2>أريد إكمال دراستي، وإكمال دروس شهادتي الثانوية عبر الإنترنت، ولكن لتحقيق هذا أحتاج أيضًا إلى تطوير ذاتي، ومعرفة المزيد عن التعامل مع الحاسوب، لأنني في الحقيقة لم أكن أعرف أي شيء لكن الآن، أنا أدرس هنا مع منظمة SEPICJ لإكمال دروس شهادتي الثانوية.</h2>",
+						"contentType": "text"
+					},
+					{
+						"content": "fit_content_assets/PG_Mod3_VID07_AR_ivum5x.mp3",
+						"contentType": "audio"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "إذا وجدت صعوبة في قراءة الترجمة، فاقرئي النص أو استمعي إليه هنا.",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "324aa624-0669-4490-a709-07d69997b13a",
+			"type": "speech-bubble",
+			"subtype": "default",
+			"name": 11,
+			"displayIndex": 12,
+			"templateName": "Quote",
+			"templateDescription": "Display a quote",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "324aa624-0669-4490-a709-07d69997b13a"
+			},
+			"data": {
+				"author": "",
+				"avatar": "",
+				"direction": "Left",
+				"bubbleStyle": "Dark",
+				"avatarStyle": "Circle",
+				"doneText": "متابعة",
+				"title": "<h2>\"ماريا\" لديها هدف واضح - إكمال دراستها في المدرسة الثانوية - لكنها تعلم أن عليها أولاً تحقيق هدف تعلم استخدام الكمبيوتر.</h2><h2><strong>هذه هي الطريقة التي يحدث بها التغيير</strong> - الأهداف الصغيرة تنتهي بإنجازات كبيرة.</h2>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": null
+			}
+		},
+		{
+			"id": "fe3c303a-cc26-4bb8-8502-2edd47cb8147",
+			"type": "image-slider",
+			"subtype": "single",
+			"name": 12,
+			"displayIndex": 13,
+			"templateName": "Vertical series",
+			"templateDescription": "Swipe through a group of images",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "fe3c303a-cc26-4bb8-8502-2edd47cb8147"
+			},
+			"data": {
+				"prompt": "اسحبي إلى الأعلى لرؤية المزيد",
+				"items": [
+					{
+						"content": "fit_content_assets/Cover6_y6xgod.jpg",
+						"contentType": "image",
+						"position": "Bottom",
+						"color": "#ffffff",
+						"caption": "<p>شاركي أفكارك</p><h2>في الدرس التالي، ستتاح لك الفرصة لمشاركة الأفكار حول الهدف الذي ترغبين تحديده لنفسك. قد تحصلين على بعض الأفكار مما يقوله الآخرون.</h2>",
+						"imagePosition": "Cover",
+						"captionStyle": "Light"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>قد يكون من الممتع الدردشة عبر الإنترنت. فإنها مناقشة خاصة لذا لا يمكن الانضمام إليها إلا النساء في مجموعتك.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Light"
+					},
+					{
+						"content": "",
+						"contentType": "image",
+						"position": "Middle",
+						"color": "#ffffff",
+						"caption": "<h2>الهدف هنا هو الحصول على بعض المتعة من خلال مشاركة الأفكار الأولية ورؤية ما يتبادر إلى ذهنك نتيجة لذلك. سوف تفكرين أكثر في تحديد الأهداف في الجلسة التالية.</h2>",
+						"imagePosition": "Middle",
+						"captionStyle": "Light"
+					}
+				],
+				"arrows": true,
+				"doneText": "متابعة",
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "23b4c66f-6067-45fd-87ee-6190ef199912",
+			"type": "scrolling-media",
+			"subtype": "scrolling-media",
+			"name": 13,
+			"displayIndex": 14,
+			"templateName": "Scrolling mix",
+			"templateDescription": "Display long form content of any type",
+			"permanent": false,
+			"metadata": {
+				"questions": [],
+				"slideId": "23b4c66f-6067-45fd-87ee-6190ef199912"
+			},
+			"data": {
+				"content": [
+					{
+						"content": "<p class=\"text-lg\">جميع الأعمال الفنية: هيئة الأمم المتحدة للمرأة/ماريا فرناندا نوفيلو دوارتي وسينتيا داود \n</p><h2 class=\"text-lg\"><strong>الدرس 1</strong></h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/جو سعادة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة الدرس 2 هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة هيئة الأمم المتحدة للمرأة/ماريا فرناندا نوفيلو دوارتي</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/روحاني كور</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة هيئة الأمم المتحدة للمرأة/روحاني كور</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</h2><p class=\"text-lg\"></p><h2 class=\"text-lg\"><strong>الدرس 3</strong></h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج<br><br><strong>الدرس 4</strong></h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/جو سعادة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/بريا ناريش وأنيكيت كولاركار</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/روحاني كور</h2><h2 class=\"text-lg\">هيئة الأمم المتحدة للمرأة/كريستوفر هيرويج</h2><h2 class=\"text-lg\"></h2>",
+						"contentType": "text"
+					}
+				],
+				"prompt": "اسحبي لرؤية المزيد",
+				"doneText": "متابعة",
+				"preventFocus": false,
+				"title": "<p style=\";\"><br>اعتمادات الصور: الوحدة 3<br></p>",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": {
+					"enabled": false,
+					"maxResponseLength": 0
+				},
+				"narration": {
+					"progress_on_completion": false,
+					"can_not_be_skipped": false,
+					"audio_file": null
+				}
+			}
+		},
+		{
+			"id": "5502d858-8544-4f6b-9a13-cc35e3a755b0",
+			"type": "exit",
+			"subtype": "default",
+			"name": 14,
+			"displayIndex": 15,
+			"templateName": "Exit Lesson",
+			"templateDescription": "",
+			"permanent": true,
+			"metadata": {
+				"questions": [],
+				"slideId": "5502d858-8544-4f6b-9a13-cc35e3a755b0"
+			},
+			"data": {
+				"content": "<h2>بعد المناقشة في الدرس التالي، ستكوني قد أكملت هذه الوحدة!</h2><h2>في الوحدة الأخيرة من هذه الدورة، سنستكشف قصة.</h2>",
+				"buttonText": "الخروج من الدرس",
+				"title": "تهانينا!",
+				"titleType": "html",
+				"subtitle": null,
+				"subtitleType": null,
+				"challenge_configuration": null,
+				"socialLearning": null,
+				"narration": null
+			}
+		}
+	],
+	"title": "تحديد الأهداف",
+	"index": 0,
+	"scorm": true,
+	"id": "66d6121e824dadf227d05737"
+}
